@@ -7,7 +7,7 @@ This is home of the future software wiki page, currently under initial setup/con
 Acknowledgement: I want to thank Hadley Wickham for his great package ggplo2 and his contributors on his Wiki pages. 
 ***
 
-h1. PRIMsrc: 
+# PRIMsrc: 
 
 * [[Why use PRIMsrc]]? 
 * [[Ways to support PRIMsrc]]
@@ -45,7 +45,7 @@ All the codes are in the R folder and a manual (PRIMsrc.pdf) details the end-use
 Available are also 5 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for p < n, p > n and p >> n cases). See the "PRIMsrc-package" introduction section of the manual for more details and examples.
 
 
-h3. Publications using PRIMsrc
+### Publications using PRIMsrc
 
 [CRAN release (2015-07-28)](https://cran.r-project.org/web/packages/PRIMsrc/index.html) with change log [here](https://cran.r-project.org/web/packages/PRIMsrc/NEWS).
 
@@ -64,4 +64,4 @@ The ASA Proceedings of the annual Joint Statistical Meetings (Seattle, WA, USA).
 The ASA Proceedings of the annual Joint Statistical Meetings (Boston, MA, USA).
 
 
-h3. PRIMsrc case studies
+### PRIMsrc case studies
