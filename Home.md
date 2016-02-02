@@ -4,7 +4,7 @@ Welcome to Wiki PRIMsrc!
 This is home of the future software wiki page, currently under initial setup/construction. It is work in progress, so come back soon. Now, if you are interested in improving PRIMsrc right now, start editing it and thanks for your contribution!
 ;-)
 ***
-Acknowledgement: I want to thank Hadley Wickham for his great package ggplo2 and his contributors on his Wiki pages. 
+Acknowledgement: I want to thank Hadley Wickham for his great package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. 
 ***
 
 # PRIMsrc: 
