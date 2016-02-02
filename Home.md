@@ -7,7 +7,7 @@ This is home of the future software wiki page, currently under initial setup/con
 Acknowledgement: I want to thank Hadley Wickham for his great package ggplo2 and his contributors on his Wiki pages. 
 ***
 
-h1. ggplot2: Elegant graphics for data analysis
+h1. PRIMsrc: 
 
 * [[Why use PRIMsrc]]? 
 * [[Ways to support PRIMsrc]]
@@ -16,23 +16,12 @@ h1. ggplot2: Elegant graphics for data analysis
 * [[PRIMsrc case studies|Cases-list]]
 
 
-
 ===============
 ### Description
 
-PRIMsrc performs a unified treatment of Bump 
-Hunting by Patient Rule Induction Method (PRIM) in Survival, Regression and 
-Classification settings (SRC). The method generates decision rules 
-delineating a region in the predictor space, where the response is larger 
-than its average over the entire space. The region is shaped as a 
-hyper-dimensional box or hyper-rectangle that is not necessarily contiguous. 
+PRIMsrc performs a unified treatment of Bump Hunting by Patient Rule Induction Method (PRIM) in Survival, Regression and Classification settings (SRC). The method generates decision rules delineating a region in the predictor space, where the response is larger than its average over the entire space. The region is shaped as a hyper-dimensional box or hyper-rectangle that is not necessarily contiguous. 
 
-Assumptions are that the multivariate input covariates can be discrete or 
-continuous and the univariate response variable can be discrete 
-(Classification), continuous (Regression) or a time-to event, possibly 
-censored (Survival). It is intended to handle low and high-dimensional 
-multivariate datasets, including the situation where the number of covariates 
-exceeds or dominates that of samples (p > n or p >> n paradigm). 
+Assumptions are that the multivariate input covariates can be discrete or continuous and the univariate response variable can be discrete (Classification), continuous (Regression) or a time-to event, possibly censored (Survival). It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of covariates exceeds or dominates that of samples (p > n or p >> n paradigm). 
 
 ============
 ### Branches
