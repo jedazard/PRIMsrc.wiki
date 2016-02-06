@@ -1,7 +1,7 @@
 ***
 Welcome to Wiki PRIMsrc!
 
-This is home of the future software wiki page, currently under initial setup/construction. It is work in progress, so come back soon. Now, if you are interested in improving PRIMsrc right now, start editing it and thanks for your contribution!
+This is home of the future place that will lay out the roadmap of my project, show the current status, document usage and examples and illustrate with publications and case studies using [`PRIMsrc`](https://github.com/jedazard/PRIMsrc). It is currently under initial setup/construction, so come back soon, but if you are interested in improving PRIMsrc right now, start editing it and thanks for your contribution!
 ;-)
 ***
 _Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages.
@@ -17,6 +17,7 @@ Thanks to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219
 * [[Ways to support PRIMsrc]]
 * [[How to improve PRIMsrc documentation|Improving the PRIMsrc documentation]]
 * [[Publications with PRIMsrc|Publication-list]]
+* [[PRIMsrc case studies|Cases-list]]
 * [[PRIMsrc case studies|Cases-list]]
 
 
