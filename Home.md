@@ -1,7 +1,7 @@
 ***
 Welcome to Wiki PRIMsrc!
 
-This is home of the future place that will lay out the roadmap of my project, show the current status, document usage with examples, illustrate with publications and case studies that used [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) and provide support. It is currently under initial setup/construction, so come back soon, but if you are interested in improving PRIMsrc right now, start editing it and thanks for your contribution!
+This is the future place that will lay out the roadmap of my project, show the current status, document usage with examples, illustrate with publications and case studies that used [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) and provide support. It is currently under initial setup/construction, so come back soon, but if you are interested in improving PRIMsrc right now, start editing it and thanks for your contribution!
 ;-)
 ***
 _Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages.
@@ -9,7 +9,7 @@ _Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](ht
 Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg) for this picture below. The sunshine over the mountain picks illustrates how light can uncover structures or extreme heights just like we do with PRIMsrc in data bump hunting.
 ***
 
-![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
+![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
 
 # PRIMsrc: 
 
