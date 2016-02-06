@@ -2,7 +2,7 @@
 
 Open access to companion papers (accepted for publication):
 
-- [Statistical Analysis and Data Mining (2015-12-09)](http://onlinelibrary.wiley.com/journal/10.1002/(ISSN)1932-1872). 
+- [Statistical Analysis and Data Mining (2015-12-09)](http://onlinelibrary.wiley.com/wol1/doi/10.1002/sam.11301/full). 
 The American Statistical Association (ASA) Affiliated Data Science Journal (to appear).
 
 - [arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
