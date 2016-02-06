@@ -18,8 +18,8 @@ Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e8
 * [[How to improve PRIMsrc documentation|Improving the PRIMsrc documentation]]
 * [[Publications with PRIMsrc|Publication-list]]
 * [[PRIMsrc case studies|Cases-list]]
-* [[PRIMsrc case studies|Cases-list]]
-
+* [[Roadmap]]
+* [[FAQ]]
 
 ===============
 ### Description
