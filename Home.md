@@ -46,6 +46,48 @@ In this version, the bump hunting procedure and the cross-validation procedures 
 All the codes are in the R folder and a manual (PRIMsrc.pdf) details the end-user functions. At this stage and for simplicity, there is a unique end-user main function for fitting a cross-validated Survival Bump Hunting model (sbh(...)). There are 4 end-user specific plotting functions (`plot_****(...)`) along with 4 S3-generic functions: `summary(...)`, `predict(...)`, `plot(...)` and `print(...)`. 
 Available are also 5 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for p < n, p > n and p >> n cases). See the "PRIMsrc-package" introduction section of the manual for more details and examples.
 
+============================
+### Documentation and Manual
 
+All the codes are in the R folder and a manual (PRIMsrc.pdf) details the end-user functions. At this stage and for simplicity, there is a unique end-user main function for fitting a cross-validated Survival Bump Hunting model (sbh(...)). There are 4 end-user specific plotting functions (`plot_****(...)`) along with 4 S3-generic functions: `summary(...)`, `predict(...)`, `plot(...)` and `print(...)`. 
+Available are also 5 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for p < n, p > n and p >> n cases). See the "PRIMsrc-package" introduction section of the manual for more details and examples.
 
-### PRIMsrc case studies
+================
+### Installation
+
+- To install PRIMsrc from CRAN, simply download and install the current version (0.6.3) from the CRAN repository:
+
+install.packages("PRIMsrc")
+
+- Alternatively, you can install the most up-to-date version (0.6.3) from GitHub, using devtools:
+
+install.packages("devtools")
+
+library("devtools")
+
+devtools::install_github("jedazard/PRIMsrc")
+
+================
+### Requirements
+
+PRIMsrc 0.6.3 requires R-3.0.2 (2013-09-25). It was built and tested under R-devel (2015-11-04 r69597) and Travis CI. 
+
+Installation has been tested on Windows, Linux, OSX and Solaris platforms. 
+See [CRAN Package Check Results](https://cran.r-project.org/web/checks/check_results_PRIMsrc.html).
+
+=========
+### Usage
+
+- To load the PRIMsrc library in an R session and start using it:
+
+library("PRIMsrc")
+
+- Check the package news with the R command:
+
+PRIMsrc.news()
+
+- Check on how to cite the package with the R command:
+
+citation("PRIMsrc")
+
+etc...
