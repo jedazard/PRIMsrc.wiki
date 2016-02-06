@@ -9,7 +9,7 @@ _Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](ht
 Thanks to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg) for this picture below. The sunrise over the mountain picks illustrates how light can uncover structures or extreme heights just like we do in data bump hunting. 
 ***
 
-![Purple Mountain Majesties _ By Bill Wight](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
+![Purple Mountain Majesties](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
 
 # PRIMsrc: 
 
