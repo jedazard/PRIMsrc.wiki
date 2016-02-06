@@ -6,7 +6,7 @@ This is home of the future software wiki page, currently under initial setup/con
 ***
 _Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages.
 
-Thanks to Bill Wight (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg) for this picture below. The sunrise over the mountain picks illustrates how light can uncover structures or extreme heights just like we do in data bump hunting. 
+Thanks to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg) for this picture below. The sunrise over the mountain picks illustrates how light can uncover structures or extreme heights just like we do in data bump hunting. 
 ***
 
 ![Purple Mountain Majesties _ By Bill Wight](http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg)
