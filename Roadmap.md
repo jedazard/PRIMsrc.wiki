@@ -1,9 +1,8 @@
-### Details of change log since initial release to CRAN (2015-07-28):
-[here](https://cran.r-project.org/web/packages/PRIMsrc/NEWS).
+### [Change log](https://cran.r-project.org/web/packages/PRIMsrc/NEWS) since initial release to CRAN on 2015-07-28.
 
 ***
 
-### Main changes since inception:
+### Main changes since inception on 2015-01-20:
 
 Date   : 2015-01-20
 o RELEASE 0.1.0
