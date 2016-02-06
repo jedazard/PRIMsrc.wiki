@@ -7,11 +7,8 @@ This is the future place that will lay out the roadmap of my project, show the c
 _Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages.
 
 Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg) for this picture below (that I've edited a bit). The sunshine over the mountain picks illustrates how light can uncover structures or extreme heights just like we do with PRIMsrc in data bump hunting.
-***
-
 ![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
-
-# PRIMsrc: 
+***
 
 * [[Why use PRIMsrc]]? 
 * [[Ways to support PRIMsrc]]
