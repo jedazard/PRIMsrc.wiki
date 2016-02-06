@@ -1,4 +1,4 @@
-### Publications using PRIMsrc
+### Full publication history using PRIMsrc
 
 Open access to companion papers (accepted for publication):
 
