@@ -1,10 +1,10 @@
 ### Details of change log since initial release to CRAN (2015-07-28):
 [here](https://cran.r-project.org/web/packages/PRIMsrc/NEWS).
 
+***
 
 ### Main changes since inception:
 
----------------------------------------------------------------------------------
 Date   : 2015-01-20
 o RELEASE 0.1.0
 * Initial release to GitHub.
@@ -177,4 +177,3 @@ o RELEASE 0.6.3
   averaged covariate traces, box membership indicators and box decision rules.  
 * Updates in the CITATION file.  
 * Built and tested under R-devel (2015-11-04 r69597) and release update to GitHub.
----------------------------------------------------------------------------------
