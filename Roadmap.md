@@ -4,16 +4,16 @@
 
 ### Main changes since inception on 2015-01-20:
 
-Date   : 2015-01-20   RELEASE 0.1.0
+Date : 2015-01-20 : RELEASE 0.1.0
 * Initial release to GitHub.
 * Built and tested under R 3.1.2 and release update to GitHub.
 
 ***
-Date   : 2015-01-22   RELEASE 0.2.0
+Date : 2015-01-22 : RELEASE 0.2.0
 * Built and tested under R 3.1.2 and release update to GitHub.
 
 ***
-Date   : 2015-02-01   RELEASE 0.3.0
+Date : 2015-02-01 : RELEASE 0.3.0
 * Minor updates in the manual, email and version number.
 - Built and tested under R 3.1.2 and release update to GitHub.
 
@@ -41,7 +41,7 @@ Date   : 2015-02-27   RELEASE 0.4.0
 * Built and tested under R 3.1.2 and release update to GitHub.
 
 ***
-Date   : 2015-03-04   RELEASE 0.5.0
+Date : 2015-03-04 : RELEASE 0.5.0
 * Change of package name and GitHub repository name from PrimSRC to PRIMsrc.
 * Added CRAN/GitHub subfolder doc for PDF documentation files 
   (including manual and applied study abstract).
@@ -55,13 +55,13 @@ Date   : 2015-03-04   RELEASE 0.5.0
 * Built and tested under R 3.1.2 and release update to GitHub.
 
 ***
-Date   : 2015-03-16   RELEASE 0.5.3
+Date : 2015-03-16 : RELEASE 0.5.3
 * Added S3-generic 'summary' function.
 * Added S3-generic 'predict' function.
 * Built and tested under R 3.1.2 and release update to GitHub.
 
 ***
-Date   : 2015-04-10   RELEASE 0.5.5
+Date : 2015-04-10 : RELEASE 0.5.5
 * Removed argument 'discr' in the main function: no special rounding of discrete covariate 
   decision rules is done any longer.
 * Made the internal variable selection procedure conditional on whether p <= n or not.
@@ -72,7 +72,7 @@ Date   : 2015-04-10   RELEASE 0.5.5
 * Built and tested under R 3.1.2 and release update to GitHub.
 
 ***
-Date   : 2015-06-19   RELEASE 0.5.6
+Date : 2015-06-19 : RELEASE 0.5.6
 * Correction/extension of internal variable pre-selection procedure by cross-validing 
   both parameters alpha (mixing) and lambda (shrinkage) of the 'glmnet' package. 
   This allows to get true lasso-ridge shrinkage estimates.
@@ -82,7 +82,7 @@ Date   : 2015-06-19   RELEASE 0.5.6
 * Built and tested under R 3.0.2 and release update to GitHub.
 
 ***
-Date   : 2015-07-28   RELEASE 0.5.7
+Date : 2015-07-28 : RELEASE 0.5.7
 * Compliance with new R CMD check, which now checks code usage via 'codetools'.
   Functions and packages from default packages other than base which are used in the package
   code are now imported via the package namespace file (NAMESPACE).
@@ -94,7 +94,7 @@ Date   : 2015-07-28   RELEASE 0.5.7
 * Initial release to CRAN and update to GitHub.
 
 ***
-Date   : 2015-08-28   RELEASE 0.5.8
+Date : 2015-08-28 : RELEASE 0.5.8
 * Removed pre-selection of variables (covariates) by regular Cox-regression
   and made the remaining Elastic-Net pre-selection of variables optional by
   passing an additional argument in the main function sbh().
@@ -107,7 +107,7 @@ Date   : 2015-08-28   RELEASE 0.5.8
 * Built and tested under R-devel (2015-08-02 r68804) and release update to GitHub.
 
 ***
-Date   : 2015-09-07   RELEASE 0.5.9
+Date : 2015-09-07 : RELEASE 0.5.9
 * Replaced plotting function plot_scatter(...) by S3-generic `plot` function.
 * Corrected all plotting functions for the case of a NULL graphical device.
 * Cross-validated estimates of box endpoint quantities of interest now contains 
@@ -117,7 +117,7 @@ Date   : 2015-09-07   RELEASE 0.5.9
 * Built and tested under R-devel (2015-08-02 r68804) and release update to GitHub.
 
 ***
-Date   : 2015-09-15   RELEASE 0.6.0
+Date : 2015-09-15 : RELEASE 0.6.0
 * The matrix of original dataset is now returned by the main function sbh() 
   and not the submatrix of pre-selected covariates only.
 * Corrected bugs in the output of main function sbh(): 
@@ -133,7 +133,7 @@ Date   : 2015-09-15   RELEASE 0.6.0
 * Built and tested under R-devel (2015-09-14 r69384) and release update to GitHub.
 
 ***
-Date   : 2015-10-11   RELEASE 0.6.2
+Date : 2015-10-11 : RELEASE 0.6.2
 * Rename example datasets #4 and #5 into #1b and #4, respectively, 
   for consistency with companion article.
 * Added argument `decimals` to main function sbh() to output results in
@@ -147,7 +147,7 @@ Date   : 2015-10-11   RELEASE 0.6.2
 * Built and tested under R-devel (2015-09-14 r69384) and release update to GitHub.
 
 ***
-Date   : 2015-11-16   RELEASE 0.6.3
+Date : 2015-11-16 : RELEASE 0.6.3
 * Changed random splitting in the cross-validation step to random stratified splitting 
   with/by conservation of events.
 * Changed default values of metaparameters `alpha` to 0.05 (instead of 0.10) 
