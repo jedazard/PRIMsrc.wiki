@@ -9,16 +9,19 @@ Date   : 2015-01-20
 o RELEASE 0.1.0
 * Initial release to GitHub.
 * Built and tested under R 3.1.2 and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-01-22
 o RELEASE 0.2.0
 * Built and tested under R 3.1.2 and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-02-01
 o RELEASE 0.3.0
 * Minor updates in the manual, email and version number.
 - Built and tested under R 3.1.2 and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-02-27
 o RELEASE 0.4.0
 - Extension to high-dimensional p > n and p >> n cases by adding an 
@@ -41,7 +44,8 @@ o RELEASE 0.4.0
 * Minor updates, bugs and code improvements in sbh(...) and internal peel.box(...) functions.
 * Updated manual, version number.
 * Built and tested under R 3.1.2 and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-03-04
 o RELEASE 0.5.0
 * Change of package name and GitHub repository name from PrimSRC to PRIMsrc.
@@ -55,13 +59,15 @@ o RELEASE 0.5.0
 * Implementation of plotting device now internal to all plotting functions.
 * Removed internal functions from the manual, updated manual, version number.
 * Built and tested under R 3.1.2 and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-03-16
 o RELEASE 0.5.3
 * Added S3-generic 'summary' function.
 * Added S3-generic 'predict' function.
 * Built and tested under R 3.1.2 and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-04-10
 o RELEASE 0.5.5
 * Removed argument 'discr' in the main function: no special rounding of discrete covariate 
@@ -72,7 +78,8 @@ o RELEASE 0.5.5
 * Corrected pre-selected variable output.
 * Several minor bugs corrected.
 * Built and tested under R 3.1.2 and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-06-19
 o RELEASE 0.5.6
 * Correction/extension of internal variable pre-selection procedure by cross-validing 
@@ -82,7 +89,8 @@ o RELEASE 0.5.6
 * Minor improvement in internal function cv.folds.
 * Added vignettes
 * Built and tested under R 3.0.2 and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-07-28
 o RELEASE 0.5.7
 * Compliance with new R CMD check, which now checks code usage via 'codetools'.
@@ -94,7 +102,8 @@ o RELEASE 0.5.7
   as new peeling criterion option in the PRSP algorithm.
 * Built and tested under R-devel (2015-07-20 r68705). 
 * Initial release to CRAN and update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-08-28
 o RELEASE 0.5.8
 * Removed pre-selection of variables (covariates) by regular Cox-regression
@@ -107,7 +116,8 @@ o RELEASE 0.5.8
 * Changed main argument of plot functions from `x` to `object`.
 * Minor corrections in the manual.
 * Built and tested under R-devel (2015-08-02 r68804) and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-09-07
 o RELEASE 0.5.9
 * Replaced plotting function plot_scatter(...) by S3-generic `plot` function.
@@ -117,7 +127,8 @@ o RELEASE 0.5.9
 * Minor updates and corrections in the outputs of S3-generic functions.
 * Minor updates and corrections in the documentation file and manual.
 * Built and tested under R-devel (2015-08-02 r68804) and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-09-15
 o RELEASE 0.6.0
 * The matrix of original dataset is now returned by the main function sbh() 
@@ -133,7 +144,8 @@ o RELEASE 0.6.0
 * Updated S3-generic 'summary' and 'print' functions.
 * Minor updates and corrections in the documentation file and manual.
 * Built and tested under R-devel (2015-09-14 r69384) and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-10-11
 o RELEASE 0.6.2
 * Rename example datasets #4 and #5 into #1b and #4, respectively, 
@@ -147,7 +159,8 @@ o RELEASE 0.6.2
 * Minor improvement in output plot axes names of plot_boxtrace() function.  
 * Updates of corresponding modifications in the documentation file and manual.
 * Built and tested under R-devel (2015-09-14 r69384) and release update to GitHub.
----------------------------------------------------------------------------------
+***
+
 Date   : 2015-11-16
 o RELEASE 0.6.3
 * Changed random splitting in the cross-validation step to random stratified splitting 
