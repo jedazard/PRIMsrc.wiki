@@ -13,8 +13,8 @@ Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e8
 * [[Why use PRIMsrc]]? 
 * [[Ways to support PRIMsrc]]
 * [[How to improve PRIMsrc documentation|Improving the PRIMsrc documentation]]
-* [[Publications with PRIMsrc|Publication-list]]
-* [[PRIMsrc case studies|Cases-list]]
+* [[Publications with PRIMsrc|Publications]]
+* [[PRIMsrc case studies|Cases]]
 * [[Roadmap|Roadmap]]
 * [[FAQ]]
 
