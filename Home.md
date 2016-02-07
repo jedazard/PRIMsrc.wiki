@@ -34,12 +34,12 @@ Available are also 5 synthetic datasets and 2 real datasets including altogether
 ================
 ### Installation
 
-- To install PRIMsrc from CRAN, simply download and install the current version (0.6.3) from the CRAN repository:
+* To install PRIMsrc from CRAN, simply download and install the current version (0.6.3) from the CRAN repository:
 
 install.packages("PRIMsrc")
 
 
-- Alternatively, you can install the most up-to-date version (0.6.3) from GitHub, using devtools:
+* Alternatively, you can install the most up-to-date version (0.6.3) from GitHub, using devtools:
 
 install.packages("devtools")
 
@@ -61,15 +61,15 @@ See [Travis CI build Results](https://travis-ci.org/jedazard/PRIMsrc.png?branch=
 =========
 ### Usage
 
-- To load the PRIMsrc library in an R session and start using it:
+* To load the PRIMsrc library in an R session and start using it:
 
 library("PRIMsrc")
 
-- Check the package news with the R command:
+* Check the package news with the R command:
 
 PRIMsrc.news()
 
-- Check on how to cite the package with the R command:
+* Check on how to cite the package with the R command:
 
 citation("PRIMsrc")
 
