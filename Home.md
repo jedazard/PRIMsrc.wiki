@@ -56,7 +56,7 @@ Installation has been tested on Windows, Linux, OSX and Solaris platforms.
 
 See [CRAN Package Check Results](https://cran.r-project.org/web/checks/check_results_PRIMsrc.html).
 
-See [Travis CI build Results](https://travis-ci.org/jedazard/PRIMsrc.png?branch=master)]
+See [Travis CI build Results](https://travis-ci.org/jedazard/PRIMsrc.png?branch=master)
 
 =========
 ### Usage
