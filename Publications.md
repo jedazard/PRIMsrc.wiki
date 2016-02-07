@@ -1,4 +1,4 @@
-### Full publication history of seminal papers (open access to companion papers):
+### Publication history of seminal papers (open access to companion papers):
 
 - [Statistical Analysis and Data Mining (2015-12-09)](http://onlinelibrary.wiley.com/wol1/doi/10.1002/sam.11301/full). 
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301).
@@ -12,6 +12,6 @@ The ASA Proceedings of the annual Joint Statistical Meetings (Seattle, WA, USA).
 - [JSM (2014)](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
 The ASA Proceedings of the annual Joint Statistical Meetings (Boston, MA, USA).
 
-### Full publication history of papers using PRIMsrc: 
+### Publication history of papers using PRIMsrc: 
 
 (to appear)
