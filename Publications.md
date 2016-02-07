@@ -1,4 +1,4 @@
-### Publication history of seminal papers (open access to companion papers):
+### Publication history of seminal papers (open access):
 
 - [Statistical Analysis and Data Mining (2015-12-09)](http://onlinelibrary.wiley.com/wol1/doi/10.1002/sam.11301/full). 
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301).
