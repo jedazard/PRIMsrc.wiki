@@ -1,4 +1,4 @@
-============
+***
 ### Branches
 
 The default branch (master) hosts the current development release (version 
@@ -20,28 +20,27 @@ Concordance Error Rate (CER), Log-Rank Test (LRT), or Log-Hazard Ratio (LHR) (se
 
 - The second branch (unified) will host the future complete version of the code (version 1.0.0), including undirected peeling search by Patient Rule Induction Method (PRIM) that will allow the unified treatment of bump hunting for every type of common response: Survival, Regression and Classification (SRC).
 
-============
+***
 ### [Change log](https://cran.r-project.org/web/packages/PRIMsrc/NEWS) since initial release to CRAN on 2015-07-28.
 
-***
 
-============
+***
 ### Main changes since inception on 2015-01-20:
 
 Date : 2015-01-20 : RELEASE 0.1.0
 * Initial release to GitHub.
 * Built and tested under R 3.1.2 and release update to GitHub.
 
-***
+============
 Date : 2015-01-22 : RELEASE 0.2.0
 * Built and tested under R 3.1.2 and release update to GitHub.
 
-***
+============
 Date : 2015-02-01 : RELEASE 0.3.0
 * Minor updates in the manual, email and version number.
 - Built and tested under R 3.1.2 and release update to GitHub.
 
-***
+============
 Date   : 2015-02-27   RELEASE 0.4.0
 - Extension to high-dimensional p > n and p >> n cases by adding an 
   internal variable selection procedure using the Elasticnet-Regularized Cox Regression 
@@ -64,7 +63,7 @@ Date   : 2015-02-27   RELEASE 0.4.0
 * Updated manual, version number.
 * Built and tested under R 3.1.2 and release update to GitHub.
 
-***
+============
 Date : 2015-03-04 : RELEASE 0.5.0
 * Change of package name and GitHub repository name from PrimSRC to PRIMsrc.
 * Added CRAN/GitHub subfolder doc for PDF documentation files 
@@ -78,13 +77,13 @@ Date : 2015-03-04 : RELEASE 0.5.0
 * Removed internal functions from the manual, updated manual, version number.
 * Built and tested under R 3.1.2 and release update to GitHub.
 
-***
+============
 Date : 2015-03-16 : RELEASE 0.5.3
 * Added S3-generic 'summary' function.
 * Added S3-generic 'predict' function.
 * Built and tested under R 3.1.2 and release update to GitHub.
 
-***
+============
 Date : 2015-04-10 : RELEASE 0.5.5
 * Removed argument 'discr' in the main function: no special rounding of discrete covariate 
   decision rules is done any longer.
@@ -95,7 +94,7 @@ Date : 2015-04-10 : RELEASE 0.5.5
 * Several minor bugs corrected.
 * Built and tested under R 3.1.2 and release update to GitHub.
 
-***
+============
 Date : 2015-06-19 : RELEASE 0.5.6
 * Correction/extension of internal variable pre-selection procedure by cross-validing 
   both parameters alpha (mixing) and lambda (shrinkage) of the 'glmnet' package. 
@@ -105,7 +104,7 @@ Date : 2015-06-19 : RELEASE 0.5.6
 * Added vignettes
 * Built and tested under R 3.0.2 and release update to GitHub.
 
-***
+============
 Date : 2015-07-28 : RELEASE 0.5.7
 * Compliance with new R CMD check, which now checks code usage via 'codetools'.
   Functions and packages from default packages other than base which are used in the package
@@ -117,7 +116,7 @@ Date : 2015-07-28 : RELEASE 0.5.7
 * Built and tested under R-devel (2015-07-20 r68705). 
 * Initial release to CRAN and update to GitHub.
 
-***
+============
 Date : 2015-08-28 : RELEASE 0.5.8
 * Removed pre-selection of variables (covariates) by regular Cox-regression
   and made the remaining Elastic-Net pre-selection of variables optional by
@@ -130,7 +129,7 @@ Date : 2015-08-28 : RELEASE 0.5.8
 * Minor corrections in the manual.
 * Built and tested under R-devel (2015-08-02 r68804) and release update to GitHub.
 
-***
+============
 Date : 2015-09-07 : RELEASE 0.5.9
 * Replaced plotting function plot_scatter(...) by S3-generic `plot` function.
 * Corrected all plotting functions for the case of a NULL graphical device.
@@ -140,7 +139,7 @@ Date : 2015-09-07 : RELEASE 0.5.9
 * Minor updates and corrections in the documentation file and manual.
 * Built and tested under R-devel (2015-08-02 r68804) and release update to GitHub.
 
-***
+============
 Date : 2015-09-15 : RELEASE 0.6.0
 * The matrix of original dataset is now returned by the main function sbh() 
   and not the submatrix of pre-selected covariates only.
@@ -156,7 +155,7 @@ Date : 2015-09-15 : RELEASE 0.6.0
 * Minor updates and corrections in the documentation file and manual.
 * Built and tested under R-devel (2015-09-14 r69384) and release update to GitHub.
 
-***
+============
 Date : 2015-10-11 : RELEASE 0.6.2
 * Rename example datasets #4 and #5 into #1b and #4, respectively, 
   for consistency with companion article.
@@ -170,7 +169,7 @@ Date : 2015-10-11 : RELEASE 0.6.2
 * Updates of corresponding modifications in the documentation file and manual.
 * Built and tested under R-devel (2015-09-14 r69384) and release update to GitHub.
 
-***
+============
 Date : 2015-11-16 : RELEASE 0.6.3
 * Changed random splitting in the cross-validation step to random stratified splitting 
   with/by conservation of events.
