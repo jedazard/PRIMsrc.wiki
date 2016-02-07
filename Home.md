@@ -38,6 +38,7 @@ Available are also 5 synthetic datasets and 2 real datasets including altogether
 
 install.packages("PRIMsrc")
 
+
 - Alternatively, you can install the most up-to-date version (0.6.3) from GitHub, using devtools:
 
 install.packages("devtools")
