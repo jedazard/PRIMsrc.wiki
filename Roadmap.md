@@ -13,6 +13,12 @@ At this point, this is done by a cross-validated penalization of the partial lik
 
 In this version, the bump hunting procedure and the cross-validation procedures that control the model size and model peeling length are carried out by two separate procedures within a single main function `sbh()` that generates a unique S3-class object 'PRSP'.  
 
+- The first branch (devel) hosts a development version of the code (version 0.7.0) that is more rigorous and modular. 
+Here, a single internal cross-validation procedure is carried out to simultaneously control model size (#covariates) and model complexity (#peeling steps) before the model is fit. 
+Specifically, it does a univariate bump hunting variable selection procedure, where model size and model complexity are simultaneously optimized using the cross-validation criterion of choice: 
+Concordance Error Rate (CER), Log-Rank Test (LRT), or Log-Hazard Ratio (LHR) (see companion paper below for details).
+
+- The second branch (unified) will host the future complete version of the code (version 1.0.0), including undirected peeling search by Patient Rule Induction Method (PRIM) that will allow the unified treatment of bump hunting for every type of common response: Survival, Regression and Classification (SRC).
 
 ============
 ### [Change log](https://cran.r-project.org/web/packages/PRIMsrc/NEWS) since initial release to CRAN on 2015-07-28.
