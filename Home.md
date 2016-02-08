@@ -8,7 +8,8 @@ This is the place of the Wiki webpage of [`PRIMsrc`](https://github.com/jedazard
 ### _Idea_
 
 The sunshine over the mountain range illustrates how the Sun can uncover and highlights picks, highlands and valleys just like we want to do for structures and local/global extrema in the data by using a Bump Hunting approach with PRIMsrc.
-(permission pending)
+![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Touch_of_Pink_On_The_Grand.jpg)
+(Bill Wight Photography Copyright 2015 with permission)
 
 ***
 ### _Map_
@@ -23,4 +24,4 @@ The sunshine over the mountain range illustrates how the Sun can uncover and hig
 * [[FAQ|FAQ]]
 
 ### _Acknowledgements_
-I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to professional photographer [Bill Wight] (https://www.flickr.com/photos/wwwca/) for this picture above (that I've edited a bit). 
+I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to professional photographer [Bill Wight CA] (https://www.flickr.com/photos/wwwca/) for this picture above. 
