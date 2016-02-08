@@ -11,7 +11,6 @@ _Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](ht
 The sunshine over the mountain picks illustrates how light can uncover structures or extreme heights just like we do with PRIMsrc in data bump hunting.
 ![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
 
-***
 * [[Why use PRIMsrc|Why use PRIMsrc]]
 * [[Ways to support PRIMsrc|Ways to support PRIMsrc]]
 * [[How to improve PRIMsrc|How to improve PRIMsrc]]
