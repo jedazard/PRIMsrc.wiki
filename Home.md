@@ -1,11 +1,11 @@
 ***
-Welcome to Wiki PRIMsrc!
+### Welcome to Wiki PRIMsrc!
 
 This is the future place of the Wiki webpage that will lay out the roadmap of my project, show the current status, provide support (usage and development), document usage with examples and illustrate with publications and case studies using [`PRIMsrc`](https://github.com/jedazard/PRIMsrc). It is currently under initial setup/construction, so come back soon, but if you are interested in improving PRIMsrc right now, start editing it. Thanks for your contribution!
 ;-)
 
 ***
-_Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg) for this picture below (that I've edited a bit). 
+### _Acknowledgements_: I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg) for this picture below (that I've edited a bit). 
 
 ***
 The sunshine over the mountain illustrates how light can uncover picks, ridges and extreme heights just like we do for structures and local/global extrema in the data by using bump hunting with PRIMsrc.
