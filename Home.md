@@ -45,19 +45,4 @@ See [CRAN Package Check Results](https://cran.r-project.org/web/checks/check_res
 
 See [Travis CI build Results](https://travis-ci.org/jedazard/PRIMsrc.png?branch=master)
 
-=========
-### Usage
 
-* To load the PRIMsrc library in an R session and start using it:
-
-`library("PRIMsrc")`
-
-* Check the package news with the R command:
-
-`PRIMsrc.news()`
-
-* Check on how to cite the package with the R command:
-
-`citation("PRIMsrc")`
-
-etc...
