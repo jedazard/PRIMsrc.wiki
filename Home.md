@@ -12,13 +12,13 @@ The sunshine over the mountain range illustrates how the Sun can uncover and hig
 
 ***
 ### _Map_
-* [[Why use PRIMsrc|Why use PRIMsrc]]
+* [[Why Use PRIMsrc|Why Use PRIMsrc]]
 * [[Ways to support PRIMsrc|Ways to support PRIMsrc]]
-* [[How to improve PRIMsrc|How to improve PRIMsrc]]
+* [[How to Improve PRIMsrc|How to Improve PRIMsrc]]
 * [[Installation & Requirements|Installation & Requirements]]
 * [[Documentation and Examples|Documentation and Examples]]
 * [[Publications with PRIMsrc|Publications]]
-* [[PRIMsrc case studies|Cases]]
+* [[PRIMsrc Case Studies|Cases]]
 * [[Roadmap|Roadmap]]
 * [[FAQ|FAQ]]
 
