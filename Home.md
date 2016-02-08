@@ -10,6 +10,8 @@ This is the future place of the Wiki webpage that will lay out the roadmap of my
 The sunshine over the mountain illustrates how light can uncover picks, ridges and extreme heights just like we do for structures and local/global extrema in the data by using bump hunting with PRIMsrc.
 ![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
 
+***
+### _Map_
 * [[Why use PRIMsrc|Why use PRIMsrc]]
 * [[Ways to support PRIMsrc|Ways to support PRIMsrc]]
 * [[How to improve PRIMsrc|How to improve PRIMsrc]]
