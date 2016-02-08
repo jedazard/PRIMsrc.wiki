@@ -1,7 +1,7 @@
 ***
 ### Welcome to Wiki PRIMsrc!
 
-This is the future place of the Wiki webpage that will lay out the roadmap of my project, show the current status, provide support (usage and development), document usage with examples and illustrate with publications and case studies using [`PRIMsrc`](https://github.com/jedazard/PRIMsrc). It is currently under initial setup/construction, so come back soon, but if you are interested in improving PRIMsrc right now, start editing it. Thanks for your contribution!
+This is the future place of the Wiki webpage that will lay out the roadmap of my project, show the current status, provide support (usage and development), document usage with examples and illustrate with publications and case studies using [`PRIMsrc`](https://github.com/jedazard/PRIMsrc). It currently is under initial setup/construction, so come back soon. Now, if you are interested in improving PRIMsrc right now, please start editing it and thanks for your contribution!
 ;-)
 
 ***
