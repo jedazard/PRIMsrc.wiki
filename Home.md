@@ -8,7 +8,6 @@ This is the place of the Wiki webpage of [`PRIMsrc`](https://github.com/jedazard
 ### _Idea_
 
 The sunshine over the mountain range illustrates how the Sun can uncover and highlights picks, highlands and valleys just like we want to do for structures and local/global extrema in the data by using a Bump Hunting approach with PRIMsrc.
-%![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
 
 ***
 ### _Map_
