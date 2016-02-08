@@ -23,4 +23,4 @@ The sunshine over the mountain range illustrates how the Sun can uncover and hig
 * [[FAQ|FAQ]]
 
 ### _Acknowledgements_
-I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e83b219eb3ade3348cc11f7cb81bff3_large.jpg) for this picture above (that I've edited a bit). 
+I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to professional photographer [Bill Wight] (https://www.flickr.com/photos/wwwca/) for this picture above (that I've edited a bit). 
