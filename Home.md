@@ -10,7 +10,7 @@ Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e8
 ![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/pic/Purple_Mountain_Magesties.jpg)
 ***
 
-* [[Why use PRIMsrc|Why use PRIMsrc]]? 
+* [[Why use PRIMsrc|Why use PRIMsrc]]
 * [[Ways to support PRIMsrc|Ways to support PRIMsrc]]
 * [[How to improve PRIMsrc|[How to improve PRIMsrc]]
 * [[Publications with PRIMsrc|Publications]]
