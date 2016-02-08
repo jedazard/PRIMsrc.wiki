@@ -14,6 +14,7 @@ Thanks also to [Bill Wight] (http://pixdaus.com/files/items/pics/8/93/169893_4e8
 * [[Ways to support PRIMsrc|Ways to support PRIMsrc]]
 * [[How to improve PRIMsrc|How to improve PRIMsrc]]
 * [[Installation & Requirements|Installation & Requirements]]
+* [[Documentation and Examples|Documentation and Examples]]
 * [[Publications with PRIMsrc|Publications]]
 * [[PRIMsrc case studies|Cases]]
 * [[Roadmap|Roadmap]]
