@@ -18,7 +18,7 @@ The sunshine over the mountain range illustrates how the Sun can uncover and hig
 * [[Installation & Requirements|Installation & Requirements]]
 * [[Documentation and Examples|Documentation and Examples]]
 * [[Publications with PRIMsrc|Publications]]
-* [[PRIMsrc Case Studies|Cases]]
+* [[PRIMsrc Case Studies|Case Studies]]
 * [[Roadmap|Roadmap]]
 * [[FAQ|FAQ]]
 
