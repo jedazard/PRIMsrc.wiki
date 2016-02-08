@@ -11,7 +11,7 @@ The sunshine over the mountain range illustrates how the Sun can uncover and hig
 
 ![Bump/Heights Hunting](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Touch_of_Pink_On_The_Grand.jpg)
 
-(Bill Wight Photography Copyright 2015 with permission)
+([Bill Wight Photography] (https://www.flickr.com/photos/wwwca/), Copyright 2015, with permission)
 
 ***
 ### _Map_
