@@ -21,10 +21,6 @@ Concordance Error Rate (CER), Log-Rank Test (LRT), or Log-Hazard Ratio (LHR) (se
 - The second branch (unified) will host the future complete version of the code (version 1.0.0), including undirected peeling search by Patient Rule Induction Method (PRIM) that will allow the unified treatment of bump hunting for every type of common response: Survival, Regression and Classification (SRC).
 
 ***
-### [Change log](https://cran.r-project.org/web/packages/PRIMsrc/NEWS) since initial release to CRAN on 2015-07-28.
-
-
-***
 ### Main changes since inception on 2015-01-20:
 
 Date : 2015-01-20 : RELEASE 0.1.0
