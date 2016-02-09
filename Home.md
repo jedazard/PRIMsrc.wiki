@@ -34,7 +34,7 @@ exceeds or dominates that of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
 
 ***
 ### _Map_
-* [[Why Use PRIMsrc | Why Use PRIMsrc]]
+* [[Why Use PRIMsrc | 0-Why Use PRIMsrc]]
 * [[Ways to support PRIMsrc | Ways to support PRIMsrc]]
 * [[How to Improve PRIMsrc | How to Improve PRIMsrc]]
 * [[Documentation and Manual | Documentation and Manual]]
