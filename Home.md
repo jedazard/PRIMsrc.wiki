@@ -7,7 +7,7 @@ This Wiki webpage lays out the roadmap of my project, shows the current status, 
 ***
 ### _Idea_
 
-The sunshine over the mountain range illustrates how the Sun can highlights peaks and uncover highlands and valleys, just like we want to do for data structures and local/global extrema by using a Bump Hunting approach with PRIMsrc.
+The sunshine over the mountain range illustrates how light can uncover peaks, highlands and valleys, just like we want to do for data structures and local/global extrema by using a Bump Hunting approach with PRIMsrc.
 
 ![Mountain_Range](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Mountain_Range.jpg)
 
