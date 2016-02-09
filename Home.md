@@ -34,15 +34,16 @@ exceeds or dominates that of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
 
 ***
 ### _Map_
-* [[Why Use PRIMsrc | 0-Why Use PRIMsrc]]
-* [[Ways to support PRIMsrc | Ways to support PRIMsrc]]
-* [[How to Improve PRIMsrc | How to Improve PRIMsrc]]
-* [[Documentation and Manual | Documentation and Manual]]
-* [[Examples | Examples]]
-* [[Publications with PRIMsrc | Publications]]
-* [[PRIMsrc Case Studies | Case Studies]]
-* [[Roadmap | Roadmap]]
-* [[FAQ | FAQ]]
+* [[Why Use PRIMsrc | 1-Why Use PRIMsrc]]
+* [[Documentation and Manual | 2-Documentation and Manual]]
+* [[Examples | 3-Examples]]
+* [[Publications with PRIMsrc | 4-Publications]]
+* [[PRIMsrc Case Studies | 5-Case Studies]]
+* [[Roadmap | 6-Roadmap]]
+* [[FAQ | 7-FAQ]]
+* [[How to Improve PRIMsrc | 8-How to Improve PRIMsrc]]
+* [[Ways to support PRIMsrc | 9-Ways to support PRIMsrc]]
+
 
 ### _Acknowledgements_
 I want to thank [Hadley Wickham](http://had.co.nz/) for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to professional photographer [Bill Wight CA] (https://www.flickr.com/photos/wwwca/) for this picture above. 
