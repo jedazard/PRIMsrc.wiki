@@ -20,6 +20,3 @@ Available are also 5 synthetic datasets and 2 real datasets including altogether
 `citation("PRIMsrc")`
 
 etc...
-
-============
-### Examples
