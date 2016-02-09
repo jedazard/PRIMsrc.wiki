@@ -5,18 +5,4 @@ All the codes are in the R folder and a manual (PRIMsrc.pdf) details the end-use
 Available are also 5 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for p < n, p > n and p >> n cases). See the "PRIMsrc-package" introduction section of the manual for more details and examples.
 
 =========
-### Usage
-
-* To load the PRIMsrc library in an R session and start using it:
-
-`library("PRIMsrc")`
-
-* Check the package news with the R command:
-
-`PRIMsrc.news()`
-
-* Check on how to cite the package with the R command:
-
-`citation("PRIMsrc")`
-
-etc...
+### Manual
