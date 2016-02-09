@@ -14,6 +14,25 @@ The sunshine over the mountain range illustrates how the Sun can highlights pick
 ([Bill Wight Photography] (https://www.flickr.com/photos/wwwca/), Copyright 2015, with permission)
 
 ***
+### _Description_
+
+PRIMsrc performs a unified treatment of Bump 
+Hunting by Patient Rule Induction Method (PRIM) in Survival, Regression and 
+Classification settings (SRC). The method generates decision rules 
+delineating a region in the predictor space, where the response is larger 
+than its average over the entire space. The region is shaped as a 
+hyperdimensional box or hyperrectangle that is not necessarily contiguous. 
+
+***
+### _Assumptions_
+Assumptions are that the multivariate input covariates can be discrete or 
+continuous and the univariate response variable can be discrete 
+(Classification), continuous (Regression) or a time-to event, possibly 
+censored (Survival). It is intended to handle low and high-dimensional 
+multivariate datasets, including the situation where the number of covariates 
+exceeds or dominates that of samples (_p_ > _n_ or _p_ >> _n_ paradigm). 
+
+***
 ### _Map_
 * [[Why Use PRIMsrc | Why Use PRIMsrc]]
 * [[Ways to support PRIMsrc | Ways to support PRIMsrc]]
