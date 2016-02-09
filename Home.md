@@ -15,15 +15,16 @@ The sunshine over the mountain range illustrates how the Sun can highlights pick
 
 ***
 ### _Map_
-* [[Why Use PRIMsrc|Why Use PRIMsrc]]
-* [[Ways to support PRIMsrc|Ways to support PRIMsrc]]
-* [[How to Improve PRIMsrc|How to Improve PRIMsrc]]
-* [[Installation & Requirements|Installation & Requirements]]
-* [[Documentation and Examples|Documentation and Examples]]
-* [[Publications with PRIMsrc|Publications]]
-* [[PRIMsrc Case Studies|Case Studies]]
-* [[Roadmap|Roadmap]]
-* [[FAQ|FAQ]]
+* [[Why Use PRIMsrc | Why Use PRIMsrc]]
+* [[Ways to support PRIMsrc | Ways to support PRIMsrc]]
+* [[How to Improve PRIMsrc | How to Improve PRIMsrc]]
+* [[Installation & Requirements | Installation & Requirements]]
+* [[Documentation and Usage | Documentation and Usage]]
+* [[Examples | Examples]]
+* [[Publications with PRIMsrc | Publications]]
+* [[PRIMsrc Case Studies | Case Studies]]
+* [[Roadmap | Roadmap]]
+* [[FAQ | FAQ]]
 
 ### _Acknowledgements_
 I want to thank Hadley Wickham for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to professional photographer [Bill Wight CA] (https://www.flickr.com/photos/wwwca/) for this picture above. 
