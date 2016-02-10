@@ -13,7 +13,7 @@ The following describes the end-user functions that are needed to run a complete
 
 =========
 1. END-USER FUNCTION FOR PACKAGE NEWS
-      [`PRIMsrc.news()`]
+      [`PRIMsrc.news()`]()
       **Display the `PRIMsrc` Package News**
 
 Function to display the log file \code{NEWS} of updates of the `PRIMsrc` package.
