@@ -15,34 +15,19 @@ The following describes the end-user functions that are needed to run a complete
 =========
 * END-USER FUNCTION FOR PACKAGE NEWS
 
-      [`PRIMsrc.news()`]()
-      **Display the `PRIMsrc` Package News**
-
-Function to display the log file \code{NEWS} of updates of the `PRIMsrc` package.
+      **[`PRIMsrc.news()`]()** Function to display the log file \code{NEWS} of updates of the `PRIMsrc` package.
 
 
 =========
 * END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
 
-      [`summary()`]()
-      **Summary Function**
+      **[`summary()`]()** S3-generic summary function to summarize the main parameters used to generate the `PRSP` object.
 
-S3-generic summary function to summarize the main parameters used to generate the `PRSP` object.
+      **[`print()`]()** S3-generic print function to display the cross-validated estimated values of the `PRSP` object.
 
-      [`print()`]()
-      **Print Function**
+      **[`plot()`]()** S3-generic plotting function for two-dimensional visualization of original or predicted data scatter as well as cross-validated box vertices of a `PRSP` object. The scatter plot is for a given peeling step of the peeling sequence and a given plane, both specified by the user.
 
-S3-generic print function to display the cross-validated estimated values of the `PRSP` object.
-
-      [`plot()`]()
-      **2D Visualization of Data Scatter and Box Vertices**
-
-S3-generic plotting function for two-dimensional visualization of original or predicted data scatter as well as cross-validated box vertices of a `PRSP` object. The scatter plot is for a given peeling step of the peeling sequence and a given plane, both specified by the user.
-
-      [`predict()`]()
-      **Predict Function**
-
-S3-generic predict function to predict the box membership and box vertices on an independent set.
+      **[`predict()`]()** S3-generic predict function to predict the box membership and box vertices on an independent set.
 
 
 =========
