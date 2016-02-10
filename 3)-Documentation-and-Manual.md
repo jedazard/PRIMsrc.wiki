@@ -5,7 +5,7 @@ Available are also 5 synthetic datasets and 2 real datasets including altogether
 
 
 ***
-### Manual
+### Manual (under construction)
 
 The following describes the end-user functions that are needed to run a complete procedure. The other internal subroutines are not documented in the manual and are not to be called by the end-user at any time. For computational efficiency, some end-user functions offer a parallelization option that is done by passing a few parameters needed to configure a cluster. This is indicated by an asterisk (\* = optionally involving cluster usage). The R features are categorized as follows:
 
@@ -13,7 +13,7 @@ The following describes the end-user functions that are needed to run a complete
 
 =========
 1. END-USER FUNCTION FOR PACKAGE NEWS
-      `[PRIMsrc.news]()`
+      [`PRIMsrc.news()`]
       **Display the `PRIMsrc` Package News**
 
 Function to display the log file \code{NEWS} of updates of the `PRIMsrc` package.
@@ -21,12 +21,12 @@ Function to display the log file \code{NEWS} of updates of the `PRIMsrc` package
 
 =========
 2. END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
-      `[summary]()`
+      [`summary()`]()
       **Summary Function**
 
 S3-generic summary function to summarize the main parameters used to generate the `PRSP` object.
 
-      `[print]()`
+      [`print()`]()
       **Print Function**
 
 S3-generic print function to display the cross-validated estimated values of the `PRSP` object.
