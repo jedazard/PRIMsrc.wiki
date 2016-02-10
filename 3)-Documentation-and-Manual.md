@@ -3,6 +3,7 @@
 All the codes are in the R folder and a manual (PRIMsrc.pdf) details the end-user functions. At this stage and for simplicity in the master branch, there is a unique end-user main function for fitting a cross-validated Survival Bump Hunting model (`sbh(...)`). There are 4 end-user specific plotting functions (`plot_****(...)`) along with 4 S3-generic functions: `summary(...)`, `predict(...)`, `plot(...)` and `print(...)`. 
 Available are also 5 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for _p_ < _n_, _p_ > _n_ and _p_ >> _n_ cases). See the "PRIMsrc-package" introduction section of the manual for more details and examples.
 
+
 ***
 ### Manual
 
@@ -17,7 +18,7 @@ Function to display the log file \code{NEWS} of updates of the \pkg{PRIMsrc} pac
 
 
 =========
-2. END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
+1. 2. END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
       \code{\link[PRIMsrc]{summary}}
       \bold{Summary Function}
 
@@ -40,7 +41,7 @@ S3-generic predict function to predict the box membership and box vertices on an
 
 
 =========
-3. END-USER SURVIVAL BUMP HUNTING FUNCTION
+1. 3. END-USER SURVIVAL BUMP HUNTING FUNCTION
       \code{\link[PRIMsrc]{sbh}} (*)
       \bold{Cross-Validated Survival Bump Hunting}
 
