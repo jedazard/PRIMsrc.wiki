@@ -34,15 +34,15 @@ exceeds or dominates that of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
 
 ***
 ### _Map_
-* [[1-Why Use PRIMsrc | 1-Why Use PRIMsrc]]
-* [[2-Documentation and Manual | 2-Documentation and Manual]]
-* [[3-Examples | 3-Examples]]
-* [[4-Publications with PRIMsrc | 4-Publications]]
-* [[5-PRIMsrc Case Studies | 5-Case Studies]]
-* [[6-Roadmap | 6-Roadmap]]
-* [[7-FAQ | 7-FAQ]]
-* [[8-How to Improve PRIMsrc | 8-How to Improve PRIMsrc]]
-* [[9-Ways to support PRIMsrc | 9-Ways to support PRIMsrc]]
+* [[1) Why Use PRIMsrc | 1) Why Use PRIMsrc]]
+* [[2) Roadmap | 2) Roadmap]]
+* [[3) Documentation and Manual | 3) Documentation and Manual]]
+* [[4) Examples | 4) Examples]]
+* [[5) Publications with PRIMsrc | 5) Publications]]
+* [[6) PRIMsrc Case Studies | 6) Case Studies]]
+* [[7) FAQ | 7) FAQ]]
+* [[8) How to Improve PRIMsrc | 8) How to Improve PRIMsrc]]
+* [[9) Ways to support PRIMsrc | 9) Ways to support PRIMsrc]]
 
 
 ### _Acknowledgements_
