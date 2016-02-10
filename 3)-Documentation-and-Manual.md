@@ -1,4 +1,4 @@
-=================
+1. =================
 ### Documentation
 
 All the codes are in the R folder and a manual (PRIMsrc.pdf) details the end-user functions. At this stage and for simplicity in the master branch, there is a unique end-user main function for fitting a cross-validated Survival Bump Hunting model (`sbh(...)`). There are 4 end-user specific plotting functions (`plot_****(...)`) along with 4 S3-generic functions: `summary(...)`, `predict(...)`, `plot(...)` and `print(...)`. 
@@ -9,13 +9,13 @@ Available are also 5 synthetic datasets and 2 real datasets including altogether
 
 The following describes the end-user functions that are needed to run a complete procedure. The other internal subroutines are not documented in the manual and are not to be called by the end-user at any time. For computational efficiency, some end-user functions offer a parallelization option that is done by passing a few parameters needed to configure a cluster. This is indicated by an asterisk (* = optionally involving cluster usage). The R features are categorized as follows:
 
-
-      \item{END-USER FUNCTION FOR PACKAGE NEWS} \cr
+1. END-USER FUNCTION FOR PACKAGE NEWS
       \code{\link[PRIMsrc]{PRIMsrc.news}}
       \bold{Display the \pkg{PRIMsrc} Package News}\cr
             Function to display the log file \code{NEWS} of updates of the \pkg{PRIMsrc} package.\cr
-            
-      \item{END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION} \cr
+
+
+2. END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
       \code{\link[PRIMsrc]{summary}}
       \bold{Summary Function}\cr
             S3-generic summary function to summarize the main parameters used to generate the \code{PRSP} object.\cr
@@ -35,7 +35,7 @@ The following describes the end-user functions that are needed to run a complete
             S3-generic predict function to predict the box membership and box vertices 
             on an independent set.\cr
   
-      \item{END-USER SURVIVAL BUMP HUNTING FUNCTION} \cr
+3. END-USER SURVIVAL BUMP HUNTING FUNCTION
       \code{\link[PRIMsrc]{sbh}} (*)
       \bold{Cross-Validated Survival Bump Hunting} \cr
             Main end-user function for fitting a cross-validated Survival Bump Hunting (SBH) model.
@@ -55,7 +55,8 @@ The following describes the end-user functions that are needed to run a complete
             workstations on a local and/or remote machine(s), enabling scaling-up with the number of specified CPU cores and efficient 
             parallel execution.\cr
 
-      \item{END-USER PLOTTING FUNCTIONS FOR MODEL VALIDATION AND VISUALIZATION OF RESULTS} \cr
+
+4. END-USER PLOTTING FUNCTIONS FOR MODEL VALIDATION AND VISUALIZATION OF RESULTS
       \code{\link[PRIMsrc]{plot_profile}}
       \bold{Visualization for Model Selection/Validation} \cr
             Function for plotting the cross-validated tuning profiles of a \code{PRSP} object.
@@ -78,13 +79,14 @@ The following describes the end-user functions that are needed to run a complete
             Plot the cross-validated Kaplan-Meir estimates of survival distributions for the highest risk (inbox) versus
             lower-risk (outbox) groups of samples at each iteration of the peeling sequence (inner loop of our PRSP algorithm). \cr
 
-      \item{END-USER DATASETS} \cr
+
+5. END-USER DATASETS
       \code{\link[PRIMsrc]{Synthetic.1}},
       \code{\link[PRIMsrc]{Synthetic.1b}}, 
       \code{\link[PRIMsrc]{Synthetic.2}},
       \code{\link[PRIMsrc]{Synthetic.3}}, 
       \code{\link[PRIMsrc]{Synthetic.4}}
-      \bold{Five Datasets From Simulated Regression Survival Models} \cr
+      \bold{Five Datasets From Simulated Regression Survival Models}
             Five datasets from simulated regression survival models #1-4 as described in Dazard et al. (2015) representing low- and high-dimensional situations, 
             and where regression parameters represent various types of relationship between survival times and covariates including saturated and noisy situations. 
             In three datasets where non-informative noisy covariates were used, these covariates were not part of the design matrix (models #2-3 and #4). 
@@ -97,7 +99,7 @@ The following describes the end-user functions that are needed to run a complete
             or from a multivariate standard normal distribution (model #4).\cr
             
       \code{\link[PRIMsrc]{Real.1}}
-      \bold{Clinical Dataset} \cr
+      \bold{Clinical Dataset}
             Publicly available HIV clinical data from the Women's Interagency HIV cohort Study (WIHS).
             Inclusion criteria of the study were that women at enrolment were (i) alive, (ii) HIV-1 infected, and 
             (iii) free of clinical AIDS symptoms. Women were followed until the first of the following occurred: 
@@ -110,11 +112,10 @@ The following describes the end-user functions that are needed to run a complete
             was whether it is possible to achieve a prognostication of patients for AIDS and HAART.\cr
 
       \code{\link[PRIMsrc]{Real.2}}
-      \bold{Genomic Dataset} \cr
+      \bold{Genomic Dataset}
             Publicly available lung cancer genomic data from the Chemores Cohort Study. This was an integrated study of mRNA, miRNA 
             and clinical variables to characterize the molecular distinctions between squamous cell carcinoma (SCC) 
             and adenocarcinoma (AC) in Non Small Cell Lung Cancer (NSCLC). Tissue samples were analysed from a cohort of 123 patients 
             who underwent complete surgical resection at the Institut Mutualiste Montsouris (Paris, France) between 30 January 2002 and 26 June 2006.
             In this genomic dataset, only the expression levels of Agilent miRNA probes (\eqn{p=939}) were included from the \eqn{n=123} samples of the Chemores cohort. 
-            It represents a situation where the number of covariates dominates the number of complete observations, or \eqn{p >> n} case. \cr
-
+            It represents a situation where the number of covariates dominates the number of complete observations, or \eqn{p >> n} case.
