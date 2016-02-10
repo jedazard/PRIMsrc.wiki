@@ -12,7 +12,7 @@ The following describes the end-user functions that are needed to run a complete
 
 
 =========
-1. END-USER FUNCTION FOR PACKAGE NEWS
+* END-USER FUNCTION FOR PACKAGE NEWS
 
       [`PRIMsrc.news()`]()
       **Display the `PRIMsrc` Package News**
@@ -21,7 +21,7 @@ Function to display the log file \code{NEWS} of updates of the `PRIMsrc` package
 
 
 =========
-2. END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
+* END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
 
       [`summary()`]()
       **Summary Function**
@@ -45,7 +45,7 @@ S3-generic predict function to predict the box membership and box vertices on an
 
 
 =========
-3. END-USER SURVIVAL BUMP HUNTING FUNCTION
+* END-USER SURVIVAL BUMP HUNTING FUNCTION
 
       `[sbh]()` (\*)
       **Cross-Validated Survival Bump Hunting**
@@ -54,7 +54,7 @@ Main end-user function for fitting a cross-validated Survival Bump Hunting (SBH)
 
 
 =========
-4. END-USER PLOTTING FUNCTIONS FOR MODEL VALIDATION AND VISUALIZATION OF RESULTS
+* END-USER PLOTTING FUNCTIONS FOR MODEL VALIDATION AND VISUALIZATION OF RESULTS
 
       `[plot_profile]()`
       **Visualization for Model Selection/Validation**
@@ -78,7 +78,7 @@ Function for plotting the cross-validated survival distributions of a `PRSP` obj
 
 
 =========
-5. END-USER DATASETS
+* END-USER DATASETS
 
       `[Synthetic.1]()`,
       `[Synthetic.1b]()`, 
