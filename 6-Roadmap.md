@@ -1,24 +1,12 @@
-***
-### Branches
-
-The default branch (master) hosts the current development release (version 
-0.6.3) of the survival bump hunting procedure that implements the case of a 
-survival response. At this point, this version is also restricted to a 
-directed peeling search of the first box covered by the recursive coverage 
-(outer) loop of our Patient Recursive Survival Peeling (PRSP) algorithm. New 
-features will be added soon as they are available. 
-
+The current version is a development release that only implements the case of a survival response. At this point, survival bump hunting is also restricted to a directed peeling search of the first box covered by the recursive coverage (outer) loop of our Patient Recursive Survival Peeling (PRSP) algorithm. New features will be added soon as they are available.
 The main function relies on an optional variable pre-selection procedure that is run before the PRSP algorithm. 
 At this point, this is done by a cross-validated penalization of the partial likelihood using the R package [`glmnet`](https://cran.r-project.org/web/packages/glmnet/index.html).
 
 In this version, the bump hunting procedure and the cross-validation procedures that control the model size and model peeling length are carried out by two separate procedures within a single main function `sbh()` that generates a unique S3-class object 'PRSP'.  
 
-- The first branch (devel) hosts a development version of the code (version 0.7.0) that is more rigorous and modular. 
-Here, a single internal cross-validation procedure is carried out to simultaneously control model size (#covariates) and model complexity (#peeling steps) before the model is fit. 
-Specifically, it does a univariate bump hunting variable selection procedure, where model size and model complexity are simultaneously optimized using the cross-validation criterion of choice: 
-Concordance Error Rate (CER), Log-Rank Test (LRT), or Log-Hazard Ratio (LHR) (see companion paper below for details).
-
-- The second branch (unified) will host the future complete version of the code (version 1.0.0), including undirected peeling search by Patient Rule Induction Method (PRIM) that will allow the unified treatment of bump hunting for every type of common response: Survival, Regression and Classification (SRC).
+***
+### Branches
+The default branch (['master' (https://github.com/jedazard/PRIMsrc/tree/master) hosts the current development release (version 0.6.3) of the survival bump hunting procedure that implements the case of a survival response alone. Details about current development branches (['devel' (https://github.com/jedazard/PRIMsrc/tree/devel) and ['unified'](https://github.com/jedazard/PRIMsrc/tree/unified)) are found on the 'master' [Readme](https://github.com/jedazard/PRIMsrc/blob/master/README.md) page.
 
 ***
 ### Main changes since inception on 2015-01-20:
