@@ -18,7 +18,7 @@ Function to display the log file \code{NEWS} of updates of the \pkg{PRIMsrc} pac
 
 
 =========
-1. 2. END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
+2. END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
       \code{\link[PRIMsrc]{summary}}
       \bold{Summary Function}
 
@@ -41,7 +41,7 @@ S3-generic predict function to predict the box membership and box vertices on an
 
 
 =========
-1. 3. END-USER SURVIVAL BUMP HUNTING FUNCTION
+3. END-USER SURVIVAL BUMP HUNTING FUNCTION
       \code{\link[PRIMsrc]{sbh}} (*)
       \bold{Cross-Validated Survival Bump Hunting}
 
