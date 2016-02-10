@@ -14,7 +14,7 @@ The following describes the end-user functions that are needed to run a complete
 =========
 * END-USER FUNCTION FOR PACKAGE NEWS
 
-      **[`PRIMsrc.news()`]()** Function to display the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/LICENSE) of updates of the `PRIMsrc` package.
+      **[`PRIMsrc.news()`]()** Function to display the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/inst/NEWS) of updates of the `PRIMsrc` package.
 
 
 =========
