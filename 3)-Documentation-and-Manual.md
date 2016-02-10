@@ -1,6 +1,6 @@
 ### Documentation
 
-All the codes are in the R folder and the complete documentation of the end-user functions with examples can be found in the [PDF](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/PRIMsrc_0.6.3.pdf) manual. At this stage and for simplicity in the master branch, there is a unique end-user main function for fitting a cross-validated Survival Bump Hunting model. There are 4 end-user specific plotting functions along with 4 S3-generic functions. Available are also 5 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for _p_ < _n_, _p_ > _n_ and _p_ >> _n_ cases). See the "PRIMsrc-package" introduction section of the manual for more details and examples.
+All the codes are in the [R](https://github.com/jedazard/PRIMsrc/tree/master/R) folder and the complete documentation of the end-user functions (with examples) can be found in the [PDF (https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/PRIMsrc_0.6.3.pdf) manual. At this stage, and for simplicity, there is a unique end-user main function in the master branch that is used for fitting a cross-validated Survival Bump Hunting model. There are 4 end-user specific plotting functions along with 4 S3-generic functions. Available are also 5 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for _p_ < _n_, _p_ > _n_ and _p_ >> _n_ cases). See the "PRIMsrc-package" introduction section of the manual for more details and examples.
 
 
 ***
