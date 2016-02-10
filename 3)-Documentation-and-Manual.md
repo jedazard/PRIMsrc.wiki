@@ -13,6 +13,7 @@ The following describes the end-user functions that are needed to run a complete
 
 =========
 1. END-USER FUNCTION FOR PACKAGE NEWS
+> sfzx> 
       [`PRIMsrc.news()`]()
       **Display the `PRIMsrc` Package News**
 
