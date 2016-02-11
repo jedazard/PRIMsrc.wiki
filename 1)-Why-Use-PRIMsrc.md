@@ -14,7 +14,7 @@ We chose to achieve these goals simultaneously using an non-parametric approach 
 
 ### Assumptions
 
-Assumptions are that the multivariate input covariates can be discrete or continuous and the univariate response variable can be discrete (Classification), continuous (Regression) or a time-to event, possibly censored (Survival). It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of covariates exceeds or dominates that of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
+Assumptions are that the multivariate input covariates can be discrete or continuous and the univariate response variable can be discrete (Classification), continuous (Regression) or a time-to event, possibly censored (Survival). It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of covariates _p_ exceeds or dominates that of samples _n_ (_p_ > _n_ or _p_ >> _n_ paradigm).
 
 ### Applications
 
