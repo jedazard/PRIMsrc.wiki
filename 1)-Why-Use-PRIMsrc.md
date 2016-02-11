@@ -1,6 +1,6 @@
 Consider a supervised setting, where the function of interest is a univariate response variable (discrete or continuous, censored or not) in a multivariate setting of input explanatory variables (continuous or discrete).
 
-Denote by R^{p} a _p_-dimensional Euclidean space and _f_(**x**) the unknown target function of interest of input explanatory variables **X**=(**x**\_{1}, **x**\_{2}, … , **x**\_{p}) of support _S_ \subseteq R^{p}.
+Denote by R^{_p_} a _p_-dimensional Euclidean space and _f_(**x**) the unknown target function of interest of input explanatory variables **X**=(**x**\_{1}, **x**\_{2}, … , **x**\_{p}) of support _S_ \subseteq R^{_p_}.
 
 The goal is three fold :
 
