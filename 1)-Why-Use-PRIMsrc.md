@@ -10,14 +10,17 @@ The goal is three fold :
 * Determine which of the input variables (**x**\_{1}, **x**\_{2}, … , **x**\_{p}) are important/relevant in the above task
 * Identify corresponding sub-groups of samples within region _R_
 
+***
 ### Description
 
 We chose to achieve these goals simultaneously by using a "Bump Hunting" approach. PRIMsrc implements a unified treatment of non-parametric Bump Hunting in Survival, Regression and Classification settings (SRC) using an algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by [Fisher & Friedman in 1999](http://link.springer.com/article/10.1023%2FA%3A1008894516817). PRIMsrc estimates the target region _R_ of interest where the response is larger (or smaller) than its average over the entire space. This is done by generating decision rules delineating an approximation of the region _R_, which is shaped in PRIMsrc as a hyper-dimensional box or hyper-rectangle, possibly disjointed.
 
+***
 ### Assumptions
 
 Assumptions are that the multivariate input variables can be discrete or continuous and the univariate response variable can be discrete (Classification), continuous (Regression) or a time-to event, possibly censored (Survival). It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of covariates _p_ exceeds or dominates the number _n_ of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
 
+***
 ### Applications
 
 The problem of "Bump Hunting" covers mathematical / statistical tasks such as:
