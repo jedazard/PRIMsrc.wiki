@@ -93,7 +93,7 @@ plot_profile(object=CVCOMBREP.17,
              horizontal=FALSE, width=8.5, height=5.0)
 ```
 This code will generate the following plot:
-![Tuning](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/Tuning_dataset_#17.eps)
+![Tuning](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Tuning_dataset_#17.pdf)
 
 ```{r,fig.width=4,fig.height=3}
 #=====================================================
@@ -107,7 +107,7 @@ plot_boxtraj(object=CVCOMBREP.17,
              horizontal=FALSE, width=8.5, height=8.5)
 ```
 This code will generate the following plot:
-![Peeling](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/Peeling_dataset_#17.eps)
+![Peeling](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Peeling_dataset_#17.pdf)
 
 ```{r,fig.width=4,fig.height=3}
 #=====================================================
@@ -123,7 +123,7 @@ plot_boxtrace(object=CVCOMBREP.17,
               horizontal=FALSE, width=8.5, height=8.5)
 ```
 This code will generate the following plot:
-![Trace](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/Trace_dataset_#17.eps)
+![Trace](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Trace_dataset_#17.pdf)
 
 ```{r,fig.width=4,fig.height=3}
 #=====================================================
@@ -137,4 +137,4 @@ plot_boxkm(object=CVCOMBREP.17,
            horizontal=TRUE, width=11, height=8.5)
 ```
 This code will generate the following plot:
-![Survival](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/Survival_dataset_#17.eps)
+![Survival](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Survival_dataset_#17.pdf)
