@@ -20,7 +20,14 @@ Assumptions are that the multivariate input variables can be discrete or continu
 
 ### Applications
 
-Direct applications are multiple:
+The problem of "Bump Hunting" covers mathematical / statistical tasks such as:
+* Mode(s) Hunting
+* Local/Global Extremum(a) Finding
+* Subgroup(s) Identification
+* Outlier(s) Detection
+* …
+
+Direct applications are multiple, such as:
 * characterization and stratification of patient groups with respect to diagnostic and/or prognostic purposes with benefits in personalized and economical medicine
 * system reliability analysis in engineering  
 * duration analysis/modeling in economics
