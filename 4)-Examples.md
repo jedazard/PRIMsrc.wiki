@@ -55,7 +55,29 @@ CVCOMBREP.17 <- sbh(dataset=dataset.17,
                     parallel=TRUE, conf=conf, seed=seed)
 summary(object=CVCOMBREP.17)
 print(x=CVCOMBREP.17)
+```
+The `PRSP` object `CVCOMBREP.17` contains a number of values including the cross-validated fitted SBH model:
+• cv.maxsteps: numeric scalar of maximal number of peeling steps over the
+replicates.
+• cv.nsteps: numeric scalar of optimal number of peeling steps according to
+the optimization criterion.
+• cv.trace: numeric vector of the modal trace values of covariate usage for
+all peeling steps.
+• cv.boxind: logical matrix in TRUE, FALSE of individual observation box
+membership indicator (columns) for all peeling steps (rows).
+• cv.rules: data.frame of decision rules on the covariates (columns) for all
+peeling steps (rows).
+• cv.signnumeric vector in {-1,+1} of directions of peeling for all pre-selected
+covariates.
+• cv.selectednumeric vector of pre-selected covariates in reference to original
+index.
+• cv.usednumeric vector of covariates used for peeling in reference to original
+index.
+• cv.stats: numeric matrix of box endpoint quantities of interest (columns)
+for all peeling steps (rows).
+• cv.pval: numeric vector
 
+```{r}
 # Cross-validated covariate traces
 CVCOMBREP.17$cvfit$cv.trace
 
