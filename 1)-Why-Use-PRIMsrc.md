@@ -27,4 +27,5 @@ Direct applications are multiple:
 * event history analysis in sociology
 * financial securities return
 * insurance risk assessment
+
 …
