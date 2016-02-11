@@ -5,7 +5,6 @@ All the codes are in the [R](https://github.com/jedazard/PRIMsrc/tree/master/R) 
 
 ***
 ### Manual
-(under construction)
 
 The following describes the end-user functions that are needed to run a complete procedure. The other internal subroutines are not documented in the manual and are not to be called by the end-user at any time. For computational efficiency, some end-user functions offer a parallelization option that is done by passing a few parameters needed to configure a cluster. This is indicated by an asterisk (\* = optionally involving cluster usage). The R features are categorized as follows:
 
