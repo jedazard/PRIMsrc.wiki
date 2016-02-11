@@ -1,8 +1,3 @@
-Code profiling
+Code profiling (work in progress)
 
-(work in progress)
-
-
-Computational Scalability
-
-(work in progress)
+Computational Scalability (work in progress)
