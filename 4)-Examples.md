@@ -95,7 +95,7 @@ plot_profile(object=CVCOMBREP.17,
 This code will generate the following plot:
 ![Tuning](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Tuning_dataset_17.jpg)
 
-```{r,fig.width=4,fig.height=3}
+```{r,fig.width=5,fig.height=5}
 #=====================================================
 # Plot of replicated CV peeling trajectories
 #=====================================================
@@ -109,7 +109,7 @@ plot_boxtraj(object=CVCOMBREP.17,
 This code will generate the following plot:
 ![Peeling](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Peeling_dataset_17.jpg)
 
-```{r,fig.width=4,fig.height=3}
+```{r,fig.width=5,fig.height=5}
 #=====================================================
 # Plot of replicated combined CV trace plots of covariate importance
 #=====================================================
@@ -125,7 +125,7 @@ plot_boxtrace(object=CVCOMBREP.17,
 This code will generate the following plot:
 ![Trace](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Trace_dataset_17.jpg)
 
-```{r,fig.width=4,fig.height=3}
+```{r,fig.width=5,fig.height=3}
 #=====================================================
 # Plot of replicated combined CV survival probability curves with p-values
 #=====================================================
