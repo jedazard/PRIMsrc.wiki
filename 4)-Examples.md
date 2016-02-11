@@ -24,7 +24,7 @@ f <- function(x) {
 ```
 
 
-# A slightly more realistic example
+# A more realistic example
 
 ```{r,echo=FALSE}
 # This block is hidden because it's ugly - generate a data set
