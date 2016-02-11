@@ -93,7 +93,7 @@ plot_profile(object=CVCOMBREP.17,
              horizontal=FALSE, width=8.5, height=5.0)
 ```
 This code will generate the following plot:
-![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Tuning profiles dataset #17.ps)
+![Tuning](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Tuning profiles dataset #17.ps)
 
 ```{r,fig.width=4,fig.height=3}
 #=====================================================
@@ -107,7 +107,7 @@ plot_boxtraj(object=CVCOMBREP.17,
              horizontal=FALSE, width=8.5, height=8.5)
 ```
 This code will generate the following plot:
-![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Peeling trajectories dataset #17.ps)
+![Peeling](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Peeling trajectories dataset #17.ps)
 
 ```{r,fig.width=4,fig.height=3}
 #=====================================================
@@ -123,7 +123,7 @@ plot_boxtrace(object=CVCOMBREP.17,
               horizontal=FALSE, width=8.5, height=8.5)
 ```
 This code will generate the following plot:
-![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Trace plots of covariate importance dataset #17.ps)
+![Trace](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Trace plots of covariate importance dataset #17.ps)
 
 ```{r,fig.width=4,fig.height=3}
 #=====================================================
@@ -137,4 +137,4 @@ plot_boxkm(object=CVCOMBREP.17,
            horizontal=TRUE, width=11, height=8.5)
 ```
 This code will generate the following plot:
-![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Survival probability curves dataset #17.ps)
+![Survival](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Survival probability curves dataset #17.ps)
