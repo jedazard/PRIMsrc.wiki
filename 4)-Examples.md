@@ -27,12 +27,12 @@ f <- function(x) {
 # A more realistic example
 
 ```{r,echo=FALSE}
-# This block is hidden because it's ugly - generate a data set
-n <- 40
-set.seed(1)
-x <- runif(n)
-g <- sample(2, n, replace=TRUE)
-y <- rnorm(n, x) + g
-d <- data.frame(x, y, group=g)
-rm(n, x, y, g)
+# Cross-validated tuning profile of the WIHS clinical dataset.
+plot_profile(object=CVCOMBREP.17,
+             main=NULL,
+             xlab="Peeling Steps", ylab="Mean Profiles",
+             add.legend=FALSE,
+             device="PS", file=paste("/Figure09", sep=""),
+             path=paste(HOME.path, SADM.path, sep=""),
+             horizontal=FALSE, width=6.0, height=4.0, paper="special")
 ```
