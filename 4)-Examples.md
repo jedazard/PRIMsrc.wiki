@@ -5,11 +5,24 @@
 
 # A more realistic example
 
-Illustration of the Survival Bump Hunting () search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
+Illustration of the Survival Bump Hunting (SBH) search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
+
+## Here is my data set
+```{r}
+#===================================================
+# Loading the library and its dependencies
+#===================================================
+library("PRIMsrc")
+#===================================================
+# Use help for descriptions
+#===================================================
+data("Real.1", package="PRIMsrc")
+?Real.1
+head(Real.1)
+```
 
 ## Original code for running a complete SBH procedure:
-```{r,echo=FALSE}
-
+```{r}
 #=====================================================
 # Parameters
 #=====================================================
