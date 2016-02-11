@@ -16,15 +16,10 @@ grid.rect(vp=vp, gp=gpar(lty=2))
 ```
 
 
-This code will not run, but allows you to include a block of R text in the final document (with pretty syntax highlighting):
-```{r,eval=FALSE}
-f <- function(x) {
-  # code would go here...
-}
-```
-
 
 # A more realistic example
+
+Illustration of the Survival Bump Hunting search in a real dataset (WIHS data also found in the `PRIMsrc` package as demo dataset #)
 
 ```{r,echo=FALSE}
 # Cross-validated tuning profile of the WIHS clinical dataset.
@@ -36,3 +31,6 @@ plot_profile(object=CVCOMBREP.17,
              path=paste(HOME.path, SADM.path, sep=""),
              horizontal=FALSE, width=6.0, height=4.0, paper="special")
 ```
+This code will generate the following plot:
+Illustration of the various elements of a ggplot. The names are taken from the corresponding `opts()` parameters.
+![layout](http://i.imgur.com/OdU5p.png)
