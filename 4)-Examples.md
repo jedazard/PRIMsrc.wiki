@@ -37,7 +37,7 @@ minn <- 10
 
 arg <- paste("beta=", beta, ",alpha=", alpha, ",minn=", minn, ",L=", L, ",peelcriterion=\"", peelcriterion, "\"", sep="")
 ```
-Note that the parameters in `arg` come as a string of characters between double quotes, where all parameter evaluations are separated by comas (see example).
+Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example).
 
 ```{r}
 x <- dataset.17[ , -c(1,2), drop=F]
