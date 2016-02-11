@@ -12,7 +12,7 @@ The goal is three fold :
 
 ### Description
 
-We chose to achieve these goals simultaneously by using a non-parametric "Bump Hunting" approach. To do so, PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) by an algorithmic method derived from the Patient Rule Induction Method (PRIM), initially introduced by [Fisher & Friedman in 1999](http://link.springer.com/article/10.1023%2FA%3A1008894516817). The method approximates the target region _R_ of interest, where the response is larger than its average over the entire space. This is done by generating decision rules delineating the region _R_, where the region is shaped as a hyper-dimensional box or hyper-rectangle, possibly disjointed.
+We chose to achieve these goals simultaneously by using a "Bump Hunting" approach. PRIMsrc implements a unified treatment of non-parametric Bump Hunting in Survival, Regression and Classification settings (SRC) using an algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by [Fisher & Friedman in 1999](http://link.springer.com/article/10.1023%2FA%3A1008894516817). The method approximates the target region _R_ of interest, where the response is larger than its average over the entire space. This is done by generating decision rules delineating the region _R_, which is shaped as a hyper-dimensional box or hyper-rectangle, possibly disjointed.
 
 ### Assumptions
 
