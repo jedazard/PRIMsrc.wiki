@@ -1,11 +1,11 @@
 Consider a supervised setting, where the function of interest is a univariate response variable (discrete or continuous, censored or not) in a multivariate setting of input explanatory variables (continuous or discrete).
 
-Denote by R^{p} a _p_-dimensional Euclidean space and _f_(**x**) the unknown target function of interest of input explanatory variables **X**=(**x**_{1}, **x**_{2}, … , **x**_{p}) of support _S_ \subseteq R^{p}.
+Denote by R^{p} a _p_-dimensional Euclidean space and _f_(**x**) the unknown target function of interest of input explanatory variables **X**=(**x**\_{1}, **x**\_{2}, … , **x**\_{p}) of support _S_ \subseteq R^{p}.
 
 The goal is three fold :
 
 * Characterize a sub-region _R_ \subseteq _S_ (nor necessarily contiguous) over which the target function _f_(**x**) is expected to have a ‘real’ local maximum (≠ noise). The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed
-* Determine which of the input variables (**x**_{1}, **x**_{2}, … , **x**_{p}) are important/relevant in the above task
+* Determine which of the input variables (**x**\_{1}, **x**\_{2}, … , **x**\_{p}) are important/relevant in the above task
 * Identify corresponding sub-groups of samples
 
 ### Description
