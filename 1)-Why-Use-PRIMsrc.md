@@ -6,13 +6,13 @@ Denote by R^{_p_} a _p_-dimensional Euclidean space and _f_(**x**) the unknown t
 
 The goal is three fold :
 
-* Characterize a sub-region _R_ \subseteq _S_ over which the target function _f_(**x**) is expected to have a ‘real’ local maximum (≠ noise). The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed
+* Characterize a sub-region _R_ \subseteq _S_ in the input space over which the target function _f_(**x**) is expected to have a ‘real’ local maximum (≠ noise). The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed
 * Determine which of the input variables (**x**\_{1}, **x**\_{2}, … , **x**\_{p}) are important/relevant in the above task
 * Identify corresponding sub-groups of samples within region _R_
 
 ### Description
 
-We chose to achieve these goals simultaneously using a non-parametric Bump Hunting approach. To do so, PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) by an algorithmic method derived from the Patient Rule Induction Method (PRIM), initially introduced by [Fisher & Friedman in 1999](http://link.springer.com/article/10.1023%2FA%3A1008894516817). The method approximates the target region _R_ of interest in the input space, where the response is larger than its average over the entire space. This is done by generating decision rules delineating the region _R_, where the region is shaped as a hyper-dimensional box or hyper-rectangle, possibly disjointed.
+We chose to achieve these goals simultaneously using a non-parametric Bump Hunting approach. To do so, PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) by an algorithmic method derived from the Patient Rule Induction Method (PRIM), initially introduced by [Fisher & Friedman in 1999](http://link.springer.com/article/10.1023%2FA%3A1008894516817). The method approximates the target region _R_ of interest, where the response is larger than its average over the entire space. This is done by generating decision rules delineating the region _R_, where the region is shaped as a hyper-dimensional box or hyper-rectangle, possibly disjointed.
 
 ### Assumptions
 
