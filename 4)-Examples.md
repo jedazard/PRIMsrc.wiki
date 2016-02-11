@@ -5,15 +5,17 @@
 
 # A more realistic example
 
-Illustration of the Survival Bump Hunting search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
+Illustration of the Survival Bump Hunting () search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
 
-## Original code:
+## Original code for running a complete SBH procedure:
 ```{r,echo=FALSE}
+
+#=====================================================
+# Parameters
+#=====================================================
 A <- 1024
 B <- 128
 K <- 5
-
-# SBH
 peelcriterion <- "lr"
 L <- "NULL"
 alpha <- 0.10
@@ -27,7 +29,7 @@ p <- ncol(x)
 seed <- 777
 
 #=====================================================
-# Computation of combined CV statistics and p-values
+# Computation of combined CV statistics and p-values of the WIHS clinical dataset.
 #=====================================================
 CVCOMBREP.17 <- sbh(dataset=dataset.17,
                     cvtype="combined", cvcriterion="lrt", decimals=2,
@@ -36,9 +38,13 @@ CVCOMBREP.17 <- sbh(dataset=dataset.17,
 summary(object=CVCOMBREP.17)
 print(x=CVCOMBREP.17)
 
-# Cross-validated decision rules (top) and highest-risk box/group statistics (bottom) of the WIHS clinical dataset.
+# Cross-validated covariate traces
 CVCOMBREP.17$cvfit$cv.trace
+
+# Cross-validated decision rules
 CVCOMBREP.17$cvfit$cv.rules$frame
+
+# Cross-validated highest-risk box/group statistics
 CVCOMBREP.17$cvfit$cv.stats
 ```
 
@@ -84,6 +90,8 @@ plot_boxtrace(object=CVCOMBREP.17,
               path=paste(HOME.path, RESULT.path, sep=""),
               horizontal=FALSE, width=8.5, height=8.5)
 ```
+This code will generate the following plot:
+![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Real.ps)
 
 ```{r,echo=FALSE}
 #=====================================================
@@ -96,3 +104,5 @@ plot_boxkm(object=CVCOMBREP.17,
            path=paste(HOME.path, RESULT.path, sep=""),
            horizontal=TRUE, width=11, height=8.5)
 ```
+This code will generate the following plot:
+![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Real.ps)
