@@ -19,7 +19,7 @@ grid.rect(vp=vp, gp=gpar(lty=2))
 
 # A more realistic example
 
-Illustration of the Survival Bump Hunting search in a real dataset (WIHS data also found in the `PRIMsrc` package as demo dataset #)
+Illustration of the Survival Bump Hunting search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
 
 ```{r,echo=FALSE}
 # Cross-validated tuning profile of the WIHS clinical dataset.
@@ -32,5 +32,4 @@ plot_profile(object=CVCOMBREP.17,
              horizontal=FALSE, width=6.0, height=4.0, paper="special")
 ```
 This code will generate the following plot:
-Illustration of the various elements of a ggplot. The names are taken from the corresponding `opts()` parameters.
-![layout](http://i.imgur.com/OdU5p.png)
+![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Real.ps)
