@@ -93,7 +93,7 @@ plot_profile(object=CVCOMBREP.17,
              horizontal=FALSE, width=8.5, height=5.0)
 ```
 This code will generate the following plot:
-![Tuning](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/Tuning_dataset_#17.ps)
+[Tuning](https://github.com/jedazard/PRIMsrc/tree/master/Wiki/Tuning_dataset_#17.ps)
 
 ```{r,fig.width=4,fig.height=3}
 #=====================================================
