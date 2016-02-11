@@ -69,7 +69,7 @@ The `PRSP` object `CVCOMBREP.17` contains a number of values including the cross
 
 See examples below: 
 
-```{r}
+```{r,echo=FALSE}
 # Cross-validated covariate traces
 CVCOMBREP.17$cvfit$cv.trace
 
@@ -81,7 +81,7 @@ CVCOMBREP.17$cvfit$cv.stats
 ```
 
 ## Plots:
-```{r,echo=FALSE}
+```{r,fig.width=4,fig.height=3}
 #=====================================================
 # Plot of CV tuning profiles of the WIHS clinical dataset.
 #=====================================================
@@ -93,9 +93,9 @@ plot_profile(object=CVCOMBREP.17,
              horizontal=FALSE, width=8.5, height=5.0)
 ```
 This code will generate the following plot:
-![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Real.ps)
+![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Tuning profiles dataset #17.ps)
 
-```{r,echo=FALSE}
+```{r,fig.width=4,fig.height=3}
 #=====================================================
 # Plot of replicated CV peeling trajectories
 #=====================================================
@@ -107,9 +107,9 @@ plot_boxtraj(object=CVCOMBREP.17,
              horizontal=FALSE, width=8.5, height=8.5)
 ```
 This code will generate the following plot:
-![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Real.ps)
+![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Peeling trajectories dataset #17.ps)
 
-```{r,echo=FALSE}
+```{r,fig.width=4,fig.height=3}
 #=====================================================
 # Plot of replicated combined CV trace plots of covariate importance
 #=====================================================
@@ -123,9 +123,9 @@ plot_boxtrace(object=CVCOMBREP.17,
               horizontal=FALSE, width=8.5, height=8.5)
 ```
 This code will generate the following plot:
-![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Real.ps)
+![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Trace plots of covariate importance dataset #17.ps)
 
-```{r,echo=FALSE}
+```{r,fig.width=4,fig.height=3}
 #=====================================================
 # Plot of replicated combined CV survival probability curves with p-values
 #=====================================================
@@ -137,4 +137,4 @@ plot_boxkm(object=CVCOMBREP.17,
            horizontal=TRUE, width=11, height=8.5)
 ```
 This code will generate the following plot:
-![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Real.ps)
+![real](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Survival probability curves dataset #17.ps)
