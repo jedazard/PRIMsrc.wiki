@@ -21,7 +21,7 @@ Assumptions are that the multivariate input variables can be discrete or continu
 ### Applications
 
 Direct applications are in:
-* characterization and stratification of patient groups with respect to diagnostic and/or prognostic purposes with benefits in personalized and economic medicine
+* characterization and stratification of patient groups with respect to diagnostic and/or prognostic purposes with benefits in personalized and economical medicine
 * system reliability analysis in engineering  
 * duration analysis/modeling in economics
 * event history analysis in sociology
