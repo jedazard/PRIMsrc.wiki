@@ -12,6 +12,7 @@ The ASA Proceedings of the annual Joint Statistical Meetings (Seattle, WA, USA).
 - [JSM (2014)](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
 The ASA Proceedings of the annual Joint Statistical Meetings (Boston, MA, USA).
 
+
 ### Publication history of papers using PRIMsrc
 
 (to appear)
@@ -19,4 +20,4 @@ The ASA Proceedings of the annual Joint Statistical Meetings (Boston, MA, USA).
 
 ### Other References
 
-(in progress)
+(work in progress)
