@@ -15,9 +15,24 @@ print(p, vp=vp)
 grid.rect(vp=vp, gp=gpar(lty=2))
 ```
 
+
 This code will not run, but allows you to include a block of R text in the final document (with pretty syntax highlighting):
 ```{r,eval=FALSE}
 f <- function(x) {
   # code would go here...
 }
+```
+
+
+# A slightly more realistic example
+
+```{r,echo=FALSE}
+# This block is hidden because it's ugly - generate a data set
+n <- 40
+set.seed(1)
+x <- runif(n)
+g <- sample(2, n, replace=TRUE)
+y <- rnorm(n, x) + g
+d <- data.frame(x, y, group=g)
+rm(n, x, y, g)
 ```
