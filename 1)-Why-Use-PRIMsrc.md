@@ -22,7 +22,7 @@ Assumptions are that the multivariate input covariates can be discrete or contin
 
 Direct applications are in:
 * characterization and stratification of patient groups with respect to diagnostic and/or prognostic purposes
-* system reliability analysis in engineering
+* system reliability analysis in engineering with benefits in personalized and economic medicine 
 * duration analysis/modeling in economics
 * event history analysis in sociology
 * financial securities return
