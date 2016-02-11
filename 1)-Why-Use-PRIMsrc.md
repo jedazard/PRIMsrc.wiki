@@ -6,7 +6,7 @@ The goal is three fold :
 
 * Characterize a sub-region _R_ \subseteq _S_ (nor necessarily contiguous) over which the target function _f_(**x**) is expected to have a ‘real’ local maximum (≠ noise). The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed
 * Determine which of the input variables (**x**\_{1}, **x**\_{2}, … , **x**\_{p}) are important/relevant in the above task
-* Identify corresponding sub-groups of samples
+* Identify corresponding sub-groups of samples within region _R_
 
 ### Description
 
