@@ -56,26 +56,18 @@ summary(object=CVCOMBREP.17)
 print(x=CVCOMBREP.17)
 ```
 The `PRSP` object `CVCOMBREP.17` contains a number of values including the cross-validated fitted SBH model: a `list` with with 10 fields of cross-validated estimates:
-• `cv.maxsteps`: numeric scalar of maximal number of peeling steps over the
-replicates.
-• `cv.nsteps`: numeric scalar of optimal number of peeling steps according to
-the optimization criterion.
-• `cv.trace`: numeric vector of the modal trace values of covariate usage for
-all peeling steps.
-• `cv.boxind`: logical matrix in TRUE, FALSE of individual observation box
-membership indicator (columns) for all peeling steps (rows).
-• `cv.rules`: data.frame of decision rules on the covariates (columns) for all
-peeling steps (rows).
-• `cv.sign`: numeric vector in {-1,+1} of directions of peeling for all pre-selected
-covariates.
-• `cv.selected`: numeric vector of pre-selected covariates in reference to original
-index.
-• `cv.used`: numeric vector of covariates used for peeling in reference to original
-index.
-• `cv.stats`: numeric matrix of box endpoint quantities of interest (columns)
-for all peeling steps (rows).
-• `cv.pval`: numeric vector of log-rank permutation p-values of separation of survival distributions.
+- `cv.maxsteps`: numeric scalar of maximal number of peeling steps over the replicates.
+- `cv.nsteps`: numeric scalar of optimal number of peeling steps according to the optimization criterion.
+- `cv.trace`: numeric vector of the modal trace values of covariate usage for all peeling steps.
+- `cv.boxind`: logical matrix in TRUE, FALSE of individual observation box membership indicator (columns) for all peeling steps (rows).
+- `cv.rules`: data.frame of decision rules on the covariates (columns) for all peeling steps (rows).
+- `cv.sign`: numeric vector in {-1,+1} of directions of peeling for all pre-selected covariates.
+- `cv.selected`: numeric vector of pre-selected covariates in reference to original index.
+- `cv.used`: numeric vector of covariates used for peeling in reference to original index.
+- `cv.stats`: numeric matrix of box endpoint quantities of interest (columns) for all peeling steps (rows).
+- `cv.pval`: numeric vector of log-rank permutation p-values of separation of survival distributions.
 
+See examples below: 
 
 ```{r}
 # Cross-validated covariate traces
