@@ -55,6 +55,7 @@ CVCOMBREP.17 <- sbh(dataset=dataset.17,
 summary(object=CVCOMBREP.17)
 print(x=CVCOMBREP.17)
 ```
+
 The `PRSP` object `CVCOMBREP.17` contains a number of values including the cross-validated fitted SBH model: a `list` with with 10 fields of cross-validated estimates:
 - `cv.maxsteps`: numeric scalar of maximal number of peeling steps over the replicates.
 - `cv.nsteps`: numeric scalar of optimal number of peeling steps according to the optimization criterion.
@@ -69,7 +70,7 @@ The `PRSP` object `CVCOMBREP.17` contains a number of values including the cross
 
 See examples below: 
 
-```{r,echo=FALSE}
+```r
 # Cross-validated covariate traces
 CVCOMBREP.17$cvfit$cv.trace
 
