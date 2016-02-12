@@ -86,7 +86,6 @@ CVCOMBREP.17$cvfit$cv.stats
 # Plot of CV tuning profiles of the WIHS clinical dataset.
 #=====================================================
 plot_profile(object=CVCOMBREP.17,
-             main=paste("Replicated combined CV tuning profiles for dataset #17", sep=""),
              xlab="Peeling Steps", ylab="Mean Profiles",
              device="PS", file="Replicated combined CV tuning profiles for dataset #17",
              path=paste(HOME.path, RESULT.path, sep=""),
@@ -100,7 +99,6 @@ This code will generate the following tuning profiles plot:
 # Plot of replicated CV peeling trajectories
 #=====================================================
 plot_boxtraj(object=CVCOMBREP.17,
-             main=paste("Replicated combined CV peeling trajectories for dataset #17", sep=""),
              toplot=c(1,4),
              device="PS", file="Replicated combined CV peeling trajectories for dataset #17",
              path=paste(HOME.path, RESULT.path, sep=""),
@@ -115,7 +113,6 @@ This code will generate the following peeling trajectories plot:
 #=====================================================
 plot_boxtrace(object=CVCOMBREP.17,
               center=TRUE, scale=FALSE,
-              main=paste("Replicated combined CV trace plots of covariate importance for dataset #17", sep=""),
               toplot=c(1,4),
               ylab="(centered) Covariate Range",
               device="PS", file="Replicated combined CV trace plots of covariate importance for dataset #17",
@@ -130,7 +127,6 @@ This code will generate the following trace plots of covariate importance:
 # Plot of replicated combined CV survival probability curves with p-values
 #=====================================================
 plot_boxkm(object=CVCOMBREP.17,
-           main=paste("Replicated combined CV survival probability curves for dataset #17", sep=""),
            xlab="Survival Time", ylab="Survival Probability",
            device="PS", file="Replicated combined CV survival probability curves for dataset #17",
            path=paste(HOME.path, RESULT.path, sep=""),
