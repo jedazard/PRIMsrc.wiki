@@ -8,7 +8,7 @@
 Illustration of the Survival Bump Hunting (SBH) search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
 
 ## Here is my data set
-```r
+```{r}
 #===================================================
 # Loading the library and its dependencies
 #===================================================
@@ -22,7 +22,7 @@ head(Real.1)
 ```
 
 ## Original code for running a complete SBH procedure:
-```r
+```{r}
 #=====================================================
 # Parameters
 #=====================================================
@@ -39,7 +39,7 @@ arg <- paste("beta=", beta, ",alpha=", alpha, ",minn=", minn, ",L=", L, ",peelcr
 ```
 Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example).
 
-```r
+```{r}
 x <- dataset.17[ , -c(1,2), drop=F]
 n <- nrow(x)
 p <- ncol(x)
@@ -70,13 +70,17 @@ The `PRSP` object `CVCOMBREP.17` contains a number of values including the cross
 
 See examples below: 
 
-```r
+```{r, echo=FALSE}
 # Cross-validated covariate traces
 CVCOMBREP.17$cvfit$cv.trace
+```
 
+```{r, echo=FALSE}
 # Cross-validated decision rules
 CVCOMBREP.17$cvfit$cv.rules$frame
+```
 
+```{r, echo=FALSE}
 # Cross-validated highest-risk box/group statistics
 CVCOMBREP.17$cvfit$cv.stats
 ```
