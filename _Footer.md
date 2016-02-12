@@ -1,2 +1,2 @@
 [PRIMsrc](https://github.com/jedazard/PRIMsrc) is maintained by [jedazard](https://github.com/jedazard).
-It is licensed under GNU General Public License, version 3, sponsored by the [Free Software Foundation](http://www.fsf.org/). To view a copy of this license, visit [GPLv3](http://www.gnu.org/licenses/gpl-3.0.html) 
+It is licensed under GNU General Public License, version 3 (GPLv3), sponsored by the [Free Software Foundation](http://www.fsf.org/). To view a copy of this license, visit [GNU Free Documentation License](http://www.gnu.org/licenses/gpl-3.0.html) 
