@@ -1,7 +1,7 @@
-(work in progress)
-
 ***
 # A simplistic example
+
+(work in progress)
 
 
 ***
