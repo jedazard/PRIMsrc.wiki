@@ -1,9 +1,11 @@
 (work in progress)
 
+***
+# A simplistic example
 
 
-
-# A more realistic example
+***
+# A real-world example
 
 Illustration of the Survival Bump Hunting (SBH) search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
 
