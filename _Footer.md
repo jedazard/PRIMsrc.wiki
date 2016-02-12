@@ -1,1 +1,1 @@
-PRIMsrc is maintained by <jedazard>.
+[PRIMsrc](https://github.com/jedazard/PRIMsrc) is licensed under GNU General Public License, version 3. It is maintained by [jedazard](https://github.com/jedazard).
