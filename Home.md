@@ -1,5 +1,3 @@
-[PRIMsrc Project Website](http://jedazard.github.io/PRIMsrc/)
-
 ***
 ### Welcome to your Wiki PRIMsrc!
 
