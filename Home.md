@@ -1,4 +1,4 @@
-![Website of PRIMsrc Project](http://jedazard.github.io/PRIMsrc/)
+[Website of PRIMsrc Project](http://jedazard.github.io/PRIMsrc/)
 
 ***
 ### Welcome to your Wiki PRIMsrc!
