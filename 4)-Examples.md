@@ -9,7 +9,7 @@
 
 Illustration of the Survival Bump Hunting (SBH) search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
 
-## Here is my data set
+## Here is the data set
 ```{r}
 #===================================================
 # Loading the library and its dependencies
