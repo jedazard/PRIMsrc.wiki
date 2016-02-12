@@ -1,7 +1,11 @@
 ***
-### Welcome to Wiki [`PRIMsrc`](https://github.com/jedazard/PRIMsrc)!
+### Welcome to your Wiki [`PRIMsrc`](https://github.com/jedazard/PRIMsrc)!
 
-This Wiki webpage lays out the roadmap of my project, shows the current status, provides support (usage and development), documents with examples and illustrates usage with publications and case studies. It currently is under initial setup/construction, so come back soon. Now, if you are interested in improving PRIMsrc right now, please start editing it and thanks for your contribution!
+This Wiki webpage lays out the roadmap of my project, shows the current status, provides support (usage and development), documents with examples and illustrates usage with publications and case studies. It currently is under initial setup/construction, so come back soon. Now, if you are interested in improving PRIMsrc right now, please start editing it as you see fit. 
+
+To add a new page simply reference it within brackets, e.g.: [SamplePage]. The Wiki supports several markup syntaxes (see "Edit mode" pull-down menu above) including Markdown.
+
+Thanks for your contribution!
 ;-)
 
 ***
