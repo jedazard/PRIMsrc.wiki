@@ -5,7 +5,7 @@
 
 This Wiki webpage lays out the roadmap of the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) project, shows the current status, provides support (usage and development), documents with examples and illustrates usage with publications and case studies. It currently is under initial setup/construction, so come back soon. Now, if you are interested in improving PRIMsrc right now, please start editing it as you see fit. 
 
-To add a new page simply reference it within brackets, e.g.: [SamplePage]. The Wiki page can be edited in any format supported by [GitHub Markup](https://github.com/github/markup) including Markdown (see "Edit mode" pull-down menu within the edit page).
+To add a new page simply reference it within brackets, e.g.: [SamplePage]. The Wiki page can be edited in any format supported by [GitHub Markup](https://github.com/github/markup) including Markdown (see "Edit mode" pull-down menu within the "Edit" page).
 
 Thanks for your contribution!
 ;-)
