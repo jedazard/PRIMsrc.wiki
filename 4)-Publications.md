@@ -20,4 +20,4 @@ The ASA Proceedings of the annual Joint Statistical Meetings (Boston, MA, USA).
 
 ### Other References
 
-(work in progress)
+[Fisher & Friedman in 1999](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
