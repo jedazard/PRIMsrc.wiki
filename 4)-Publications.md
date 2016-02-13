@@ -20,15 +20,25 @@ Also available at: [The Cornell University Library Archives. arXiv v1:v8 (2015-0
 ### Other References
 (work in progress)
 
-[Fisher & Friedman](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
-1999.
+1. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. The American Statistician. 2016;(submitted).
 
-1. Dazard J-E, Rao JS. Local Sparse Bump Hunting. J Comput Graph Stat. 2010;19(4):900-29. doi:10.1198/jcgs.2010.09029.
-
-2. Dazard J-E, Rao JS, Markowitz S. Local sparse bump hunting reveals molecular heterogeneity of colon tumors. Statistics in medicine. 2012;31(11-12):1203-20. doi:10.1002/sim.4389.
+2. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. Big and Complex Data Analysis: Statistical Methodologies and Applications. vol Edited Refereed Volume: Springer; 2015 (in press).
 
 3. Diaz-Pachon DA, Rao JS, Dazard J-E, editors. Optimization of the Patient Rule Induction Method (PRIM) under normality. Complex Data Modeling and Computationally Intensive Statistical Methods for Estimation and Prediction; 2013; Milan, Italy: S.Co. Proceedings.
 
-4. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. Big and Complex Data Analysis: Statistical Methodologies and Applications. vol Edited Refereed Volume: Springer; 2015 (in press).
+4. Dazard J-E, Rao JS, Markowitz S. Local sparse bump hunting reveals molecular heterogeneity of colon tumors. Statistics in medicine. 2012;31(11-12):1203-20. doi:10.1002/sim.4389.
 
-5. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. The American Statistician. 2016;(submitted). 
+5. Dazard J-E, Rao JS. Local Sparse Bump Hunting. J Comput Graph Stat. 2010;19(4):900-29. doi:10.1198/jcgs.2010.09029.
+
+6. W. Polonik and Z. Wang, Prim analysis, J Multivariate Anal. 101(3) (2010), 525–540.
+
+7. P. Burman and W. Polonik, Multivariate mode hunting: data analytic tools with measures of significance, J Multivariate
+Anal 100 (2009), 1198–1218.
+
+8. L. Wu and H. Chipman, Bayesian Model-Assisted Prim
+Algorithm, Departments of Statistics and Actuarial Science,
+University of Waterloo, Technical Report, 2003.
+
+9. [Fisher & Friedman](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
+J. Friedman and N. Fisher, Bump hunting in highdimensional
+data, Stat Comput 9 (1999), 123–143.
