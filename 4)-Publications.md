@@ -7,10 +7,9 @@ The American Statistical Association (ASA) Affiliated Data Science Journal (doi:
 
 3. Dazard J-E, Choe M, LeBlanc M, Rao JS. PRIMsrc for Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting. [BioData Mining. 2016 (submitted)](http://biodatamining.biomedcentral.com/). 
 
-4. Dazard J-E, Choe M, LeBlanc M, Rao JS, editors. R package PRIMsrc: Bump Hunting by Patient Rule Induction Method for Survival, Regression and Classification. Joint Statistical Meetings, Section for Statistical Programmers and Analysts, Seattle, WA. USA. 2015. [JSM Proceedings, American Statistical Association. 2015;650-664](https://www.amstat.org/membersonly/proceedings/2015/data/assets/pdf/233927.pdf). 
+4. Dazard J-E, Choe M, LeBlanc M, Rao JS. R package PRIMsrc: Bump Hunting by Patient Rule Induction Method for Survival, Regression and Classification. Joint Statistical Meetings, Section for Statistical Programmers and Analysts, Seattle, WA. USA. 2015. [JSM Proceedings, American Statistical Association. 2015;650-664](https://www.amstat.org/membersonly/proceedings/2015/data/assets/pdf/233927.pdf). 
 
-5. [JSM (2014)](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
-The ASA Proceedings of the annual Joint Statistical Meetings (Boston, MA, USA).
+5. Dazard J-E, Choe M, LeBlanc M, Rao JS. Cross-Validated Survival Bump Hunting using Recursive Peeling Methods. Joint Statistical Meetings, Section for survival methods for risk estimation/prediction, Boston, MA. USA. 2014. [JSM Proceedings, American Statistical Association. 2014;3366-3380](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
 
 
 ### Publication history of papers using PRIMsrc
