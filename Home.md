@@ -22,4 +22,4 @@ Thanks for your contribution!
 
 
 ### _Acknowledgements_
-I want to thank [Hadley Wickham](http://had.co.nz/) for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to professional photographer [Bill Wight CA] (https://www.flickr.com/photos/wwwca/) for the picture on the project website. 
+I want to thank [Hadley Wickham](http://had.co.nz/) for his package [`ggplo2`](https://github.com/hadley/ggplot2) and contributors on his Wiki pages. Thanks also to professional photographer [Bill Wight CA] (https://www.flickr.com/photos/wwwca/) for the picture on the [Project Website](http://jedazard.github.io/PRIMsrc/). 
