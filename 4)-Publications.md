@@ -18,12 +18,14 @@ Also available at: [The Cornell University Library Archives. arXiv v1:v8 (2015-0
 ### Other References
 
 1. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. [The American Statistician. 2016;(submitted)](http://www.tandfonline.com/toc/utas20/current).
+Also available at: [The Cornell University Library Archives. arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
 
 2. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. Big and Complex Data Analysis: Statistical Methodologies and Applications. vol Edited Refereed Volume: [Springer; 2015 (in press)](http://www.springer.com/series/692?detailsPage=titles).
+Also available at: [The Cornell University Library Archives. arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
 
 3. Diaz-Pachon DA, Rao JS, Dazard J-E, editors. Optimization of the Patient Rule Induction Method (PRIM) under normality. Complex Data Modeling and Computationally Intensive Statistical Methods for Estimation and Prediction; 2013; Milan, Italy: [S.Co. Proceedings. 2013]().
 
-4. Dazard J-E, Rao JS, Markowitz S. Local sparse bump hunting reveals molecular heterogeneity of colon tumors. [Statistics in medicine. 2012;31(11-12):1203-1220](). doi:10.1002/sim.4389.
+4. Dazard J-E, Rao JS, Markowitz S. Local sparse bump hunting reveals molecular heterogeneity of colon tumors. [Statistics in medicine. 2012;31(11-12):1203-1220](http://onlinelibrary.wiley.com/doi/10.1002/sim.4389/full). doi:10.1002/sim.4389.
 
 5. Dazard J-E, Rao JS. Local Sparse Bump Hunting. [J. Comput. Graph. Stat. 2010;19(4):900-29](). doi:10.1198/jcgs.2010.09029.
 
