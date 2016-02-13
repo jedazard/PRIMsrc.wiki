@@ -3,8 +3,7 @@
 
 1. Dazard J-E, Choe M, Leblanc M, Rao JS. Cross-validation and Peeling Strategies for Survival Bump Hunting Survival using Recursive Peeling Methods. [Statistical Analysis and Data Mining. 2016;9(1):12-42](http://onlinelibrary.wiley.com/wol1/doi/10.1002/sam.11301/full).
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301).
-
-2. Dazard J-E, Choe M, Leblanc M, Rao JS. Cross-validation and Peeling Strategies for Survival Bump Hunting Survival using Recursive Peeling Methods. [The Cornell University Library Archives. arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
+Also available at: [The Cornell University Library Archives. arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
 
 3. Dazard J-E, Choe M, LeBlanc M, Rao JS. R package PRIMsrc: Bump Hunting by Patient Rule Induction Method for Survival, Regression and Classification. Joint Statistical Meetings, Section for Statistical Programmers and Analysts, Seattle, WA. USA. 2015. [JSM Proceedings, American Statistical Association. 2015;650-664](https://www.amstat.org/membersonly/proceedings/2015/data/assets/pdf/233927.pdf). 
 
