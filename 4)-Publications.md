@@ -11,14 +11,11 @@ Also available at: [The Cornell University Library Archives. arXiv v1:v8 (2015-0
 
 
 ### Publication history of papers using PRIMsrc
-(to appear)
 
 1. Dazard J-E, Choe M, LeBlanc M, Rao JS. PRIMsrc for Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting. [BioData Mining. 2016 (submitted)](http://biodatamining.biomedcentral.com/). 
 
 
-
 ### Other References
-(work in progress)
 
 1. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. The American Statistician. 2016;(submitted).
 
