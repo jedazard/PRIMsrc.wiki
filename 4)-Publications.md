@@ -1,15 +1,15 @@
 ### Publication history of seminal papers (open access)
 
-- [Statistical Analysis and Data Mining (2015-12-09)](http://onlinelibrary.wiley.com/wol1/doi/10.1002/sam.11301/full). 
+1. [Statistical Analysis and Data Mining (2015-12-09)](http://onlinelibrary.wiley.com/wol1/doi/10.1002/sam.11301/full). 
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301).
 
-- [arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
+2. [arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
 The Cornell University Library Archives.
 
-- [JSM (2015)](https://www.amstat.org/membersonly/proceedings/2015/data/assets/pdf/233927.pdf). 
+3. [JSM (2015)](https://www.amstat.org/membersonly/proceedings/2015/data/assets/pdf/233927.pdf). 
 The ASA Proceedings of the annual Joint Statistical Meetings (Seattle, WA, USA).
 
-- [JSM (2014)](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
+4. [JSM (2014)](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
 The ASA Proceedings of the annual Joint Statistical Meetings (Boston, MA, USA).
 
 
