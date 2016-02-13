@@ -5,9 +5,9 @@
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301).
 Also available at: [The Cornell University Library Archives. arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
 
-3. Dazard J-E, Choe M, LeBlanc M, Rao JS. R package PRIMsrc: Bump Hunting by Patient Rule Induction Method for Survival, Regression and Classification. Joint Statistical Meetings, Section for Statistical Programmers and Analysts, Seattle, WA. USA. 2015. [JSM Proceedings, American Statistical Association. 2015;650-664](https://www.amstat.org/membersonly/proceedings/2015/data/assets/pdf/233927.pdf). 
+2. Dazard J-E, Choe M, LeBlanc M, Rao JS. R package PRIMsrc: Bump Hunting by Patient Rule Induction Method for Survival, Regression and Classification. Joint Statistical Meetings, Section for Statistical Programmers and Analysts, Seattle, WA. USA. 2015. [JSM Proceedings, American Statistical Association. 2015;650-664](https://www.amstat.org/membersonly/proceedings/2015/data/assets/pdf/233927.pdf). 
 
-4. Dazard J-E, Choe M, LeBlanc M, Rao JS. Cross-Validated Survival Bump Hunting using Recursive Peeling Methods. Joint Statistical Meetings, Section for survival methods for risk estimation/prediction, Boston, MA. USA. 2014. [JSM Proceedings, American Statistical Association. 2014;3366-3380](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
+3. Dazard J-E, Choe M, LeBlanc M, Rao JS. Cross-Validated Survival Bump Hunting using Recursive Peeling Methods. Joint Statistical Meetings, Section for survival methods for risk estimation/prediction, Boston, MA. USA. 2014. [JSM Proceedings, American Statistical Association. 2014;3366-3380](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
 
 
 ### Publication history of papers using PRIMsrc
@@ -17,25 +17,20 @@ Also available at: [The Cornell University Library Archives. arXiv v1:v8 (2015-0
 
 ### Other References
 
-1. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. The American Statistician. 2016;(submitted).
+1. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. [The American Statistician. 2016;(submitted)](http://www.tandfonline.com/toc/utas20/current).
 
-2. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. Big and Complex Data Analysis: Statistical Methodologies and Applications. vol Edited Refereed Volume: Springer; 2015 (in press).
+2. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. Big and Complex Data Analysis: Statistical Methodologies and Applications. vol Edited Refereed Volume: [Springer; 2015 (in press)](http://www.springer.com/series/692?detailsPage=titles).
 
-3. Diaz-Pachon DA, Rao JS, Dazard J-E, editors. Optimization of the Patient Rule Induction Method (PRIM) under normality. Complex Data Modeling and Computationally Intensive Statistical Methods for Estimation and Prediction; 2013; Milan, Italy: S.Co. Proceedings.
+3. Diaz-Pachon DA, Rao JS, Dazard J-E, editors. Optimization of the Patient Rule Induction Method (PRIM) under normality. Complex Data Modeling and Computationally Intensive Statistical Methods for Estimation and Prediction; 2013; Milan, Italy: [S.Co. Proceedings. 2013]().
 
-4. Dazard J-E, Rao JS, Markowitz S. Local sparse bump hunting reveals molecular heterogeneity of colon tumors. Statistics in medicine. 2012;31(11-12):1203-20. doi:10.1002/sim.4389.
+4. Dazard J-E, Rao JS, Markowitz S. Local sparse bump hunting reveals molecular heterogeneity of colon tumors. [Statistics in medicine. 2012;31(11-12):1203-1220](). doi:10.1002/sim.4389.
 
-5. Dazard J-E, Rao JS. Local Sparse Bump Hunting. J Comput Graph Stat. 2010;19(4):900-29. doi:10.1198/jcgs.2010.09029.
+5. Dazard J-E, Rao JS. Local Sparse Bump Hunting. [J. Comput. Graph. Stat. 2010;19(4):900-29](). doi:10.1198/jcgs.2010.09029.
 
-6. W. Polonik and Z. Wang, Prim analysis, J Multivariate Anal. 101(3) (2010), 525–540.
+6. W. Polonik and Z. Wang. Prim analysis. [J. Multivariate Anal. 2010;101(3):525–540]().
 
-7. P. Burman and W. Polonik, Multivariate mode hunting: data analytic tools with measures of significance, J Multivariate
-Anal 100 (2009), 1198–1218.
+7. P. Burman and W. Polonik. Multivariate mode hunting: data analytic tools with measures of significance. [J. Multivariate Anal. 2009;100:1198–1218]().
 
-8. L. Wu and H. Chipman, Bayesian Model-Assisted Prim
-Algorithm, Departments of Statistics and Actuarial Science,
-University of Waterloo, Technical Report, 2003.
+8. L. Wu and H. Chipman. Bayesian Model-Assisted PRIM Algorithm. [Departments of Statistics and Actuarial Science, University of Waterloo, Technical Report, 2003]().
 
-9. [Fisher & Friedman](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
-J. Friedman and N. Fisher, Bump hunting in highdimensional
-data, Stat Comput 9 (1999), 123–143.
+9. Friedman J. and Fisher N. Bump hunting in high-dimensional data. [Stat. Comput. 1999;9:123–143.](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
