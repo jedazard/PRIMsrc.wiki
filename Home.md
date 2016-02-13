@@ -11,15 +11,14 @@ Thanks for your contribution!
 
 ***
 ### _Map_
-* [[1) Why Use PRIMsrc | 1) Why Use PRIMsrc]]
-* [[2) Roadmap | 2) Roadmap]]
-* [[3) Documentation and Manual | 3) Documentation and Manual]]
-* [[4) Examples | 4) Examples]]
-* [[5) Publications | 5) Publications]]
-* [[6) Case Studies | 6) Case Studies]]
-* [[7) FAQ | 7) FAQ]]
-* [[8) How to Improve PRIMsrc | 8) How to Improve PRIMsrc]]
-* [[9) Ways to support PRIMsrc | 9) Ways to support PRIMsrc]]
+* [[1) Roadmap | 1) Roadmap]]
+* [[2) Documentation and Manual | 2) Documentation and Manual]]
+* [[3) Examples | 3) Examples]]
+* [[4) Publications | 4) Publications]]
+* [[5) Case Studies | 5) Case Studies]]
+* [[6) FAQ | 6) FAQ]]
+* [[7) How to Improve PRIMsrc | 7) How to Improve PRIMsrc]]
+* [[8) Ways to support PRIMsrc | 8) Ways to support PRIMsrc]]
 
 
 ### _Acknowledgements_
