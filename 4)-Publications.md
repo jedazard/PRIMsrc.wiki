@@ -25,10 +25,10 @@
 
 5. Dazard J-E, Rao JS. Local Sparse Bump Hunting. [J. Comput. Graph. Stat. 2010;19(4):900-29](http://www.tandfonline.com/doi/abs/10.1198/jcgs.2010.09029). doi:10.1198/jcgs.2010.09029.
 
-6. W. Polonik and Z. Wang. Prim analysis. [J. Multivariate Anal. 2010;101(3):525–540](http://www.sciencedirect.com/science/article/pii/S0047259X09001523).
+6. Polonik W. and Wang Z. Prim analysis. [J. Multivariate Anal. 2010;101(3):525–540](http://www.sciencedirect.com/science/article/pii/S0047259X09001523).
 
-7. P. Burman and W. Polonik. Multivariate mode hunting: data analytic tools with measures of significance. [J. Multivariate Anal. 2009;100:1198–1218](http://www.sciencedirect.com/science/article/pii/S0047259X08002352).
+7. Burman P. and Polonik  W. Multivariate mode hunting: data analytic tools with measures of significance. [J. Multivariate Anal. 2009;100:1198–1218](http://www.sciencedirect.com/science/article/pii/S0047259X08002352).
 
-8. L. Wu and H. Chipman. Bayesian Model-Assisted PRIM Algorithm. [Departments of Statistics and Actuarial Science, University of Waterloo, Technical Report, 2003](http://www.acadiau.ca/~hchipman/papers/wu_chipman.pdf).
+8. Wu L. and Chipman H. Bayesian Model-Assisted PRIM Algorithm. [Departments of Statistics and Actuarial Science, University of Waterloo, Technical Report, 2003](http://www.acadiau.ca/~hchipman/papers/wu_chipman.pdf).
 
 9. Friedman J. and Fisher N. Bump hunting in high-dimensional data. [Stat. Comput. 1999;9(2):123–143.](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
