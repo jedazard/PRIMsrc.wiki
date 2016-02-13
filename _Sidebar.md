@@ -1,1 +1,1 @@
-[PRIMsrc Project Website](http://jedazard.github.io/PRIMsrc/)
+[Project Website](http://jedazard.github.io/PRIMsrc/)
