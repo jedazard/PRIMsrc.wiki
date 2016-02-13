@@ -12,15 +12,21 @@ The American Statistical Association (ASA) Affiliated Data Science Journal (doi:
 
 
 ### Publication history of papers using PRIMsrc
-
+(to appear)
 1. Dazard J-E, Choe M, LeBlanc M, Rao JS. PRIMsrc for Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting. [BioData Mining. 2016 (submitted)](http://biodatamining.biomedcentral.com/). 
 
-(to appear)
 
 
 ### Other References
-
 (work in progress)
+
+1. Dazard J-E, Rao JS. Local Sparse Bump Hunting. J Comput Graph Stat. 2010;19(4):900-29. doi:10.1198/jcgs.2010.09029.
+
+2. Dazard J-E, Rao JS, Markowitz S. Local sparse bump hunting reveals molecular heterogeneity of colon tumors. Statistics in medicine. 2012;31(11-12):1203-20. doi:10.1002/sim.4389.
+
+3. Diaz-Pachon DA, Rao JS, Dazard J-E, editors. Optimization of the Patient Rule Induction Method (PRIM) under normality. Complex Data Modeling and Computationally Intensive Statistical Methods for Estimation and Prediction; 2013; Milan, Italy: S.Co. Proceedings.
+
+4. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. Big and Complex Data Analysis: Statistical Methodologies and Applications. vol Edited Refereed Volume: Springer; 2015 (in press).
 
 [Fisher & Friedman](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
 1999.
