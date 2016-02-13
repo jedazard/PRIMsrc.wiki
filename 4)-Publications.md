@@ -13,12 +13,16 @@ The American Statistical Association (ASA) Affiliated Data Science Journal (doi:
 
 ### Publication history of papers using PRIMsrc
 (to appear)
+
 1. Dazard J-E, Choe M, LeBlanc M, Rao JS. PRIMsrc for Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting. [BioData Mining. 2016 (submitted)](http://biodatamining.biomedcentral.com/). 
 
 
 
 ### Other References
 (work in progress)
+
+[Fisher & Friedman](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
+1999.
 
 1. Dazard J-E, Rao JS. Local Sparse Bump Hunting. J Comput Graph Stat. 2010;19(4):900-29. doi:10.1198/jcgs.2010.09029.
 
@@ -28,5 +32,4 @@ The American Statistical Association (ASA) Affiliated Data Science Journal (doi:
 
 4. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. Big and Complex Data Analysis: Statistical Methodologies and Applications. vol Edited Refereed Volume: Springer; 2015 (in press).
 
-[Fisher & Friedman](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
-1999.
+5. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. The American Statistician. 2016;(submitted). 
