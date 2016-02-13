@@ -1,7 +1,6 @@
 ### Publication history of seminal papers (open access)
 
 1. Dazard J-E, Choe M, Leblanc M, Rao JS. Cross-validation and Peeling Strategies for Survival Bump Hunting Survival using Recursive Peeling Methods. [Statistical Analysis and Data Mining. 2016;9(1):12-42](http://onlinelibrary.wiley.com/wol1/doi/10.1002/sam.11301/full).
-
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301).
 
 2. [arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
