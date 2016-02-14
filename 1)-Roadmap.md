@@ -7,7 +7,7 @@ In this version, the bump hunting procedure and the cross-validation procedures 
 
 ***
 ### Branches
-The default branch (['master'](https://github.com/jedazard/PRIMsrc/tree/master) hosts the current development release (version 0.6.3) of the survival bump hunting procedure that implements the case of a survival response alone. Details about current development branches (['devel'](https://github.com/jedazard/PRIMsrc/tree/devel) and ['unified'](https://github.com/jedazard/PRIMsrc/tree/unified)) are found on the 'master' [Readme](https://github.com/jedazard/PRIMsrc/blob/master/README.md) page.
+The default branch (['master'](https://github.com/jedazard/PRIMsrc/tree/master) hosts the current development release (version 0.6.3) of the survival bump hunting procedure that implements the case of a survival response alone. Details about current development branches (['devel'](https://github.com/jedazard/PRIMsrc/tree/devel) and ['unified'](https://github.com/jedazard/PRIMsrc/tree/unified)) are found on the project 'master' [Readme](https://github.com/jedazard/PRIMsrc/blob/master/README.md) page.
 
 ***
 ### Main changes since inception on 2015-01-20:
