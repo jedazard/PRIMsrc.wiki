@@ -8,6 +8,28 @@ The Wiki page can be edited in any format supported by [GitHub Markup](https://g
 Thanks for your contribution!
 ;-)
 
+***
+### _Formal_ _Goal_ - _Description_
+
+Consider a supervised setting, where the target function of interest is a response vector of a multivariate vector of input explanatory variables.
+
+Denote by R^{_p_} a _p_-dimensional Euclidean space and _f_(**x**) the unknown target function of interest of input explanatory variables **x**=(**x**\_{1}, **x**\_{2}, … , **x**\_{p}) of support _S_ \subseteq R^{_p_}.
+
+The goal is three fold :
+
+* Characterize a sub-region _R_ \subseteq _S_ in the input space over which the target function _f_(**x**) is expected to have a local and/or global maximum (minimum). This is broader than finding the modal (anti-modal) regions, because _f_(**x**) can be e.g. a regression function, that is, not necessarily a probability distribution function. The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed
+* Determine which of the input variables (**x**\_{1}, **x**\_{2}, … , **x**\_{p}) are important/relevant in the process
+* Identify corresponding sub-groups of samples within region _R_
+
+We chose to achieve these goals simultaneously by using a non-parametric Bump Hunting approach. PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) using an algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [(See publications list on the Wiki page)] (https://github.com/jedazard/PRIMsrc/wiki/4\)-Publications). PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a region in the multi-dimensional predictor space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as a hyper-dimensional box or hyper-rectangle, parallel to the coordinate axes and possibly disjointed.
+
+***
+### _Assumptions_
+
+Assumptions are that the multivariate inputs are assumed to be real-valued, discrete or continuous variables, and the response variable is assumed to be a univariate real-valued, bounded function that can take on discrete (Classification), continuous (Regression) or a censored time-to event (Survival) values. 
+
+It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of covariates _p_ exceeds or dominates the number _n_ of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
+
 
 ***
 ### _Map_
