@@ -12,7 +12,7 @@ Thanks for your contribution!
 
 Consider a supervised setting, where the target function of interest is a response vector of a multivariate vector of input explanatory variables.
 
-Denote by R^{_p_} a _p_-dimensional Euclidean space and _f_(**x**) the unknown target function of interest of input explanatory variables **x**=(**x**\_{1}, **x**\_{2}, … , **x**\_{p}) of support _S_ \subseteq R^{_p_}.
+Denote by R^_p_^ a _p_-dimensional Euclidean space and _f_(**x**) the unknown target function of interest of input explanatory variables **x**=(**x**~1~, **x**~2~, … , **x**~p~) of support $S_ \subseteq R^{p}$.
 
 The goal is three fold :
 
