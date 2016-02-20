@@ -33,7 +33,6 @@ Assumptions are that the multivariate inputs are assumed to be real-valued, disc
 
 It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of covariates _p_ exceeds or dominates the number _n_ of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
 
-
 ***
 ### _Map_
 * [[1) Roadmap | 1) Roadmap]]
@@ -45,6 +44,6 @@ It is intended to handle low and high-dimensional multivariate datasets, includi
 * [[7) How to Improve PRIMsrc | 7) How to Improve PRIMsrc]]
 * [[8) Ways to support PRIMsrc | 8) Ways to support PRIMsrc]]
 
-
+***
 ### _Acknowledgements_
 I want to thank Wiki contributors of the [`ggplo2`](https://github.com/hadley/ggplot2) package by [Hadley Wickham](http://had.co.nz/). Thanks also to professional photographer [Bill Wight CA] (https://www.flickr.com/photos/wwwca/) for the nice illustration picture on the [Project Website](http://jedazard.github.io/PRIMsrc/). 
