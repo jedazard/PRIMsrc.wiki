@@ -21,6 +21,10 @@ The goal is three fold :
 * Determine which of the input variables (**x**\_{1}, **x**\_{2}, … , **x**\_{p}) are important/relevant in the process
 * Identify corresponding sub-groups of samples within region _R_
 
+
+***
+### _Estimation_
+
 We chose to achieve these goals simultaneously by using a non-parametric Bump Hunting approach. PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) using an algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [(See publications list on the Wiki page)] (https://github.com/jedazard/PRIMsrc/wiki/4\)-Publications). PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a region in the multi-dimensional predictor space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as a hyper-dimensional box or hyper-rectangle, parallel to the coordinate axes and possibly disjointed.
 
 ***
