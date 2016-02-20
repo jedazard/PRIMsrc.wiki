@@ -55,6 +55,7 @@ CVCOMBREP.17 <- sbh(dataset=dataset.17,
                     B=B, K=K, A=A, vs=FALSE, cpv=TRUE, arg=arg,
                     parallel=TRUE, conf=conf, seed=seed)
 summary(object=CVCOMBREP.17)
+
 print(x=CVCOMBREP.17)
 ```
 
