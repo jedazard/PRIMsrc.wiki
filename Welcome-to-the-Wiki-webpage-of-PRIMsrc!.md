@@ -1,6 +1,5 @@
 ***
-### _Welcome to the Wiki webpage of PRIMsrc!_
-
+### _Description_
 This Wiki webpage lays out the roadmap of the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) project, shows the current status, provides support (usage and development), documents with examples and illustrates usage with publications and case studies. It currently is under initial setup/construction, so come back soon. Now, if you are interested in improving PRIMsrc right now, please start editing it as you see fit. 
 
 The Wiki page can be edited in any format supported by [GitHub Markup](https://github.com/github/markup) including Markdown (default). See the "Edit mode" drop-down menu in the editor. You can use the Wiki toolbar to create and include content on a page. To add a new page simply reference it within brackets, e.g.: [SamplePage]. Use the [Wiki GitHub Guide](https://guides.github.com/features/wikis/) for help.
@@ -9,7 +8,7 @@ Thanks for your contribution!
 ;-)
 
 ***
-### _Formal_ _Goal_ - _Description_
+### _Formal_Goal_
 
 Consider a supervised setting, where the target function of interest is a response vector of a multivariate vector of input explanatory variables.
 
