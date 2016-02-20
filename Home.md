@@ -8,7 +8,7 @@ Thanks for your contribution!
 ;-)
 
 ***
-### _Formal_Goal_
+### _Formal Goal_
 
 Consider a supervised setting, where the target function of interest is a response vector of a multivariate vector of input explanatory variables.
 
