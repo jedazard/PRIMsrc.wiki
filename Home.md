@@ -20,6 +20,7 @@ The goal is three fold :
 * Determine which of the input variables (**x**<sub>1</sub>, **x**<sub>2</sub>, … , **x**<sub>_p_</sub>) are important/relevant in the process
 * Identify corresponding sub-groups of samples within region _R_
 
+Example below in the case of a one-dimensional case:
 
 ***
 ### _Estimation_
