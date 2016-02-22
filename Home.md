@@ -21,6 +21,7 @@ The goal is three fold :
 * Identify corresponding sub-groups of samples within region _R_
 
 Example below in the case of a one-dimensional case:
+![Goal](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal.jpg)
 
 ***
 ### _Estimation_
