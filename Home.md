@@ -22,7 +22,8 @@ The goal is three fold :
 
 Examples below in the case of a one-dimensional or two dimensional case:   
 ![Goal_1dim](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal_1dim.jpg)   
-Example where the target function is a regression function (line) in _p_ = 1. The solution region _R_ is shown here in red.   
+Schematic representation of a target function _f_(**x**) that is a regression function (line) in _p_ = 1. The solution region _R_ (shown in red) corresponds to an interval where _f_(**x**) assumes larger average values than over the entire support.   
+   
 ![Goal_2dim](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal_2dim.jpg)   
 Example where the target function is joint density probability function (surface) simulated from a mixture of bivariate normal distributions in _p_ = 2. In higher-dimensional spaces, it is not uncommon to find a solution region _R_ that can be complex, any smooth shape,  e.g. a convex hull, possibly disjointed.   
 
