@@ -26,12 +26,12 @@ Examples below in the case of a one-dimensional or two-dimensional case:
    
 
 ----------------------------------------------------------- | -----------------------------------------------------------
-Schematic representation of a target function _f_(**x**)    | Example where the target function is joint 
+Schematic representation of a target function _f_(**x**)    | Example where the target function is joint   
 that is a regression function (line) in _p_ = 1.  The       | density probability function _pdf_(**x**<sub>1</sub>, **x**<sub>2</sub>)     
-solution region _R_ (shown in red) corresponds to an        | (surface) simulated from a mixture of bivariate 
-interval where _f_(**x**) assumes larger average values     | normal distributions in _p_ = 2. In 
-than over the entire support.                               | higher-dimensional spaces, it is not uncommon   
-                                                            | to find a solution region _R_ that can be complex, 
+solution region _R_ (shown in red) corresponds to an        | (surface) simulated from a mixture of bivariate   
+interval where _f_(**x**) assumes larger average values     | normal distributions in _p_ = 2. In   
+than over the entire support.                               | higher-dimensional spaces, it is not uncommon    
+                                                            | to find a solution region _R_ that can be complex,   
                                                             | i.e. any smooth shape such as a convex hull, 
                                                             | possibly disjointed.  
 
