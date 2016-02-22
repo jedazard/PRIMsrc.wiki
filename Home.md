@@ -20,8 +20,11 @@ The goal is three fold :
 * Determine which of the input variables (**x**<sub>1</sub>, **x**<sub>2</sub>, … , **x**<sub>_p_</sub>) are important/relevant in the process
 * Identify corresponding sub-groups of samples within region _R_
 
-Example below in the case of a one-dimensional case:
-![Goal](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal.jpg)
+Examples below in the case of a one-dimensional or two dimensional case:   
+Example where the target function is a regression function (line) in _p_ = 1 (the solution region _R_ is shown in red).   
+![Goal_1dim](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal_1dim.jpg)   
+Example where the target function is joint density probability function (surface) simulated from a mixture of bivariate normal distributions in _p_ = 2.   
+![Goal_2dim](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal_2dim.jpg)
 
 ***
 ### _Estimation_
