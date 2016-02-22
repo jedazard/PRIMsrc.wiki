@@ -23,12 +23,17 @@ The goal is three fold :
 Examples below in the case of a one-dimensional or two dimensional case:    
 ![Goal](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal.jpg)   
 
-Schematic representation of a target function _f_(**x**) that is a regression function (line) in _p_ = 1. The solution region _R_ (shown in red) corresponds to an interval where _f_(**x**) assumes larger average values than over the entire support. | Example where the target function is joint density probability function (surface) simulated from a mixture of bivariate normal distributions in _p_ = 2. In higher-dimensional spaces, it is not uncommon to find a solution region _R_ that can be complex, any smooth shape,  e.g. a convex hull, possibly disjointed.   
+   | 
 
----------------------------------------------------- | ---------------------------------------------------- 
-Content Cell                                         | Content Cell
-Content Cell                                         | Content Cell
+   
 
+--------------------------------------------------------- | ---------------------------------------------------------
+Schematic representation of a target function _f_(**x**)  | Example where the target function is joint density 
+that is a regression function (line) in _p_ = 1.  The     | probability function _pdf_(**x**<sub>1</sub>, **x**<sub>2</sub>) (surface)
+solution region _R_ (shown in red) corresponds to an      | simulated from a mixture of bivariate normal distributions 
+interval where _f_(**x**) assumes larger average values   | in _p_ = 2. In higher-dimensional spaces, it is not uncommon
+than over the entire support.                             | to find a solution region _R_ that can be complex, i.e. any
+                                                          | smooth shape such as a convex hull, possibly disjointed.  
 
 ***
 ### _Estimation_
