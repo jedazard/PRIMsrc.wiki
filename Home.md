@@ -21,10 +21,10 @@ The goal is three fold :
 * Identify corresponding sub-groups of samples within region _R_
 
 Examples below in the case of a one-dimensional or two dimensional case:   
-Example where the target function is a regression function (line) in _p_ = 1 (the solution region _R_ is shown in red).   
 ![Goal_1dim](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal_1dim.jpg)   
-Example where the target function is joint density probability function (surface) simulated from a mixture of bivariate normal distributions in _p_ = 2.   
-![Goal_2dim](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal_2dim.jpg)
+Example where the target function is a regression function (line) in _p_ = 1. The solution region _R_ is shown here in red.   
+![Goal_2dim](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal_2dim.jpg)   
+Example where the target function is joint density probability function (surface) simulated from a mixture of bivariate normal distributions in _p_ = 2. In higher-dimensional spaces, it is not uncommon to find a solution region _R_ that can be complex, any smooth shape,  e.g. a convex hull, possibly disjointed.   
 
 ***
 ### _Estimation_
