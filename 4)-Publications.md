@@ -14,6 +14,7 @@
 
 
 ### Other References
+(by chronological order)
 
 1. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. [The American Statistician. 2016;(submitted)](http://www.tandfonline.com/toc/utas20/current). Also available at: The Cornell University Library Archives [arXiv v1 (2014-04-19)](http://arxiv.org/abs/1404.4917). 
 
