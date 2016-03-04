@@ -27,7 +27,7 @@ Left: Schematic representation of a target function _f_(**x**) that is a regress
 ***
 ### _Estimation_
 
-We [[(see authors list on the Wiki page) | 1) Authors]] chose to achieve these goals simultaneously by using a non-parametric Bump Hunting approach. PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) using an algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications list on the Wiki page) | 4) Publications]]. PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a region in the multi-dimensional predictor space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as a hyper-dimensional box or hyper-rectangle, parallel to the coordinate axes and possibly disjointed.
+We [[(see authors list on the Wiki page) | 1) Authors]] chose to achieve these goals simultaneously by using a non-parametric Bump Hunting approach. PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) using an algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications list on the Wiki page) | 5) Publications]]. PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a region in the multi-dimensional predictor space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as a hyper-dimensional box or hyper-rectangle, parallel to the coordinate axes and possibly disjointed.
 
 ***
 ### _Assumptions_
@@ -38,14 +38,15 @@ It is intended to handle low and high-dimensional multivariate datasets, includi
 
 ***
 ### _Map_
-* [[1) Roadmap | 1) Roadmap]]
-* [[2) Documentation and Manual | 2) Documentation and Manual]]
-* [[3) Examples | 3) Examples]]
-* [[4) Publications | 4) Publications]]
-* [[5) Case Studies | 5) Case Studies]]
-* [[6) FAQ | 6) FAQ]]
-* [[7) How to Improve PRIMsrc | 7) How to Improve PRIMsrc]]
-* [[8) Ways to support PRIMsrc | 8) Ways to support PRIMsrc]]
+* [[1) Authors | 1) Authors/Contributors]]
+* [[2) Roadmap | 2) Roadmap]]
+* [[3) Documentation and Manual | 3) Documentation and Manual]]
+* [[4) Examples | 4) Examples]]
+* [[5) Publications | 5) Publications]]
+* [[6) Case Studies | 6) Case Studies]]
+* [[7) FAQ | 7) FAQ]]
+* [[8) How to Improve PRIMsrc | 8) How to Improve PRIMsrc]]
+* [[9) Ways to support PRIMsrc | 9) Ways to support PRIMsrc]]
 
 ***
 ### _Acknowledgements_
