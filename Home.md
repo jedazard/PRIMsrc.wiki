@@ -49,4 +49,4 @@ It is intended to handle low and high-dimensional multivariate datasets, includi
 
 ***
 ### _Acknowledgements_
-I want to thank Wiki contributors of the [`ggplo2`](https://github.com/hadley/ggplot2) package by [Hadley Wickham](http://had.co.nz/).
+Project funded in part by the National Institute of Health - National Cancer Institute, Grant: [R01-CA160593](https://projectreporter.nih.gov/project_info_description.cfm?aid=8815105&icde=28511097&ddparam=&ddvalue=&ddsub=&cr=1&csb=default&cs=ASC) awarded to J.Sunil Rao/J-E. Dazard (co-PIs). This work was also made possible thanks to the help of [Alberto Santana, MBA](http://epbiwww.case.edu/index.php/people/staff/108-alberto) \(Analyst Programmer, CWRU\) and the [High Performance Computing Resource](https://sites.google.com/a/case.edu/hpc-upgraded-cluster/home) in the Core Facility for Advanced Research Computing at Case Western Reserve University. Thanks also Wiki contributors of the [`ggplo2`](https://github.com/hadley/ggplot2) package by [Hadley Wickham](http://had.co.nz/).
