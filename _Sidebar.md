@@ -2,7 +2,7 @@
 
 [[Home | Home]]
 
-[[1) Authors | 1) Authors/Contributors]]
+[[1) Authors | 1) Authors]]
 
 [[2) Roadmap | 2) Roadmap]]
 
