@@ -49,4 +49,4 @@ It is intended to handle low and high-dimensional multivariate datasets, includi
 
 ***
 ### _Acknowledgements_
-I want to thank Wiki contributors of the [`ggplo2`](https://github.com/hadley/ggplot2) package by [Hadley Wickham](http://had.co.nz/). Thanks also to professional photographer [Bill Wight CA] (https://www.flickr.com/photos/wwwca/) for the nice illustration picture on the [Project Website](http://www.primsrc.com). 
+I want to thank Wiki contributors of the [`ggplo2`](https://github.com/hadley/ggplot2) package by [Hadley Wickham](http://had.co.nz/).
