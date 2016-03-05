@@ -22,3 +22,10 @@ Seattle, Washington, USA
 <a href="https://www.linkedin.com/in/michael-choe-9bb79423">Michael Choe, MD.</a><br>
 Case Western Reserve University<br>
 Cleveland, Ohio, USA
+
+***
+<a href="http://www.mvstat.net/tduong/">Tarn Duong, PhD.</a><br>
+Research scientist<br>
+Computer Science Laboratory (LIPN)<br>
+University of Paris 13<br>
+Paris, France 
