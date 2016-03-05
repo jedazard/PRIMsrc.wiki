@@ -22,7 +22,7 @@ The goal in Bump Hunting is three fold :
 
 Examples below in the one-dimensional case of a regression function and two-dimensional case of a probability distribution function:    
 ![Goal](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Goal.jpg)   
-Left: Schematic representation of a target function _f_(**x**) that is a regression function (line) in _p_ = 1.  The solution region _R_ (shown in red) corresponds to an interval where _f_(**x**) assumes larger average values (\bar _f_<sub>_R_</sub>) than over the entire support (\bar _f_<sub>_S_</sub>). Right: Example where the target function is a joint density probability function _pdf_(**x**<sub>1</sub>, **x**<sub>2</sub>) (surface) simulated from a mixture of bivariate normal distributions in _p_ = 2. In higher-dimensional spaces, it is not uncommon to find a solution region _R_ that can be complex, possibly disjointed.   
+<u>Left</u>: Schematic representation of a target function _f_(**x**) that is a regression function (line) in _p_ = 1.  The solution region _R_ (shown in red) corresponds to an interval where _f_(**x**) assumes larger average values (\bar _f_<sub>_R_</sub>) than over the entire support (\bar _f_<sub>_S_</sub>). <u>Right</u>: Example where the target function is a joint density probability function _pdf_(**x**<sub>1</sub>, **x**<sub>2</sub>) (surface) simulated from a mixture of bivariate normal distributions in _p_ = 2. In higher-dimensional spaces, it is not uncommon to find a solution region _R_ that can be complex, possibly disjointed.   
 
 ***
 ### _Estimation_
