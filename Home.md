@@ -35,13 +35,13 @@ Rule of box (sub-region) 1:
 _t_<sub>11</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>11</sub><sup>+</sup>   
 _t_<sub>21</sub><sup>-</sup> < **x**<sub>2</sub> < _t_<sub>21</sub><sup>+</sup>   
 ...   
-_t_<sub>_p_1</sub><sup>-</sup> < **x**_<sub>p</sub>_ < _t<sub>p_1</sub><sup>+</sup>   
+_t_<sub>_p_1</sub><sup>-</sup> < **x**<sub>_p_</sub> < _t_<sub>p1</sub><sup>+</sup>   
    
 Rule of box (sub-region) 2:   
 _t_<sub>12</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>12</sub><sup>+</sup>   
 _t_<sub>22</sub><sup>-</sup> < **x**<sub>2</sub> < _t_<sub>22</sub><sup>+</sup>   
 ...   
-_t<sub>p_2</sub><sup>-</sup> < **x**_<sub>p</sub>_ < _t<sub>p_2</sub><sup>+</sup>   
+_t_<sub>_p_2</sub><sup>-</sup> < **x**<sub>_p_</sub> < _t_<sub>p2</sub><sup>+</sup>   
 
 etc...   
 
