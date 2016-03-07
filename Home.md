@@ -14,7 +14,7 @@ Consider a supervised setting, where the unknown target function of interest is 
 
 Denote by R<sup>_p_</sup> a _p_-dimensional Euclidean space and _f_(**x**) the target function of predictors or input explanatory variables **x**=(**x**<sub>1</sub>, **x**<sub>2</sub>, … , **x**<sub>_p_</sub>) of support _S_ \subseteq R<sup>_p_</sup>.
 
-Considering a set of observations 
+Considering a set of observations of (**x**,_f_(**x**))
 
 The goal in Bump Hunting is three fold :
 
