@@ -31,7 +31,7 @@ We [[(see authors) | 1) Authors]] chose to achieve these goals simultaneously by
 
 PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a local region (possibly disjointed) in the multi-dimensional input space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as low-dimensional hyper-rectangle(s), parallel to the coordinate axes. Each of these is called a "box" and is defined by conjunctions ('AND'-rules) involving a usually restricted set of inputs, such as:
 
-Rule of box (sub-region) 1:
+Rule of box (sub-region) 1:   
 _t_<sub>11</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>11</sub><sup>+</sup>   
 _t_<sub>21</sub><sup>-</sup> < **x**<sub>2</sub> < _t_<sub>21</sub><sup>+</sup>   
 ...   
@@ -58,6 +58,7 @@ It is intended to handle low and high-dimensional multivariate datasets, includi
 * 	Supervised: PRIMsrc can target _desired_ responses including discrete (Classification), continuous (Regression) or a censored time-to event (Survival).
 * 	Patient: PRIMsrc is less greedy than methods that partition the data (e.g., CART).
 * 	Interpretable: PRIMsrc generates sinple rules.   
+
 However   
 * 	In high-dimension, rules defining boxes may have many conditions making them less interpretable.
 * 	If a single rule discovers a local optimum, it could get stuck in a sub-optimal region.
