@@ -29,19 +29,39 @@ Examples below in the one-dimensional case of a regression function and two-dime
 
 We [[(see authors) | 1) Authors]] chose to achieve these goals simultaneously by using a supervised non-parametric Bump Hunting approach. PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) using a rule-induction algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications) | 5) Publications]]. 
 
-PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a region (possibly disjointed) in the multi-dimensional input space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as hyper-dimensional hyper-rectangle(s), parallel to the coordinate axes. These are also called "boxes" and are defined by conjunctions ('AND'-rules) involving a restricted set of selected inputs, such as:
+PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a local region (possibly disjointed) in the multi-dimensional input space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as low-dimensional hyper-rectangle(s), parallel to the coordinate axes. Each of these is called a "box" and is defined by conjunctions ('AND'-rules) involving a usually restricted set of inputs, such as:
 
+Rule of box (sub-region) 1:
 _t_<sub>11</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>11</sub><sup>+</sup>   
 _t_<sub>21</sub><sup>-</sup> < **x**<sub>2</sub> < _t_<sub>21</sub><sup>+</sup>   
 ...   
-_t_<sub>_p1</sub><sup>-</sup> < **x**<sub>_p_</sub> < _t_<sub>p1</sub><sup>+</sup>   
+_t_<sub>_p_1</sub><sup>-</sup> < **x**<sub>_p_</sub> < _t_<sub>_p_1</sub><sup>+</sup>   
+
+Rule of box (sub-region) 2:
+_t_<sub>12</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>12</sub><sup>+</sup>   
+_t_<sub>22</sub><sup>-</sup> < **x**<sub>2</sub> < _t_<sub>22</sub><sup>+</sup>   
+...   
+_t_<sub>_p_2</sub><sup>-</sup> < **x**<sub>_p_</sub> < _t_<sub>_p_2</sub><sup>+</sup>   
+
+etc...   
 
 ***
 ### _Assumptions_
 
 Assumptions are that the multivariate inputs are assumed to be real-valued, discrete or continuous variables, and the response variable is assumed to be a univariate real-valued, bounded function that can take on discrete (Classification), continuous (Regression) or a censored time-to event (Survival) values. 
 
-It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of covariates _p_ exceeds or dominates the number _n_ of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
+It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of inputs _p_ exceeds or dominates the number _n_ of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
+
+***
+### _Strengths and Weaknesses
+* 	Makes minimal assumptions about the data: PRIMsrc can handle continuous and categorical variables, along with missing values and high-dimensional situations.
+* 	Supervised: PRIMsrc can target _desired_ responses including discrete (Classification), continuous (Regression) or a censored time-to event (Survival).
+* 	Patient: PRIMsrc is less greedy than methods that partition the data (e.g., CART).
+* 	Interpretable: PRIMsrc generates sinple rules.
+However   
+* 	In high-dimension, rules defining boxes may have many conditions making them less interpretable.
+* 	If a single rule discovers a local optimum, it could get stuck in a sub-optimal region.
+* 	Unions of rules covering wider regions can be more tedious to interpret.
 
 ***
 ### _Map_
