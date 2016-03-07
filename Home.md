@@ -27,7 +27,14 @@ Examples below in the one-dimensional case of a regression function and two-dime
 ***
 ### _Estimation_
 
-We [[(see authors) | 1) Authors]] chose to achieve these goals simultaneously by using a non-parametric Bump Hunting approach. PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) using an algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications) | 5) Publications]]. PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a region in the multi-dimensional predictor space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as a hyper-dimensional box or hyper-rectangle, parallel to the coordinate axes and possibly disjointed.
+We [[(see authors) | 1) Authors]] chose to achieve these goals simultaneously by using a supervised non-parametric Bump Hunting approach. PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) using a rule-induction algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications) | 5) Publications]]. 
+
+PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a region in the multi-dimensional input space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as hyper-dimensional hyper-rectangle(s), parallel to the coordinate axes and possibly disjointed. These are also called "boxes" and are defined by conjunctions ('AND'-rules) involving a restricted set of selected inputs, such as:
+
+_t_<sub>11</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>11</sub><sup>+</sup>
+_t_<sub>21</sub><sup>-</sup> < **x**<sub>2</sub> < _t_<sub>21</sub><sup>+</sup>
+...
+_t_<sub>_p1</sub><sup>-</sup> < **x**<sub>_p_</sub> < _t_<sub>p1</sub><sup>+</sup>
 
 ***
 ### _Assumptions_
