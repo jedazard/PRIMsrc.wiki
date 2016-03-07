@@ -36,8 +36,8 @@ _t_<sub>11</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>11</sub><sup>+</sup>
 _t_<sub>21</sub><sup>-</sup> < **x**<sub>2</sub> < _t_<sub>21</sub><sup>+</sup>   
 ...   
 _t_<sub>_p_1</sub><sup>-</sup> < **x**<sub>_p_</sub> < _t_<sub>_p_1</sub><sup>+</sup>   
-
-Rule of box (sub-region) 2:
+   
+Rule of box (sub-region) 2:   
 _t_<sub>12</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>12</sub><sup>+</sup>   
 _t_<sub>22</sub><sup>-</sup> < **x**<sub>2</sub> < _t_<sub>22</sub><sup>+</sup>   
 ...   
@@ -53,11 +53,11 @@ Assumptions are that the multivariate inputs are assumed to be real-valued, disc
 It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of inputs _p_ exceeds or dominates the number _n_ of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
 
 ***
-### _Strengths and Weaknesses
+### _Strengths and Weaknesses_
 * 	Makes minimal assumptions about the data: PRIMsrc can handle continuous and categorical variables, along with missing values and high-dimensional situations.
 * 	Supervised: PRIMsrc can target _desired_ responses including discrete (Classification), continuous (Regression) or a censored time-to event (Survival).
 * 	Patient: PRIMsrc is less greedy than methods that partition the data (e.g., CART).
-* 	Interpretable: PRIMsrc generates sinple rules.
+* 	Interpretable: PRIMsrc generates sinple rules.   
 However   
 * 	In high-dimension, rules defining boxes may have many conditions making them less interpretable.
 * 	If a single rule discovers a local optimum, it could get stuck in a sub-optimal region.
