@@ -48,7 +48,7 @@ etc...
 ***
 ### _Assumptions_
 
-Assumptions are that the multivariate inputs are assumed to be real-valued, discrete or continuous variables, and the response variable is assumed to be a univariate real-valued, bounded function that can take on discrete (Classification), continuous (Regression) or a censored time-to event (Survival) values. 
+Assumptions are that the multivariate inputs are assumed to be real-valued, discrete or continuous variables, and the response variable is assumed to be a univariate real-valued, bounded function that can take on discrete, continuous or a censored time-to event values. 
 
 It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of inputs _p_ exceeds or dominates the number _n_ of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
 
