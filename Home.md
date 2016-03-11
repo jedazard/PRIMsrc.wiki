@@ -16,7 +16,7 @@ Thanks for your contribution!
    
 The problem of "Bump Hunting" covers mathematical / statistical tasks such as:
 * Mode(s) Hunting
-* Local/Global Extremum(a) Finding in Survival, Regression and Classification settings
+* Local/Global Extremum(a) Finding
 * Subgroup(s) Identification
 * Outlier(s) Detection
 * …
