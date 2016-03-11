@@ -87,7 +87,7 @@ However
 ***
 ### _Why Use PRIMsrc?_
 
-The fact that the method makes minimal assumptions about the date, gives the user easily interpretable rules and can target for desired responses (being supervised), makes it highly attractive to the user.
+The fact that the method (i) makes minimal assumptions about the date, (ii) gives easily interpretable rules with estimated variance and (iii) can target for any desired responses (being supervised for Survival, Regression and Classification (SRC) settings), makes it highly attractive to the user.   
    
 Unlike classical regression, classification and clustering problems, "Bump Hunting" is interested in:
 
