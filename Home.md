@@ -12,7 +12,7 @@ Thanks for your contribution!
 ***
 ### _Description of Bump Hunting_
 
-"Bump Hunting" refers to the procedure of mapping out local regions of the input (attribute/feature/predictor) space where a target function of interest, usually unknown, assumes larger (or smaller) values than its average over the entire space.
+"Bump Hunting" refers to the procedure of mapping out local regions of the input space where a target function of interest, usually unknown, assumes larger (or smaller) values than its average over the entire space. The input space to perform the "Bump Hunting" search may be low or high-dimensional and the inputs may be any variables such as attributes, features,  predictors, etc ... (see assumptions below).
    
 The problem of "Bump Hunting" covers mathematical / statistical tasks such as:
 * Mode(s) Hunting
@@ -23,7 +23,7 @@ The problem of "Bump Hunting" covers mathematical / statistical tasks such as:
 
 
 ***
-### _Formal Goal of Bump Hunting_
+### _Formal Goal_
 
 Consider a supervised setting, where the unknown target function of interest is a response vector of a multivariate vector of input explanatory variables (attributes/features/predictors).
 
@@ -43,9 +43,9 @@ Examples below in the one-dimensional case of a regression function and two-dime
 ***
 ### _Estimation_
 
-We [[(see authors) | 1) Authors]] chose to achieve these goals simultaneously by using a supervised non-parametric Bump Hunting approach. PRIMsrc implements a unified treatment of Bump Hunting in Survival, Regression and Classification settings (SRC) using a rule-induction algorithm derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications) | 5) Publications]]. 
+We [[(see authors) | 1) Authors]] chose to achieve these goals _simultaneously_ by using a non-parametric supervised approach. Our [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) implements a unified treatment of Bump Hunting in Survival, Regression and Classification (SRC) settings using a generic rule-induction algorithm by recursive peelings. It is derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications) | 5) Publications]].
 
-PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a local region (possibly disjointed) in the multi-dimensional input space where the response is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as low-dimensional hyper-rectangle(s), parallel to the coordinate axes. Each of these is called a "box" and is defined by conjunctions ('AND'-rules) involving a usually restricted set of inputs, such as:
+PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a local region (possibly disjointed) in the multi-dimensional input space where the target function is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as low-dimensional hyper-rectangle(s), parallel to the coordinate axes. Each of these is called a "box" and is defined by conjunctions ('AND'-rules) involving a usually restricted set of inputs, such as:
 
 Rule of box (sub-region) 1:   
 _t_<sub>11</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>11</sub><sup>+</sup>   
