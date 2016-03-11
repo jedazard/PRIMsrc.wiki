@@ -8,7 +8,7 @@ Thanks for your contribution!
 
 
 ***
-### _Description_
+### _Description of Bump Hunting_
 
 "Bump Hunting" refers to the procedure of mapping out local regions of the input (attribute/feature/predictor) space where a target function of interest, usually unknown, assumes larger (or smaller) values than its average over the entire space. [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) implements a generic rule-induction method to perform a "Bump Hunting" search in high-dimensional space. The method is derived from the Patient Rule Induction Method (PRIM), original introduced by Fisher and Friedman in 1999 ([[see Wiki References | 5) Publications]]). It generates simple decision rules delineating a region in the multi-dimensional input space, where the target function is unusually larger (or smaller).</p>
    
