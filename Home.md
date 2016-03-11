@@ -43,7 +43,7 @@ Examples below in the one-dimensional case of a regression function and two-dime
 ***
 ### _Estimation_
 
-We [[(see authors) | 1) Authors]] chose to achieve the above goals _simultaneously_ by using a non-parametric supervised approach. Our [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) implements a unified treatment of Bump Hunting in Survival, Regression and Classification (SRC) settings using a generic rule-induction algorithm by recursive peelings. It is derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications) | 5) Publications]].
+We [[(see authors) | 1) Authors]] chose to achieve the above goals _simultaneously_ by using a non-parametric supervised approach. Our [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) implements a unified treatment of the "Bump Hunting" task  using a generic rule-induction algorithm by recursive peelings in Survival, Regression and Classification (SRC) settings. It is derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications) | 5) Publications]].
 
 PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a local region (possibly disjointed) in the multi-dimensional input space where the target function is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as low-dimensional hyper-rectangle(s), parallel to the coordinate axes. Each of these is called a "box" and is defined by conjunctions ('AND'-rules) involving a usually restricted set of inputs, such as:
 
