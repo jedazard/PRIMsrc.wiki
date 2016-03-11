@@ -1,5 +1,7 @@
 ***
-Welcome to the Wiki webpage of PRIMsrc! This Wiki webpage lays out the roadmap of the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) project, shows the current status, provides support (usage and development), documents with examples and illustrates usage with publications and case studies. It currently is under initial setup/construction, so come back soon. If you are interested in improving PRIMsrc right now, please start editing it as you see fit (If you don't see an [Edit] button on the top right, you need to Sign in/up to Github).   
+Welcome to the Wiki webpage of PRIMsrc! This Wiki webpage introduces what "Bump Hunting" is about and describes its current implementation in the software [`PRIMsrc`](https://github.com/jedazard/PRIMsrc). It lays out the roadmap of the project, shows the current development status, provides support (for usage and development), documents the software with manual and examples and illustrates usage with publications and case studies. 
+
+The Wiki page is currently is under initial construction, so come back soon. If you are interested in improving PRIMsrc right now, please start editing it as you see fit (If you don't see an [Edit] button on the top right, you need to Sign in/up to Github).   
 
 The Wiki page can be edited in any format supported by [GitHub Markup](https://github.com/github/markup) including Markdown (default). See the "Edit mode" drop-down menu in the editor. You can use the Wiki toolbar to create and include content on a page. To add a new page simply reference it within brackets, e.g.: [SamplePage]. Use the [Wiki GitHub Guide](https://guides.github.com/features/wikis/) for help.
 
