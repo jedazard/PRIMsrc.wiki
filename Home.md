@@ -12,7 +12,7 @@ Thanks for your contribution!
 ***
 ### _Description of Bump Hunting_
 
-"Bump Hunting" refers to the procedure of mapping out local regions of the input space where a target function of interest, usually unknown, assumes larger (or smaller) values than its average over the entire space. The input space to perform the "Bump Hunting" search may be low or high-dimensional and the inputs may be any variables such as attributes, features,  predictors, etc ... (see assumptions below).
+"Bump Hunting" refers to the procedure of mapping out local regions of the input space where a target function of interest, usually unknown, assumes larger (or smaller) values than its average over the entire space. The input space to perform the "Bump Hunting" search may be any low or high-dimensional space where inputs may be any variables such as attributes, features,  predictors, etc ... The target function may be any function of interest (see assumptions below for details).
    
 The problem of "Bump Hunting" covers mathematical / statistical tasks such as:
 * Mode(s) Hunting
@@ -65,7 +65,7 @@ etc...
 ***
 ### _Assumptions_
 
-Assumptions are that the multivariate inputs are assumed to be real-valued, discrete or continuous variables, and the response variable is assumed to be a univariate real-valued, bounded function that can take on discrete, continuous or a censored time-to event values. 
+Assumptions are that the multivariate inputs are assumed to be real-valued, discrete or continuous variables, and the target function is assumed to be a univariate real-valued response, bounded, that can take on discrete, continuous or a censored time-to event values. 
 
 It is intended to handle low and high-dimensional multivariate datasets, including the situation where the number of inputs _p_ exceeds or dominates the number _n_ of samples (_p_ > _n_ or _p_ >> _n_ paradigm).
 
