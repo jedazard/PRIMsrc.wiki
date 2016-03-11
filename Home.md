@@ -56,7 +56,7 @@ It is intended to handle low and high-dimensional multivariate datasets, includi
 ### _Strengths and Weaknesses_
 * 	Makes minimal assumptions about the data: PRIMsrc can handle continuous and categorical variables, along with missing values and high-dimensional situations.
 * 	Supervised: PRIMsrc can target _desired_ responses including discrete (Classification), continuous (Regression) or a censored time-to event (Survival).
-* 	Patient: PRIMsrc is less greedy than partitioning methods (e.g., CART).
+* 	Patient: PRIMsrc is less greedy than other rule-induction methods such as partitioning methods (e.g., CART).
 * 	Interpretable: PRIMsrc generates simple conjunctive rules.   
 
 However   
