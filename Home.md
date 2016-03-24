@@ -80,7 +80,7 @@ It is intended to handle low and high-dimensional multivariate datasets, includi
 
 However   
 * 	In high-dimension, rules defining boxes may have many conditions making them less interpretable.
-* 	If a single rule discovers a local optimum, it could get stuck in a sub-optimal region.
+* 	If a single rule is used, it could discover a local optimum and get stuck in a sub-optimal region.
 * 	Final disjunction (unions) of rules covering wider regions can be more tedious to interpret.
 
 
