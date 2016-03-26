@@ -33,20 +33,25 @@ Firstly, you need to make sure you're set up to develop packages. This is platfo
 
 You can check everything is installed correctly with the `has_devel` function from the `devtools` package. You'll also need this for other development tasks, so install it and check that you're good to go:
 
-    install.packages(c("devtools", "RCurl"))    
-    library(devtools)
-    has_devel()
-
+```{r}
+install.packages(c("devtools", "RCurl"))    
+library(devtools)
+has_devel()
+```
 If everything is installed correctly, the function will print some output and then return `TRUE`.
 
 After installing devtools from CRAN (version .3) you'll need to use devtools to upgrade to the development version:
     
-    install_github("devtools")
+```{r}
+install_github("devtools")
+```
 
 Restart R and recheck devtools with
 
-    library(devtools)
-    has_devel()
+```{r}
+library(devtools)
+has_devel()
+```
 
 Next, you'll need to fork a copy of the [PRIMsrc repository](https://github.com/jedazard/PRIMsrc/). A fork gives you your own version of all the PRIMsrc source code - here you can make changes and then submit them to the PRIMsrc development team for inclusion in the released version.
 
