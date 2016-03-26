@@ -68,7 +68,7 @@ git fetch jedazard
 git merge jedazard/master
 ```
 
-#### How to Make Changes on a New Branch
+#### Making Changes on a New Branch
 
 When you want to make changes, you should work on a new branch. Otherwise things can get a bit confusing when it comes time to merge it into the main branch. You probably want to start with the `master` branch from my repository, although it might be something else, like `devel`. See the [PRIMsrc network page](https://github.com/jedazard/PRIMsrc/network) to see what the latest is.
 
@@ -172,7 +172,7 @@ git remote rm otherdevel
 ```
 
 
-#### Delete a Branch from GitHub
+#### Deleting a Branch from GitHub
 
 If you pushed a branch to your GitHub repo but it's no longer needed there, you can remove it with:
 
@@ -201,8 +201,7 @@ GitHub has a very nice [development tree view](https://github.com/jedazard/PRIMs
 *  ??
 
 
-#### Set up Your Shell to Show the Current Branch
-
+#### Setting up Your Shell to Show the Current Branch
 
 You can view your current branch right at the command prompt, like this:
 
@@ -211,7 +210,6 @@ user@mycomputer:PRIMsrc (myfix)$
 ```
 
 This can help you avoid stupid mistakes. If you're running the bash shell you can add this (as well as tab-completion for git-related stuff):
-
 
 * Download [this script](https://github.com/git/git/blob/master/contrib/completion/git-completion.bash) and save it somewhere like `~/git-completion.bash` or `~/bin/git-completion.bash`.
 
