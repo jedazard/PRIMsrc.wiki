@@ -34,7 +34,7 @@ Firstly, you need to make sure you're set up to develop packages. This is platfo
 You can check everything is installed correctly with the `has_devel` function from the `devtools` package. You'll also need this for other development tasks, so install it and check that you're good to go:
 
 ```{r}
-install.packages(c("devtools", "RCurl"))    
+install.packages(c("devtools"))    
 library(devtools)
 has_devel()
 ```
