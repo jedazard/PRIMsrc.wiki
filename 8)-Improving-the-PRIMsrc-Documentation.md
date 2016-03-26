@@ -10,11 +10,12 @@ There are two ways to contribute, described below:
 * Many, bigger changes.
 
 
+# A few small changes
 
+If you want to make a small change to the documentation (like fixing a typo), you can edit the comments in the code itself or in the manual directly online. For the code, go to the master branch folder [R](https://github.com/jedazard/PRIMsrc/tree/master/R). For the manual, go to the master branch folder [man](https://github.com/jedazard/PRIMsrc/tree/master/man), find the file that corresponds to the function or dataset you want to modify. Then:
 
-***
-Documentation
-
-
-***
-Codes
+1. Click "fork and edit this file"
+2. Edit the file in your web browser
+3. Click "propose file change"
+4. Write a brief description of your changes (e.g. fix typos)
+5. Click "send pull request"
