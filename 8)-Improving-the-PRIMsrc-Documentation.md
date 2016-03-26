@@ -21,7 +21,6 @@ If you want to make a small change to the documentation (like fixing a typo), yo
 5. Click "send pull request"
 
 
-
 # A Bigger Commitment
 
 If you'd like to make more or bigger changes, you'll need to get set up with a PRIMsrc development environment. This is quite a lot of work, but you can always get in touch via email and I'll help you if you get stuck.
@@ -51,4 +50,6 @@ Restart R and recheck devtools with
 
 Next, you'll need to fork a copy of the [PRIMsrc repository](https://github.com/jedazard/PRIMsrc/). A fork gives you your own version of all the PRIMsrc source code - here you can make changes and then submit them to the PRIMsrc development team for inclusion in the released version.
 
-Once you have a fork, you need to get a copy of the source code on your local computer. If you haven't used git before, I'd recommend starting with a GUI. I use [GitHub Desktop](http://) , which is a nice free for non-commercial use, but others are available such as [smartgit](http://www.syntevo.com/smartgit/index.html). You then need to `clone` your fork on your local computer, and make sure that you're in the `develop` branch.
+Once you have a fork, you need to get a copy of the source code on your local computer. If you haven't used git before, I'd recommend starting with a GUI that comes comes with a Git-Flow, a SSH-client and a File Compare/Merge. I use [GitHub Desktop](https://desktop.github.com/), which is a free GUI for non-commercial use, available for Mac and Windows, but others are available such as [smartgit](http://www.syntevo.com/smartgit/index.html). You then need to `clone` your fork on your local computer, and make sure that you're in the `develop` branch.
+
+I also recommend using a GitHub integration service to test your code before deploying. I use [Travis CI](https://github.com/integrations/travis-ci), which is the leading hosted continuous integration system.
