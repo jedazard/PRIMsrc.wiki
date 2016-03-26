@@ -16,6 +16,6 @@
 
 [[7) FAQ | 7) FAQ]]
 
-[[8) How to Improve PRIMsrc | 8) How to Improve PRIMsrc]]
+[[8) Improving PRIMsrc Documentation | 8) Improving PRIMsrc Documentation]]
 
-[[9) Ways to support PRIMsrc | 9) Ways to support PRIMsrc]]
+[[9) Developing PRIMsrc using GitHub | 9) Developing PRIMsrc using GitHub]]
