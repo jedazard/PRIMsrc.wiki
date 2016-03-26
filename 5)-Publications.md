@@ -1,4 +1,4 @@
-### Publication history of PRIMsrc seminal papers
+### Methodology Papers of PRIMsrc
 (open access)
 
 1. Dazard J-E, Choe M, Leblanc M, Rao JS. Cross-validation and Peeling Strategies for Survival Bump Hunting Survival using Recursive Peeling Methods. [Statistical Analysis and Data Mining. 2016;9(1):12-42](http://onlinelibrary.wiley.com/doi/10.1002/sam.11301/full). The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301). Also available at: The Cornell University Library Archives [arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856). 
@@ -8,12 +8,12 @@
 3. Dazard J-E, Choe M, LeBlanc M, Rao JS. Cross-Validated Survival Bump Hunting using Recursive Peeling Methods. Joint Statistical Meetings, Section for survival methods for risk estimation/prediction, Boston, MA. USA. 2014. [JSM Proceedings, American Statistical Association. 2014;3366-3380](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
 
 
-### Publication history of papers using PRIMsrc
+### Papers using PRIMsrc
 
 1. Dazard J-E, Choe M, LeBlanc M, Rao JS. PRIMsrc for Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting. [BioData Mining. 2016 (submitted)](http://biodatamining.biomedcentral.com/). 
 
 
-### Other References
+### Other References and Publication History of Seminal Papers
 (by chronological order)
 
 1. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. [The American Statistician. 2016;(submitted)](http://www.tandfonline.com/toc/utas20/current). Also available at: The Cornell University Library Archives [arXiv v1 (2014-04-19)](http://arxiv.org/abs/1404.4917). 
