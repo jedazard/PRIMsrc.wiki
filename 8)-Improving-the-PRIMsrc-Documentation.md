@@ -10,7 +10,7 @@ There are two ways to contribute, described below:
 * Many, bigger changes.
 
 
-# A few small changes
+# A Few Small Changes
 
 If you want to make a small change to the documentation (like fixing a typo), you can edit the comments in the code itself or in the manual directly online. For the code, go to the master branch folder [R](https://github.com/jedazard/PRIMsrc/tree/master/R). For the manual, go to the master branch folder [man](https://github.com/jedazard/PRIMsrc/tree/master/man), find the file that corresponds to the function or dataset you want to modify. Then:
 
@@ -19,3 +19,36 @@ If you want to make a small change to the documentation (like fixing a typo), yo
 3. Click "propose file change"
 4. Write a brief description of your changes (e.g. fix typos)
 5. Click "send pull request"
+
+
+
+# A Bigger Commitment
+
+If you'd like to make more or bigger changes, you'll need to get set up with a PRIMsrc development environment. This is quite a lot of work, but you can always get in touch via email and I'll help you if you get stuck.
+
+Firstly, you need to make sure you're set up to develop packages. This is platform specific:
+
+* On windows, download and install [Rtools](http://www.murdoch-sutherland.com/Rtools/)
+* On the mac, make sure you have xcode installed
+* On linux, make sure you have the R-dev packages installed
+
+You can check everything is installed correctly with the `has_devel` function from the `devtools` package. You'll also need this for other development tasks, so install it and check that you're good to go:
+
+    install.packages(c("devtools", "RCurl"))    
+    library(devtools)
+    has_devel()
+
+If everything is installed correctly, the function will print some output and then return `TRUE`.
+
+After installing devtools from CRAN (version .3) you'll need to use devtools to upgrade to the development version:
+    
+    install_github("devtools")
+
+Restart R and recheck devtools with
+
+    library(devtools)
+    has_devel()
+
+Next, you'll need to fork a copy of the [PRIMsrc repository](https://github.com/jedazard/PRIMsrc/). A fork gives you your own version of all the PRIMsrc source code - here you can make changes and then submit them to the PRIMsrc development team for inclusion in the released version.
+
+Once you have a fork, you need to get a copy of the source code on your local computer. If you haven't used git before, I'd recommend starting with a GUI. I use [GitHub Desktop](http://) , which is a nice free for non-commercial use, but others are available such as [smartgit](http://www.syntevo.com/smartgit/index.html). You then need to `clone` your fork on your local computer, and make sure that you're in the `develop` branch.
