@@ -10,7 +10,7 @@ There are two ways to contribute, described below:
 * Many, bigger changes.
 
 
-# A Few Small Changes
+### A Few Small Changes
 
 If you want to make a small change to the documentation (like fixing a typo), you can edit the comments in the code itself or in the manual directly online. For the code, go to the master branch folder [R](https://github.com/jedazard/PRIMsrc/tree/master/R). For the manual, go to the master branch folder [man](https://github.com/jedazard/PRIMsrc/tree/master/man), find the file that corresponds to the function or dataset you want to modify. Then:
 
@@ -21,7 +21,7 @@ If you want to make a small change to the documentation (like fixing a typo), yo
 5. Click "send pull request"
 
 
-# A Bigger Commitment
+### A Bigger Commitment
 
 If you'd like to make more or bigger changes, you'll need to get set up with a PRIMsrc development environment. This is quite a lot of work, but you can always get in touch via email and I'll help you if you get stuck.
 
