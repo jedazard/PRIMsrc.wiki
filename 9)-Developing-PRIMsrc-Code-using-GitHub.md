@@ -26,7 +26,7 @@ Once you've cloned the repository, you can branch, change, and commit. You just 
 
 ### Advanced Setup
 
-If you want to develop `PRIMsrc` and share the changes with other people, you'll have to set up an account on GitHub. You'll make a fork of the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) repository and store it on GitHub. You'll also make a copy of your repository on your local machine.
+If you want to develop [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) and share the changes with other people, you'll have to set up an account on GitHub. You'll make a fork of the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) repository and store it on GitHub. You'll also make a copy of your repository on your local machine.
 
 * [Set up an account](https://github.com/) on GitHub and set up SSH keys as described in their instructions.
 * Make a fork of the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) repository by clicking the Fork button in the upper right (for more info, see the [GitHub page](http://help.github.com/fork-a-repo/) on forking).
@@ -45,4 +45,27 @@ git fetch jedazard
 ```
 
 Now on your local machine you have the local repository and two remote repositories: `origin` (the default), which is your personal `PRIMsrc` repo at GitHub, and `jedazard` which is mine. You'll be able to push changes to your own repository only.
+
+Next, you can set up your `master` branch to track `jedazard/master`. This isn't strictly necessary, but it can make things simpler. Do the following:
+
+```{r}
+git checkout master
+git branch --set-upstream master jedazard/master
+```
+
+Then, each time you want to get it up to date, run:
+
+```{r}
+git checkout master
+git pull
+```
+
+Or, equivalently:
+
+```{r}
+git checkout master
+git fetch jedazard
+git merge jedazard/master
+```
+
 
