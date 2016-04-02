@@ -23,7 +23,7 @@ data("Real.1", package="PRIMsrc")
 head(Real.1)
 ```
 
-## Original code for running a complete SBH procedure:
+## Here is the code
 ```{r}
 #=====================================================
 # Parameters
