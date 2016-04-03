@@ -9,7 +9,7 @@ library("PRIMsrc")
 ```
 
 ***
-### A simplistic example
+## A simplistic example
 
 Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset (see description in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**)
 
@@ -703,11 +703,11 @@ print(CVCOMB.synt1)
 
 
 ***
-# A real-world example
+## A real-world example
 
 Illustration of the Survival Bump Hunting (SBH) search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
 
-## Here is the data
+#### Here is the data
 ```{r, echo = TRUE}
 #===================================================
 # Use help for descriptions
@@ -717,7 +717,7 @@ data("Real.1", package="PRIMsrc")
 head(Real.1)
 ```
 
-## Here is the code
+#### Here is the code
 ```{r, echo = TRUE}
 #=====================================================
 # Parameters
