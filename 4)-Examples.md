@@ -1,7 +1,7 @@
 Below are two examples of codes and results used and produced by `PRIMsrc` while carrying out a Survival Bump Hunting (SBH) search in a synthetic and real-world datasets.
 
 
-```r
+```{r, echo = TRUE}
 #===================================================
 # Loading the library and its dependencies
 #===================================================
@@ -13,8 +13,8 @@ library("PRIMsrc")
 
 Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset (see description in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**)
 
-## Here is the data set
-```r
+## Here is the data
+```{r, echo = TRUE}
 head(Synthetic.1)
 ```
 
@@ -35,7 +35,7 @@ We use a Replicated Combined Cross-Validation (RCCV) technique (`cvtype = "combi
 
 In this simple example, the SBH search is carried out Without parallelization (`parallel = FALSE`) and Without computation of permutation p-values (`cpv = FALSE`). The code and output are shown below.
 
-```r
+```{r, echo = TRUE}
 CVCOMB.synt1 <- sbh(dataset = Synthetic.1,
                     cvtype = "combined", cvcriterion = "lrt",
                     B = 3, K = 5,
@@ -105,7 +105,7 @@ CVCOMB.synt1 <- sbh(dataset = Synthetic.1,
 The `sbh` function generates a `PRSP` object called `CVCOMB.synt1` that is used for other functions:  
 A S3-generic summary function to summarize the main parameters used to generate the `PRSP` object:
 
-```r
+```{r, echo = TRUE}
 summary(CVCOMB.synt1)
 ```
 
@@ -134,7 +134,7 @@ summary(CVCOMB.synt1)
 ```
 A S3-generic print function to display the cross-validated estimated values of the `PRSP` object:
 
-```r
+```{r, echo = TRUE}
 print(CVCOMB.synt1)
 ```
 
@@ -706,7 +706,7 @@ print(CVCOMB.synt1)
 
 Illustration of the Survival Bump Hunting (SBH) search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
 
-## Here is the data set
+## Here is the data
 ```{r, echo = TRUE}
 #===================================================
 # Use help for descriptions
