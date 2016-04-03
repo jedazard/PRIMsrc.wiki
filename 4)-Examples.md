@@ -1,4 +1,4 @@
-Below are two examples of codes used and results produced by 'PRIMsrc' while carrying out a Survival Bump Hunting (SBH) search in a synthetic and real-world datasets.
+Below are two examples of codes used and results produced by `PRIMsrc` while carrying out a Survival Bump Hunting (SBH) search in a synthetic and real-world datasets.
 
 ```{r, echo = TRUE}
 #===================================================
