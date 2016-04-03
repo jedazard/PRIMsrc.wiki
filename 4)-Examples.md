@@ -14,15 +14,6 @@ library("PRIMsrc")
 Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset (see description in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**)
 
 ## Here is the data set
-
-```
-## starting httpd help server ...
-```
-
-```
-##  done
-```
-
 ```r
 head(Synthetic.1)
 ```
