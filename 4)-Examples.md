@@ -34,7 +34,7 @@ We use a Replicated Combined Cross-Validation (RCCV) technique (`cvtype = "combi
 1. Peeling criterion = Cummulative Hazard Summary (`peelcriterion=\"ch\"` in the character string `arg`)  
 2. Optimization criterion = Log-Rank Test (`cvcriterion = "lrt"`)  
 
-In this simple example, the SBH search is carried out Without parallelization (`parallel = FALSE`) and Without computation of permutation p-values (`cpv = FALSE`). The code and output are shown below.
+Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example). In this simple example, the SBH search is carried out Without parallelization (`parallel = FALSE`) and Without computation of permutation p-values (`cpv = FALSE`). The code and output are shown below.
 
 ```{r, echo = TRUE}
 CVCOMB.synt1 <- sbh(dataset = Synthetic.1,
@@ -103,6 +103,7 @@ CVCOMB.synt1 <- sbh(dataset = Synthetic.1,
 ## Finished!
 ```
 
+#### Results
 The `sbh` function generates a `PRSP` object called `CVCOMB.synt1` that is used for other functions:  
 A S3-generic summary function to summarize the main parameters used to generate the `PRSP` object:
 
