@@ -1,7 +1,16 @@
+Below are two examples of codes used and results produced by 'PRIMsrc' while carrying out a Survival Bump Hunting (SBH) search in a synthetic and real-world datasets.
+
+```{r, echo = TRUE}
+#===================================================
+# Loading the library and its dependencies
+#===================================================
+library("PRIMsrc")
+```
+
 ***
 # A simplistic example
 
-(work in progress)
+
 
 
 ***
@@ -10,11 +19,7 @@
 Illustration of the Survival Bump Hunting (SBH) search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
 
 ## Here is the data set
-```{r}
-#===================================================
-# Loading the library and its dependencies
-#===================================================
-library("PRIMsrc")
+```{r, echo = TRUE}
 #===================================================
 # Use help for descriptions
 #===================================================
@@ -24,7 +29,7 @@ head(Real.1)
 ```
 
 ## Here is the code
-```{r}
+```{r, echo = TRUE}
 #=====================================================
 # Parameters
 #=====================================================
@@ -41,7 +46,7 @@ arg <- paste("beta=", beta, ",alpha=", alpha, ",minn=", minn, ",L=", L, ",peelcr
 ```
 Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example).
 
-```{r}
+```{r, echo = TRUE}
 x <- dataset.17[ , -c(1,2), drop=F]
 n <- nrow(x)
 p <- ncol(x)
@@ -73,17 +78,17 @@ The `PRSP` object `CVCOMBREP.17` contains a number of values including the cross
 
 See examples below: 
 
-```{r, echo=FALSE}
+```{r, echo=TRUE}
 # Cross-validated covariate traces
 CVCOMBREP.17$cvfit$cv.trace
 ```
 
-```{r, echo=FALSE}
+```{r, echo=TRUE}
 # Cross-validated decision rules
 CVCOMBREP.17$cvfit$cv.rules$frame
 ```
 
-```{r, echo=FALSE}
+```{r, echo=TRUE}
 # Cross-validated highest-risk box/group statistics
 CVCOMBREP.17$cvfit$cv.stats
 ```
