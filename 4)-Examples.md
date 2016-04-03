@@ -9,11 +9,11 @@ library("PRIMsrc")
 ```
 
 ***
-# A simplistic example
+### A simplistic example
 
 Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset (see description in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**)
 
-## Here is the data
+#### Here is the data
 ```{r, echo = TRUE}
 head(Synthetic.1)
 ```
@@ -28,6 +28,7 @@ head(Synthetic.1)
 ## 6 1.7131669      0 0.2640069 0.9361957 0.5129831
 ```
 
+#### Here is the code
 In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=3 dimensional space. 
 We use a Replicated Combined Cross-Validation (RCCV) technique (`cvtype = "combined"`) that is replicated (`B = 3`) with 5-fold cross-validation (`K = 5`). Parameters are, in this instance, taken as:  
 1. Peeling criterion = Cummulative Hazard Summary (`peelcriterion=\"ch\"` in the character string `arg`)  
