@@ -24,17 +24,6 @@ In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=
    #===================================================
    data("Synthetic.1", package="PRIMsrc")
    ?Synthetic.1
-```
-
-```
-## starting httpd help server ...
-```
-
-```
-##  done
-```
-
-```{r, echo=TRUE}
    head(Synthetic.1)
 ```
 
