@@ -27,7 +27,6 @@ In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=
    ?Synthetic.1
    head(Synthetic.1)
 ```
-
 ```
 ##       stime status        X1        X2        X3
 ## 1 0.1475693      1 0.0724409 0.1571447 0.4693207
@@ -63,7 +62,6 @@ In this simple example, we use a Replicated Combined Cross-Validation (RCCV) tec
                               peelcriterion=\"ch\"",
                        parallel = FALSE, conf = NULL, seed = 123)
 ```
-
 ```
 ## 
 ## Survival dataset provided.
@@ -125,7 +123,6 @@ A S3-generic summary function to summarize the main parameters used to generate 
 ```{r, echo=TRUE}
    summary(CVCOMB.synt1)
 ```
-
 ```
 ## S3-class object: ` PRSP ` 
 ## 
@@ -154,7 +151,6 @@ A S3-generic print function to display the cross-validated estimated values of t
 ```{r, echo=TRUE}
    print(CVCOMB.synt1)
 ```
-
 ```
 ## Selected covariates:
 ## X1 X2 X3 
@@ -300,7 +296,6 @@ time-to-event variables.
    ?Real.1
    head(Real.1)
 ```
-
 ```
 ##   stime status Age IDU Race CD4.count
 ## 1  0.02      1  48   0    1      6.95
@@ -357,7 +352,6 @@ In this real example, we use a Replicated Combined Cross-Validation (RCCV) techn
                        arg = arg,
                        parallel = TRUE, conf = conf, seed = 123)
 ```
-
 ```
 ## 
 ## Survival dataset provided.
@@ -398,7 +392,6 @@ A S3-generic summary function to summarize the main parameters used to generate 
 ```{r, echo=TRUE}
    summary(CVCOMB.real1)
 ```
-
 ```
 ## S3-class object: ` PRSP ` 
 ## 
@@ -422,12 +415,22 @@ A S3-generic summary function to summarize the main parameters used to generate 
 ## 
 ## Parallelization:  TRUE
 ```
-A S3-generic print function to display the cross-validated estimated values of the `PRSP` object:
+The `PRSP` object `CVCOMB.real1` contains a number of values including the cross-validated fitted SBH model: a `list` with with 10 fields of cross-validated estimates:
+- `cv.maxsteps`: numeric scalar of maximal number of peeling steps over the replicates.
+- `cv.nsteps`: numeric scalar of optimal number of peeling steps according to the optimization criterion.
+- `cv.trace`: numeric vector of the modal trace values of covariate usage for all peeling steps.
+- `cv.boxind`: logical matrix in TRUE, FALSE of individual observation box membership indicator (columns) for all peeling steps (rows).
+- `cv.rules`: data.frame of decision rules on the covariates (columns) for all peeling steps (rows).
+- `cv.sign`: numeric vector in {-1,+1} of directions of peeling for all pre-selected covariates.
+- `cv.selected`: numeric vector of pre-selected covariates in reference to original index.
+- `cv.used`: numeric vector of covariates used for peeling in reference to original index.
+- `cv.stats`: numeric matrix of box endpoint quantities of interest (columns) for all peeling steps (rows).
+- `cv.pval`: numeric vector of log-rank permutation p-values of separation of survival distributions.
+These cross-validated estimated values of the `PRSP` object can be displayed _at once_ via the S3-generic print function:
 
 ```{r, echo=TRUE}
    print(CVCOMB.real1)
 ```
-
 ```
 ## Selected covariates:
 ##       Age       IDU      Race CD4.count 
@@ -500,7 +503,6 @@ Or, they can be accessed _one-at-a-time_. See examples below:
    #=====================================================
    CVCOMB.real1$cvfit$cv.trace
 ```
-
 ```
 ## step0 step1 step2 step3 step4 step5 step6 
 ##     0     4     1     1     1     4     1
@@ -512,7 +514,6 @@ Or, they can be accessed _one-at-a-time_. See examples below:
    #=====================================================
    CVCOMB.real1$cvfit$cv.rules$frame
 ```
-
 ```
 ##                       Age                IDU                Race
 ## step0 Age>=19.00 +/- 0.00 IDU>=0.00 +/- 0.00 Race<=1.00 +/- 0.00
@@ -538,7 +539,6 @@ Or, they can be accessed _one-at-a-time_. See examples below:
    #=====================================================
    CVCOMB.real1$cvfit$cv.stats
 ```
-
 ```
 ## $mean
 ##       cv.support cv.size cv.lhr cv.lrt cv.cer cv.time.bar cv.prob.bar
