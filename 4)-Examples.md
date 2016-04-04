@@ -118,7 +118,8 @@ In this simple example, we use a Replicated Combined Cross-Validation (RCCV) tec
 ```
 
 #### Results
-The `sbh` function generates a `PRSP` object called `CVCOMB.synt1` that is used for other functions:  
+The `sbh` function generates a `PRSP` object called `CVCOMB.synt1` that is used for other functions.  
+  
 A S3-generic summary function to summarize the main parameters used to generate the `PRSP` object:
 
 ```{r, echo=TRUE}
@@ -390,7 +391,8 @@ In this real example, we use a Replicated Combined Cross-Validation (RCCV) techn
 ```
 
 #### Results
-The `sbh` function generates a `PRSP` object called `CVCOMB.real1` that is used for other functions:  
+The `sbh` function generates a `PRSP` object called `CVCOMB.real1` that is used for other functions.  
+  
 A S3-generic summary function to summarize the main parameters used to generate the `PRSP` object:
 
 ```{r, echo=TRUE}
