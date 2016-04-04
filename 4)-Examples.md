@@ -1228,3 +1228,67 @@ A S3-generic print function to display the cross-validated estimated values of t
 ## step5  TRUE FALSE FALSE
 ## step6 FALSE FALSE FALSE
 ```
+
+
+#### Plots:
+
+```{r, echo=TRUE}
+   #=====================================================
+   # Plot of CV tuning profiles 
+   # of the WIHS clinical dataset
+   #=====================================================
+   plot_profile(object=CVCOMB.real1,
+                xlab="Peeling Steps", ylab="Mean Profiles",
+                device=NULL, file="Replicated combined CV tuning profiles for clinical dataset",
+                horizontal=FALSE, width=4, height=3)
+```
+
+This code will generate the following tuning profiles plot:
+![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Tuning_real.jpg)
+
+
+```{r, echo=TRUE}
+   #=====================================================
+   # Plot of replicated CV peeling trajectories 
+   # of the WIHS clinical dataset
+   #=====================================================
+   plot_boxtraj(object=CVCOMB.real1,
+                toplot=c(1,4),
+                device=NULL, file="Replicated combined CV peeling trajectories for clinical dataset",
+                horizontal=FALSE, width=5, height=5)
+```
+
+This code will generate the following peeling trajectories plot:
+![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Peeling_real.jpg)
+
+
+```{r, echo=TRUE}
+   #=====================================================
+   # Plot of replicated combined CV trace plots of covariate importance
+   # of the WIHS clinical dataset
+   #=====================================================
+   plot_boxtrace(object=CVCOMB.real1,
+                 center=TRUE, scale=FALSE,
+                 toplot=c(1,4),
+                 ylab="(centered) Covariate Range",
+                 device=NULL, file="Replicated combined CV trace plots of covariate importance for clinical dataset",
+                 horizontal=FALSE, width=5, height=5)
+```
+
+This code will generate the following trace plots of covariate importance:
+![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Trace_real.jpg)
+
+
+```{r, echo=TRUE}
+#=====================================================
+# Plot of replicated combined CV survival probability curves (without) p-values
+# of the WIHS clinical dataset
+#=====================================================
+plot_boxkm(object=CVCOMB.real1,
+           xlab="Survival Time", ylab="Survival Probability",
+           device=NULL, file="Replicated combined CV survival probability curves for clinical dataset",
+           horizontal=TRUE, width=7, height=5)
+```
+
+This code will generate the following survival probability curves plot:
+![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Survival_real.jpg)
