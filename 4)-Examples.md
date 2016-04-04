@@ -425,7 +425,8 @@ The `PRSP` object `CVCOMB.real1` contains a number of values including the cross
 - `cv.selected`: numeric vector of pre-selected covariates in reference to original index.
 - `cv.used`: numeric vector of covariates used for peeling in reference to original index.
 - `cv.stats`: numeric matrix of box endpoint quantities of interest (columns) for all peeling steps (rows).
-- `cv.pval`: numeric vector of log-rank permutation p-values of separation of survival distributions.
+- `cv.pval`: numeric vector of log-rank permutation p-values of separation of survival distributions.  
+
 These cross-validated estimated values of the `PRSP` object can be displayed _at once_ via the S3-generic print function:
 
 ```{r, echo=TRUE}
