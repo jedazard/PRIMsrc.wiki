@@ -8,6 +8,7 @@ Below are two examples of codes and results used and produced by `PRIMsrc` while
    library("PRIMsrc")
 ```
 
+
 ***
 ## A simplistic example
 ***
@@ -39,7 +40,7 @@ In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=
 
 #### Code
 Parameters for running PRSP algorithm are, in this instance, taken as:  
-   1. Peeling criterion = Cummulative Hazard Summary (`peelcriterion=\"ch\"` in the character string `arg`)  
+   1. Peeling criterion = Cumulative Hazard Summary (`peelcriterion=\"ch\"` in the character string `arg`)  
    2. Optimization criterion = Log-Rank Test (`cvcriterion = "lrt"`)  
 Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example).  
 
@@ -250,10 +251,9 @@ A S3-generic print function to display the cross-validated estimated values of t
 ## step18 FALSE  TRUE FALSE FALSE TRUE FALSE FALSE TRUE TRUE  TRUE FALSE
 ## step19 FALSE  TRUE FALSE FALSE TRUE FALSE FALSE TRUE TRUE FALSE FALSE
 ## step20 FALSE FALSE FALSE FALSE TRUE FALSE FALSE TRUE TRUE FALSE FALSE
-```
+
 ... (abbreviated for conciseness)  
 
-```
 ##         239  240  241   242  243   244   245   246   247  248   249  250
 ## step0  TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE  TRUE TRUE
 ## step1  TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE  TRUE TRUE
@@ -279,13 +279,11 @@ A S3-generic print function to display the cross-validated estimated values of t
 ```
 
 
-
-
 ***
 ## A real-world example
 ***
 
-Illustration of the Survival Bump Hunting (SBH) search in a publicly available clinical dataset. This is the HIV clinical data from the Women's Interagency HIV cohort Study (WIHS) described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**.
+Illustration of the Survival Bump Hunting (SBH) search in a publicly available clinical dataset. This data is from the Women's Interagency HIV cohort Study (WIHS) described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**.
 
 #### Data
 The dataset consists of a numeric data.frame containing _n_ = 485 complete observations (samples) by
@@ -340,7 +338,7 @@ Definition of the parameters
 ```
 
 Parameters are, in this instance, taken as:  
-   1. Peeling criterion = Cummulative Hazard Summary (`peelcriterion=\"", peelcriterion, "\""` in the character string `arg`)  
+   1. Peeling criterion = Cumulative Hazard Summary (`peelcriterion=\"", peelcriterion, "\""` in the character string `arg`)  
    2. Optimization criterion = Log-Rank Test (`cvcriterion = "lrt"`)  
 Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example).  
 
@@ -479,10 +477,9 @@ A S3-generic print function to display the cross-validated estimated values of t
 ## step4 FALSE TRUE FALSE TRUE TRUE TRUE  TRUE FALSE TRUE TRUE  TRUE TRUE
 ## step5 FALSE TRUE FALSE TRUE TRUE TRUE  TRUE FALSE TRUE TRUE  TRUE TRUE
 ## step6 FALSE TRUE FALSE TRUE TRUE TRUE FALSE FALSE TRUE TRUE FALSE TRUE
-```
+
 ... (abbreviated for conciseness)  
 
-```
 ##         483   484   485
 ## step0  TRUE  TRUE  TRUE
 ## step1  TRUE FALSE FALSE
