@@ -1229,6 +1229,90 @@ A S3-generic print function to display the cross-validated estimated values of t
 ## step6 FALSE FALSE FALSE
 ```
 
+Or, they can be accessed _one-at-a-time_. See examples below: 
+
+```{r, echo=TRUE}
+   #=====================================================
+   # Cross-validated covariate traces
+   #=====================================================
+   CVCOMB.real1$cvfit$cv.trace
+```
+
+```
+## step0 step1 step2 step3 step4 step5 step6 
+##     0     4     1     1     1     4     1
+```
+
+```{r, echo=TRUE}
+   #=====================================================
+   # Cross-validated decision rules
+   #=====================================================
+   CVCOMB.real1$cvfit$cv.rules$frame
+```
+
+```
+##                       Age                IDU                Race
+## step0 Age>=19.00 +/- 0.00 IDU>=0.00 +/- 0.00 Race<=1.00 +/- 0.00
+## step1 Age>=19.00 +/- 0.00 IDU>=0.00 +/- 0.00 Race<=1.00 +/- 0.00
+## step2 Age>=21.12 +/- 0.35 IDU>=0.00 +/- 0.00 Race<=1.00 +/- 0.00
+## step3 Age>=23.62 +/- 2.92 IDU>=0.00 +/- 0.00 Race<=1.00 +/- 0.00
+## step4 Age>=28.88 +/- 0.35 IDU>=0.00 +/- 0.00 Race<=1.00 +/- 0.00
+## step5 Age>=29.50 +/- 0.53 IDU>=0.00 +/- 0.00 Race<=1.00 +/- 0.00
+## step6 Age>=29.88 +/- 0.35 IDU>=0.00 +/- 0.00 Race<=1.00 +/- 0.00
+##                       CD4.count
+## step0 CD4.count<=19.33 +/- 0.00
+## step1 CD4.count<= 8.61 +/- 0.10
+## step2 CD4.count<= 8.46 +/- 0.06
+## step3 CD4.count<= 8.44 +/- 0.10
+## step4 CD4.count<= 8.21 +/- 0.23
+## step5 CD4.count<= 6.74 +/- 0.42
+## step6 CD4.count<= 6.08 +/- 0.87
+```
+
+```{r, echo=TRUE}
+   #=====================================================
+   # Cross-validated highest-risk box/group statistics
+   #=====================================================
+   CVCOMB.real1$cvfit$cv.stats
+```
+
+```
+## $mean
+##       cv.support cv.size cv.lhr cv.lrt cv.cer cv.time.bar cv.prob.bar
+## step0       1.00     485   0.00   0.00   1.00        2.20         0.5
+## step1       0.90     436   0.62  17.20   0.46        1.86         0.5
+## step2       0.82     398   0.53  18.67   0.45        1.69         0.5
+## step3       0.76     369   0.61  28.91   0.43        1.54         0.5
+## step4       0.66     320   0.59  29.49   0.43        1.50         0.5
+## step5       0.54     262   0.58  30.31   0.43        1.41         0.5
+## step6       0.44     213   0.61  31.71   0.43        1.35         0.5
+##       cv.max.time.bar cv.min.prob.bar
+## step0            10.8            0.17
+## step1            10.8            0.17
+## step2            10.8            0.16
+## step3            10.8            0.14
+## step4            10.8            0.13
+## step5            10.8            0.12
+## step6            10.8            0.10
+## 
+## $sd
+##       cv.support cv.size cv.lhr cv.lrt cv.cer cv.time.bar cv.prob.bar
+## step0       0.00    0.00   0.00   0.00   0.00        0.00           0
+## step1       0.00    0.00   0.01   0.75   0.00        0.05           0
+## step2       0.01    4.85   0.04   3.27   0.01        0.06           0
+## step3       0.01    4.85   0.05   5.58   0.01        0.05           0
+## step4       0.05   24.25   0.05   4.87   0.00        0.00           0
+## step5       0.10   48.50   0.11  11.27   0.02        0.04           0
+## step6       0.11   53.35   0.12  13.67   0.02        0.09           0
+##       cv.max.time.bar cv.min.prob.bar
+## step0               0            0.00
+## step1               0            0.00
+## step2               0            0.00
+## step3               0            0.01
+## step4               0            0.00
+## step5               0            0.01
+## step6               0            0.01
+```
 
 #### Plots:
 
