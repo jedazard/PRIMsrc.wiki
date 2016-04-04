@@ -1,21 +1,41 @@
 Below are two examples of codes and results used and produced by `PRIMsrc` while carrying out a Survival Bump Hunting (SBH) search in a synthetic and real-world datasets.
 
 
-```{r, echo = TRUE}
-#===================================================
-# Loading the library and its dependencies
-#===================================================
-library("PRIMsrc")
+```{r, echo=TRUE}
+   #===================================================
+   # Loading the library and its dependencies
+   #===================================================
+   library("PRIMsrc")
 ```
 
 ***
 ## A simplistic example
+***
 
-Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset (see description in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**)
+Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset, described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**.
 
-#### Here is the data
-```{r, echo = TRUE}
-head(Synthetic.1)
+#### Data
+In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=3 dimensional space. 
+
+```{r, echo=TRUE}
+   #===================================================
+   # Demo with a synthetic dataset
+   # Use help for descriptions
+   #===================================================
+   data("Synthetic.1", package="PRIMsrc")
+   ?Synthetic.1
+```
+
+```
+## starting httpd help server ...
+```
+
+```
+##  done
+```
+
+```{r, echo=TRUE}
+   head(Synthetic.1)
 ```
 
 ```
@@ -28,26 +48,30 @@ head(Synthetic.1)
 ## 6 1.7131669      0 0.2640069 0.9361957 0.5129831
 ```
 
-#### Here is the code
-In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=3 dimensional space. 
-We use a Replicated Combined Cross-Validation (RCCV) technique (`cvtype = "combined"`) that is replicated (`B = 3`) with 5-fold cross-validation (`K = 5`). Parameters are, in this instance, taken as:  
-1. Peeling criterion = Cummulative Hazard Summary (`peelcriterion=\"ch\"` in the character string `arg`)  
-2. Optimization criterion = Log-Rank Test (`cvcriterion = "lrt"`)  
+#### Code
+Parameters for running PRSP algorithm are, in this instance, taken as:  
+   1. Peeling criterion = Cummulative Hazard Summary (`peelcriterion=\"ch\"` in the character string `arg`)  
+   2. Optimization criterion = Log-Rank Test (`cvcriterion = "lrt"`)  
+Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example).  
 
-Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example). In this simple example, the SBH search is carried out Without parallelization (`parallel = FALSE`) and Without computation of permutation p-values (`cpv = FALSE`). The code and output are shown below.
+In this simple example, we use a Replicated Combined Cross-Validation (RCCV) technique (`cvtype = "combined"`) that is replicated (`B = 3`) with 5-fold cross-validation (`K = 5`). The SBH search is carried out Without parallelization (`parallel = FALSE`) and Without computation of permutation p-values (`cpv = FALSE`). The code and output are shown below.
 
-```{r, echo = TRUE}
-CVCOMB.synt1 <- sbh(dataset = Synthetic.1,
-                    cvtype = "combined", cvcriterion = "lrt",
-                    B = 3, K = 5,
-                    vs = TRUE, cpv = FALSE,
-                    decimals = 2, probval = 0.5,
-                    arg = "beta=0.05,
-                           alpha=0.05,
-                           minn=5,
-                           L=NULL,
-                           peelcriterion=\"ch\"",
-                    parallel = FALSE, conf = NULL, seed = 123)
+
+```{r, echo=TRUE}
+   #=====================================================
+   # Computation of PRSP object with combined CV statistics
+   #=====================================================
+   CVCOMB.synt1 <- sbh(dataset = Synthetic.1,
+                       cvtype = "combined", cvcriterion = "lrt",
+                       B = 3, K = 5,
+                       vs = FALSE, cpv = FALSE,
+                       decimals = 2, probval = 0.5,
+                       arg = "beta=0.05,
+                              alpha=0.05,
+                              minn=5,
+                              L=NULL,
+                              peelcriterion=\"ch\"",
+                       parallel = FALSE, conf = NULL, seed = 123)
 ```
 
 ```
@@ -57,12 +81,12 @@ CVCOMB.synt1 <- sbh(dataset = Synthetic.1,
 ## Requested replicated 5-fold cross-validation with 3 replications 
 ## Cross-validation technique:  COMBINED 
 ## Cross-validation criterion:  LRT 
-## Variable pre-selection: TRUE 
+## Variable pre-selection: FALSE 
 ## Computation of permutation p-values: FALSE 
 ## Peeling criterion:  CHS 
 ## Parallelization: FALSE 
 ## 
-## Pre-selection of covariates and determination of directions of peeling... 
+## Determination of directions of peeling... 
 ## Pre-selected covariates:
 ## X1 X2 X3 
 ##  1  2  3 
@@ -107,8 +131,8 @@ CVCOMB.synt1 <- sbh(dataset = Synthetic.1,
 The `sbh` function generates a `PRSP` object called `CVCOMB.synt1` that is used for other functions:  
 A S3-generic summary function to summarize the main parameters used to generate the `PRSP` object:
 
-```{r, echo = TRUE}
-summary(CVCOMB.synt1)
+```{r, echo=TRUE}
+   summary(CVCOMB.synt1)
 ```
 
 ```
@@ -116,7 +140,7 @@ summary(CVCOMB.synt1)
 ## 
 ## Replicated 5-fold cross-validation with 3 replications 
 ## 
-## Variable pre-selection: TRUE 
+## Variable pre-selection: FALSE 
 ## 
 ## PRSP parameters:
 ## 	 Peeling criterion:  CHS 
@@ -136,8 +160,8 @@ summary(CVCOMB.synt1)
 ```
 A S3-generic print function to display the cross-validated estimated values of the `PRSP` object:
 
-```{r, echo = TRUE}
-print(CVCOMB.synt1)
+```{r, echo=TRUE}
+   print(CVCOMB.synt1)
 ```
 
 ```
@@ -703,58 +727,520 @@ print(CVCOMB.synt1)
 
 
 
+
 ***
 ## A real-world example
+***
 
-Illustration of the Survival Bump Hunting (SBH) search in a real dataset (WIHS data also found in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**)
+Illustration of the Survival Bump Hunting (SBH) search in a publicly available clinical dataset. This is the HIV clinical data from the Women's Interagency HIV cohort Study (WIHS) described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**.
 
-#### Here is the data
-```{r, echo = TRUE}
-#===================================================
-# Use help for descriptions
-#===================================================
-data("Real.1", package="PRIMsrc")
-?Real.1
-head(Real.1)
+#### Data
+The dataset consists of a numeric data.frame containing _n_ = 485 complete observations (samples) by
+rows and _p_ = 4 clinical covariates by columns, not including the censoring indicator and (censored)
+time-to-event variables.
+
+```{r, echo=TRUE}
+   #===================================================
+   # Demo with a real dataset
+   # Use help for descriptions
+   #===================================================
+   data("Real.1", package="PRIMsrc")
+   ?Real.1
+   head(Real.1)
 ```
 
-#### Here is the code
-```{r, echo = TRUE}
-#=====================================================
-# Parameters
-#=====================================================
-A <- 1024
-B <- 128
-K <- 5
-peelcriterion <- "lr"
-L <- "NULL"
-alpha <- 0.10
-beta <- 0.05
-minn <- 10
-
-arg <- paste("beta=", beta, ",alpha=", alpha, ",minn=", minn, ",L=", L, ",peelcriterion=\"", peelcriterion, "\"", sep="")
 ```
-Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example).
-
-```{r, echo = TRUE}
-x <- dataset.17[ , -c(1,2), drop=F]
-n <- nrow(x)
-p <- ncol(x)
-seed <- 777
-
-#=====================================================
-# Computation of combined CV statistics and p-values of the WIHS clinical dataset.
-#=====================================================
-CVCOMBREP.17 <- sbh(dataset=dataset.17,
-                    cvtype="combined", cvcriterion="lrt", decimals=2,
-                    B=B, K=K, A=A, vs=FALSE, cpv=TRUE, arg=arg,
-                    parallel=TRUE, conf=conf, seed=seed)
-summary(object=CVCOMBREP.17)
-
-print(x=CVCOMBREP.17)
+##   stime status Age IDU Race CD4.count
+## 1  0.02      1  48   0    1      6.95
+## 2  0.02      1  35   1    1      2.51
+## 3  0.02      1  28   0    1      0.18
+## 4  0.02      1  46   1    0      4.65
+## 5  0.02      1  31   0    1      0.08
+## 6  0.02      1  45   1    1      2.05
 ```
 
-The `PRSP` object `CVCOMBREP.17` contains a number of values including the cross-validated fitted SBH model: a `list` with with 10 fields of cross-validated estimates:
+#### Code
+Definition of the parameters 
+
+```{r, echo=TRUE}
+  #=====================================================
+  # For setting up parallel backend on a local machine
+  #=====================================================
+  cpus <- detectCores()
+  conf <- list("names"=rep("localhost", cpus),
+               "cpus"=cpus,
+               "type"="SOCK",
+               "homo"=TRUE,
+               "verbose"=TRUE,
+               "outfile"=paste(getwd(), "/PRIMsrc_survival.log", sep=""))
+
+   #=====================================================
+   # For running PRSP Algorithm
+   #=====================================================
+   peelcriterion <- "lr"
+   L <- "NULL"
+   alpha <- 0.10
+   beta <- 0.05
+   minn <- 10
+
+   arg <- paste("beta=", beta, ",alpha=", alpha, ",minn=", minn, ",L=", L, ",peelcriterion=\"", peelcriterion, "\"", sep="")
+```
+
+Parameters are, in this instance, taken as:  
+   1. Peeling criterion = Cummulative Hazard Summary (`peelcriterion=\"", peelcriterion, "\""` in the character string `arg`)  
+   2. Optimization criterion = Log-Rank Test (`cvcriterion = "lrt"`)  
+Note that the parameters in `arg` come as a string of characters between double quotes, and that all parameter evaluations are separated by comas (see example).  
+
+In this real example, we use a Replicated Combined Cross-Validation (RCCV) technique (`cvtype = "combined"`) that is replicated (`B = 8`) with 5-fold cross-validation (`K = 5`). The SBH search is carried out With parallelization (`parallel = TRUE`) but Without computation of permutation p-values (`cpv = FALSE`). The code and output are shown below.
+
+```{r, echo=TRUE}
+   #=====================================================
+   # Computation of PRSP object with combined CV statistics
+   #=====================================================
+   CVCOMB.real1 <- sbh(dataset = Real.1,
+                       cvtype = "combined", cvcriterion = "lrt",
+                       B = 8, K = 5,
+                       vs = TRUE, cpv = FALSE,
+                       decimals = 2, probval = 0.5,
+                       arg = arg,
+                       parallel = TRUE, conf = conf, seed = 123)
+```
+
+```
+## 
+## Survival dataset provided.
+## 
+## Requested parallel replicated 5-fold cross-validation with 8 replications 
+## Cross-validation technique:  COMBINED 
+## Cross-validation criterion:  LRT 
+## Variable pre-selection: TRUE 
+## Computation of permutation p-values: FALSE 
+## Peeling criterion:  LRT 
+## Parallelization: TRUE 
+## 
+## Pre-selection of covariates and determination of directions of peeling... 
+## Pre-selected covariates:
+##       Age       IDU      Race CD4.count 
+##         1         2         3         4 
+## Directions of peeling at each step of pre-selected covariates:
+##       Age       IDU      Race CD4.count 
+##         1         1        -1        -1 
+## Fitting and cross-validating the Survival Bump Hunting model using the PRSP algorithm ... 
+## Success! 8 (replicated) cross-validation(s) has(ve) completed 
+## Generating cross-validated optimal peeling lengths from all replicates ...
+## Generating cross-validated box memberships at each step ...
+## Generating cross-validated box rules for the pre-selected covariates at each step ...
+## Generating cross-validated modal trace values of covariate usage at each step ...
+## Covariates used for peeling at each step, based on covariate trace modal values:
+##       Age CD4.count 
+##         1         4 
+## Generating cross-validated box statistics at each step ...
+## Finished!
+```
+
+#### Results
+The `sbh` function generates a `PRSP` object called `CVCOMB.real1` that is used for other functions:  
+A S3-generic summary function to summarize the main parameters used to generate the `PRSP` object:
+
+```{r, echo=TRUE}
+   summary(CVCOMB.real1)
+```
+
+```
+## S3-class object: ` PRSP ` 
+## 
+## Replicated 5-fold cross-validation with 8 replications 
+## 
+## Variable pre-selection: TRUE 
+## 
+## PRSP parameters:
+## 	 Peeling criterion:  LRT 
+## 	 Peeling percentile:  10 %
+## 	 Minimal box support:  5 %
+## 	 Minimal box sample size:  10 
+## 
+## Cross-validation technique:  COMBINED 
+## 
+## Cross-validation criterion:  LRT 
+## 
+## Number of decimals:  2 
+## 
+## Computation of permutation p-values:  FALSE 
+## 
+## Parallelization:  TRUE
+```
+A S3-generic print function to display the cross-validated estimated values of the `PRSP` object:
+
+```{r, echo=TRUE}
+   print(CVCOMB.real1)
+```
+
+```
+## Selected covariates:
+##       Age       IDU      Race CD4.count 
+##         1         2         3         4 
+## 
+## Used covariates:
+##       Age CD4.count 
+##         1         4 
+## 
+## Maximum number of peeling steps (counting step #0):
+## [1] 14
+## 
+## Optimal number of peeling steps (counting step #0):
+## [1] 7
+## 
+## Modal trace values of covariate usage at each peeling step:
+## step0 step1 step2 step3 step4 step5 step6 
+##     0     4     1     1     1     4     1 
+## 
+## Cross-validated permutation p-values at each peeling step:
+## NULL
+## 
+## Decision rules for the used covariates (columns) at each peeling step (rows):
+##                       Age                 CD4.count
+## step0 Age>=19.00 +/- 0.00 CD4.count<=19.33 +/- 0.00
+## step1 Age>=19.00 +/- 0.00 CD4.count<= 8.61 +/- 0.10
+## step2 Age>=21.12 +/- 0.35 CD4.count<= 8.46 +/- 0.06
+## step3 Age>=23.62 +/- 2.92 CD4.count<= 8.44 +/- 0.10
+## step4 Age>=28.88 +/- 0.35 CD4.count<= 8.21 +/- 0.23
+## step5 Age>=29.50 +/- 0.53 CD4.count<= 6.74 +/- 0.42
+## step6 Age>=29.88 +/- 0.35 CD4.count<= 6.08 +/- 0.87
+## 
+## Box endpoint quantities of interest (columns) at each peeling step (rows):
+##       Support Size  LHR   LRT  CER  EFT EFP MEFT MEFP
+## step0    1.00  485 0.00  0.00 1.00 2.20 0.5 10.8 0.17
+## step1    0.90  436 0.62 17.20 0.46 1.86 0.5 10.8 0.17
+## step2    0.82  398 0.53 18.67 0.45 1.69 0.5 10.8 0.16
+## step3    0.76  369 0.61 28.91 0.43 1.54 0.5 10.8 0.14
+## step4    0.66  320 0.59 29.49 0.43 1.50 0.5 10.8 0.13
+## step5    0.54  262 0.58 30.31 0.43 1.41 0.5 10.8 0.12
+## step6    0.44  213 0.61 31.71 0.43 1.35 0.5 10.8 0.10
+## 
+## Individual observation box membership indicator (columns) at each peeling step (rows):
+##           1    2     3    4    5    6     7     8    9   10    11   12
+## step0  TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE
+## step1  TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE
+## step2  TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE
+## step3  TRUE TRUE FALSE TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE
+## step4 FALSE TRUE FALSE TRUE TRUE TRUE  TRUE FALSE TRUE TRUE  TRUE TRUE
+## step5 FALSE TRUE FALSE TRUE TRUE TRUE  TRUE FALSE TRUE TRUE  TRUE TRUE
+## step6 FALSE TRUE FALSE TRUE TRUE TRUE FALSE FALSE TRUE TRUE FALSE TRUE
+##          13   14   15    16   17   18   19   20    21   22   23    24   25
+## step0  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE
+## step1  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE FALSE TRUE
+## step2  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE FALSE TRUE
+## step3  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE TRUE
+## step4 FALSE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE TRUE
+## step5 FALSE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE TRUE
+## step6 FALSE TRUE TRUE FALSE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE TRUE
+##          26   27    28    29   30    31   32   33   34    35   36   37
+## step0  TRUE TRUE  TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE TRUE
+## step1  TRUE TRUE FALSE  TRUE TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step2 FALSE TRUE FALSE  TRUE TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step3 FALSE TRUE FALSE  TRUE TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step4 FALSE TRUE FALSE  TRUE TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step5 FALSE TRUE FALSE  TRUE TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step6 FALSE TRUE FALSE FALSE TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+##         38    39   40    41   42   43   44   45   46   47    48   49    50
+## step0 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE
+## step1 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE
+## step2 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE
+## step3 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE FALSE
+## step4 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE FALSE
+## step5 TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE FALSE
+## step6 TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE FALSE
+##         51   52   53   54   55   56   57   58   59    60   61   62   63
+## step0 TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step1 TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step2 TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step3 TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step4 TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step5 TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step6 TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE TRUE TRUE
+##         64    65   66   67   68   69   70   71   72   73   74   75    76
+## step0 TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step1 TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step2 TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step3 TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step4 TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step5 TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step6 TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE
+##         77    78   79   80    81    82    83    84   85    86   87   88
+## step0 TRUE  TRUE TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE  TRUE TRUE TRUE
+## step1 TRUE  TRUE TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE  TRUE TRUE TRUE
+## step2 TRUE  TRUE TRUE TRUE  TRUE  TRUE FALSE  TRUE TRUE FALSE TRUE TRUE
+## step3 TRUE  TRUE TRUE TRUE  TRUE  TRUE FALSE FALSE TRUE FALSE TRUE TRUE
+## step4 TRUE  TRUE TRUE TRUE  TRUE  TRUE FALSE FALSE TRUE FALSE TRUE TRUE
+## step5 TRUE  TRUE TRUE TRUE FALSE FALSE FALSE FALSE TRUE FALSE TRUE TRUE
+## step6 TRUE FALSE TRUE TRUE FALSE FALSE FALSE FALSE TRUE FALSE TRUE TRUE
+##          89   90   91   92   93   94    95   96    97   98   99  100  101
+## step0  TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE
+## step1  TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE
+## step2 FALSE TRUE TRUE TRUE TRUE TRUE FALSE TRUE  TRUE TRUE TRUE TRUE TRUE
+## step3 FALSE TRUE TRUE TRUE TRUE TRUE FALSE TRUE  TRUE TRUE TRUE TRUE TRUE
+## step4 FALSE TRUE TRUE TRUE TRUE TRUE FALSE TRUE  TRUE TRUE TRUE TRUE TRUE
+## step5 FALSE TRUE TRUE TRUE TRUE TRUE FALSE TRUE  TRUE TRUE TRUE TRUE TRUE
+## step6 FALSE TRUE TRUE TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE
+##        102  103  104   105  106   107  108   109  110   111  112  113  114
+## step0 TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step1 TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step2 TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step3 TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step4 TRUE TRUE TRUE  TRUE TRUE FALSE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step5 TRUE TRUE TRUE FALSE TRUE FALSE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step6 TRUE TRUE TRUE FALSE TRUE FALSE TRUE FALSE TRUE FALSE TRUE TRUE TRUE
+##         115   116  117   118  119  120  121  122   123  124  125   126
+## step0  TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE
+## step1  TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE FALSE
+## step2 FALSE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE
+## step3 FALSE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE
+## step4 FALSE FALSE TRUE FALSE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE
+## step5 FALSE FALSE TRUE FALSE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE
+## step6 FALSE FALSE TRUE FALSE TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE
+##        127  128  129  130  131  132  133   134   135   136  137  138   139
+## step0 TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE  TRUE  TRUE TRUE TRUE  TRUE
+## step1 TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE  TRUE FALSE TRUE TRUE FALSE
+## step2 TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE  TRUE FALSE TRUE TRUE FALSE
+## step3 TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE  TRUE FALSE TRUE TRUE FALSE
+## step4 TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE  TRUE FALSE TRUE TRUE FALSE
+## step5 TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE  TRUE FALSE TRUE TRUE FALSE
+## step6 TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE FALSE FALSE TRUE TRUE FALSE
+##        140   141  142  143   144   145  146  147   148  149  150  151
+## step0 TRUE  TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step1 TRUE  TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step2 TRUE  TRUE TRUE TRUE FALSE  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step3 TRUE  TRUE TRUE TRUE FALSE  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step4 TRUE  TRUE TRUE TRUE FALSE  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step5 TRUE  TRUE TRUE TRUE FALSE  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step6 TRUE FALSE TRUE TRUE FALSE FALSE TRUE TRUE FALSE TRUE TRUE TRUE
+##         152   153  154  155  156  157  158   159  160  161  162  163   164
+## step0  TRUE  TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE
+## step1  TRUE  TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE
+## step2  TRUE FALSE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE
+## step3  TRUE FALSE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE
+## step4 FALSE FALSE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE
+## step5 FALSE FALSE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE TRUE TRUE TRUE FALSE
+## step6 FALSE FALSE TRUE TRUE TRUE TRUE TRUE FALSE TRUE TRUE TRUE TRUE FALSE
+##         165  166   167  168  169  170   171  172  173   174  175  176  177
+## step0  TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step1  TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE TRUE TRUE
+## step2 FALSE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE TRUE FALSE TRUE TRUE TRUE
+## step3 FALSE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE TRUE FALSE TRUE TRUE TRUE
+## step4 FALSE TRUE  TRUE TRUE TRUE TRUE FALSE TRUE TRUE FALSE TRUE TRUE TRUE
+## step5 FALSE TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE FALSE TRUE TRUE TRUE
+## step6 FALSE TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE FALSE TRUE TRUE TRUE
+##        178   179  180  181  182   183  184   185   186  187  188   189
+## step0 TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE
+## step1 TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE
+## step2 TRUE FALSE TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE FALSE
+## step3 TRUE FALSE TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE FALSE
+## step4 TRUE FALSE TRUE TRUE TRUE FALSE TRUE  TRUE FALSE TRUE TRUE FALSE
+## step5 TRUE FALSE TRUE TRUE TRUE FALSE TRUE  TRUE FALSE TRUE TRUE FALSE
+## step6 TRUE FALSE TRUE TRUE TRUE FALSE TRUE FALSE FALSE TRUE TRUE FALSE
+##        190  191  192   193  194  195  196   197  198   199   200  201  202
+## step0 TRUE TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE
+## step1 TRUE TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE
+## step2 TRUE TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE
+## step3 TRUE TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE
+## step4 TRUE TRUE TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE FALSE  TRUE TRUE TRUE
+## step5 TRUE TRUE TRUE  TRUE TRUE TRUE TRUE FALSE TRUE FALSE FALSE TRUE TRUE
+## step6 TRUE TRUE TRUE FALSE TRUE TRUE TRUE FALSE TRUE FALSE FALSE TRUE TRUE
+##        203  204  205  206  207   208   209  210  211  212  213  214   215
+## step0 TRUE TRUE TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step1 TRUE TRUE TRUE TRUE TRUE  TRUE FALSE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step2 TRUE TRUE TRUE TRUE TRUE  TRUE FALSE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step3 TRUE TRUE TRUE TRUE TRUE FALSE FALSE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step4 TRUE TRUE TRUE TRUE TRUE FALSE FALSE TRUE TRUE TRUE TRUE TRUE  TRUE
+## step5 TRUE TRUE TRUE TRUE TRUE FALSE FALSE TRUE TRUE TRUE TRUE TRUE FALSE
+## step6 TRUE TRUE TRUE TRUE TRUE FALSE FALSE TRUE TRUE TRUE TRUE TRUE FALSE
+##        216   217  218   219  220  221  222  223   224   225  226  227  228
+## step0 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE
+## step1 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE
+## step2 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE
+## step3 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE FALSE TRUE TRUE TRUE
+## step4 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE FALSE TRUE TRUE TRUE
+## step5 TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE FALSE FALSE TRUE TRUE TRUE
+## step6 TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE FALSE FALSE TRUE TRUE TRUE
+##        229   230  231   232  233  234  235  236  237  238   239  240   241
+## step0 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE
+## step1 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE TRUE  TRUE
+## step2 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE  TRUE
+## step3 TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE  TRUE
+## step4 TRUE FALSE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE  TRUE
+## step5 TRUE FALSE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE FALSE
+## step6 TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE FALSE TRUE FALSE
+##        242  243  244   245  246   247  248  249   250  251   252  253
+## step0 TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE
+## step1 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE  TRUE TRUE FALSE TRUE
+## step2 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE  TRUE TRUE FALSE TRUE
+## step3 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE FALSE TRUE FALSE TRUE
+## step4 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE FALSE TRUE FALSE TRUE
+## step5 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE FALSE TRUE FALSE TRUE
+## step6 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE FALSE TRUE FALSE TRUE
+##         254  255   256  257  258   259  260   261   262   263   264  265
+## step0  TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE
+## step1  TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE  TRUE FALSE TRUE
+## step2 FALSE TRUE  TRUE TRUE TRUE  TRUE TRUE  TRUE  TRUE  TRUE FALSE TRUE
+## step3 FALSE TRUE  TRUE TRUE TRUE FALSE TRUE  TRUE FALSE  TRUE FALSE TRUE
+## step4 FALSE TRUE FALSE TRUE TRUE FALSE TRUE  TRUE FALSE FALSE FALSE TRUE
+## step5 FALSE TRUE FALSE TRUE TRUE FALSE TRUE FALSE FALSE FALSE FALSE TRUE
+## step6 FALSE TRUE FALSE TRUE TRUE FALSE TRUE FALSE FALSE FALSE FALSE TRUE
+##         266  267  268   269   270  271  272   273  274  275   276   277
+## step0  TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE  TRUE
+## step1  TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE FALSE
+## step2  TRUE TRUE TRUE FALSE  TRUE TRUE TRUE FALSE TRUE TRUE  TRUE FALSE
+## step3  TRUE TRUE TRUE FALSE  TRUE TRUE TRUE FALSE TRUE TRUE  TRUE FALSE
+## step4  TRUE TRUE TRUE FALSE FALSE TRUE TRUE FALSE TRUE TRUE FALSE FALSE
+## step5 FALSE TRUE TRUE FALSE FALSE TRUE TRUE FALSE TRUE TRUE FALSE FALSE
+## step6 FALSE TRUE TRUE FALSE FALSE TRUE TRUE FALSE TRUE TRUE FALSE FALSE
+##         278  279   280  281  282   283   284  285  286  287   288  289
+## step0  TRUE TRUE  TRUE TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE
+## step1  TRUE TRUE FALSE TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE
+## step2  TRUE TRUE FALSE TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE
+## step3  TRUE TRUE FALSE TRUE TRUE FALSE  TRUE TRUE TRUE TRUE  TRUE TRUE
+## step4 FALSE TRUE FALSE TRUE TRUE FALSE  TRUE TRUE TRUE TRUE  TRUE TRUE
+## step5 FALSE TRUE FALSE TRUE TRUE FALSE  TRUE TRUE TRUE TRUE FALSE TRUE
+## step6 FALSE TRUE FALSE TRUE TRUE FALSE FALSE TRUE TRUE TRUE FALSE TRUE
+##        290  291   292  293  294  295  296  297  298  299  300   301   302
+## step0 TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE  TRUE
+## step1 TRUE TRUE  TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE FALSE
+## step2 TRUE TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE FALSE
+## step3 TRUE TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE FALSE
+## step4 TRUE TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE FALSE
+## step5 TRUE TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE  TRUE FALSE
+## step6 TRUE TRUE FALSE TRUE TRUE TRUE TRUE TRUE TRUE TRUE TRUE FALSE FALSE
+##         303   304   305  306  307   308  309  310   311  312   313  314
+## step0  TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE
+## step1  TRUE  TRUE  TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE FALSE TRUE
+## step2  TRUE  TRUE FALSE TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE FALSE TRUE
+## step3 FALSE  TRUE FALSE TRUE TRUE  TRUE TRUE TRUE  TRUE TRUE FALSE TRUE
+## step4 FALSE FALSE FALSE TRUE TRUE FALSE TRUE TRUE FALSE TRUE FALSE TRUE
+## step5 FALSE FALSE FALSE TRUE TRUE FALSE TRUE TRUE FALSE TRUE FALSE TRUE
+## step6 FALSE FALSE FALSE TRUE TRUE FALSE TRUE TRUE FALSE TRUE FALSE TRUE
+##        315  316  317   318  319   320  321  322  323  324   325   326
+## step0 TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE  TRUE
+## step1 TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE  TRUE FALSE
+## step2 TRUE TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE TRUE FALSE FALSE
+## step3 TRUE TRUE TRUE  TRUE TRUE FALSE TRUE TRUE TRUE TRUE FALSE FALSE
+## step4 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE FALSE FALSE
+## step5 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE FALSE FALSE
+## step6 TRUE TRUE TRUE FALSE TRUE FALSE TRUE TRUE TRUE TRUE FALSE FALSE
+##         327  328   329   330   331   332  333  334  335   336  337  338
+## step0  TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE TRUE TRUE  TRUE TRUE TRUE
+## step1  TRUE TRUE  TRUE  TRUE  TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step2 FALSE TRUE  TRUE FALSE  TRUE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step3 FALSE TRUE  TRUE FALSE FALSE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step4 FALSE TRUE FALSE FALSE FALSE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step5 FALSE TRUE FALSE FALSE FALSE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+## step6 FALSE TRUE FALSE FALSE FALSE FALSE TRUE TRUE TRUE FALSE TRUE TRUE
+##        339  340  341   342  343  344   345   346  347   348  349  350  351
+## step0 TRUE TRUE TRUE  TRUE TRUE TRUE  TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step1 TRUE TRUE TRUE FALSE TRUE TRUE  TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step2 TRUE TRUE TRUE FALSE TRUE TRUE  TRUE  TRUE TRUE  TRUE TRUE TRUE TRUE
+## step3 TRUE TRUE TRUE FALSE TRUE TRUE  TRUE  TRUE TRUE FALSE TRUE TRUE TRUE
+## step4 TRUE TRUE TRUE FALSE TRUE TRUE FALSE FALSE TRUE FALSE TRUE TRUE TRUE
+## step5 TRUE TRUE TRUE FALSE TRUE TRUE FALSE FALSE TRUE FALSE TRUE TRUE TRUE
+## step6 TRUE TRUE TRUE FALSE TRUE TRUE FALSE FALSE TRUE FALSE TRUE TRUE TRUE
+##         352  353   354  355   356   357  358   359   360   361   362  363
+## step0  TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE
+## step1  TRUE TRUE  TRUE TRUE FALSE FALSE TRUE  TRUE  TRUE  TRUE FALSE TRUE
+## step2  TRUE TRUE FALSE TRUE FALSE FALSE TRUE  TRUE  TRUE  TRUE FALSE TRUE
+## step3  TRUE TRUE FALSE TRUE FALSE FALSE TRUE  TRUE  TRUE  TRUE FALSE TRUE
+## step4 FALSE TRUE FALSE TRUE FALSE FALSE TRUE  TRUE  TRUE  TRUE FALSE TRUE
+## step5 FALSE TRUE FALSE TRUE FALSE FALSE TRUE  TRUE  TRUE FALSE FALSE TRUE
+## step6 FALSE TRUE FALSE TRUE FALSE FALSE TRUE FALSE FALSE FALSE FALSE TRUE
+##        364  365   366   367  368   369   370   371  372  373  374   375
+## step0 TRUE TRUE  TRUE  TRUE TRUE  TRUE  TRUE  TRUE TRUE TRUE TRUE  TRUE
+## step1 TRUE TRUE  TRUE  TRUE TRUE  TRUE  TRUE FALSE TRUE TRUE TRUE  TRUE
+## step2 TRUE TRUE  TRUE  TRUE TRUE  TRUE  TRUE FALSE TRUE TRUE TRUE FALSE
+## step3 TRUE TRUE FALSE  TRUE TRUE FALSE  TRUE FALSE TRUE TRUE TRUE FALSE
+## step4 TRUE TRUE FALSE  TRUE TRUE FALSE FALSE FALSE TRUE TRUE TRUE FALSE
+## step5 TRUE TRUE FALSE  TRUE TRUE FALSE FALSE FALSE TRUE TRUE TRUE FALSE
+## step6 TRUE TRUE FALSE FALSE TRUE FALSE FALSE FALSE TRUE TRUE TRUE FALSE
+##         376  377   378  379   380   381   382   383   384   385   386  387
+## step0  TRUE TRUE  TRUE TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE TRUE
+## step1 FALSE TRUE  TRUE TRUE  TRUE FALSE  TRUE FALSE  TRUE FALSE  TRUE TRUE
+## step2 FALSE TRUE FALSE TRUE  TRUE FALSE  TRUE FALSE FALSE FALSE  TRUE TRUE
+## step3 FALSE TRUE FALSE TRUE  TRUE FALSE  TRUE FALSE FALSE FALSE FALSE TRUE
+## step4 FALSE TRUE FALSE TRUE  TRUE FALSE FALSE FALSE FALSE FALSE FALSE TRUE
+## step5 FALSE TRUE FALSE TRUE FALSE FALSE FALSE FALSE FALSE FALSE FALSE TRUE
+## step6 FALSE TRUE FALSE TRUE FALSE FALSE FALSE FALSE FALSE FALSE FALSE TRUE
+##        388  389   390   391   392   393   394   395   396  397   398   399
+## step0 TRUE TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE TRUE  TRUE  TRUE
+## step1 TRUE TRUE  TRUE FALSE  TRUE  TRUE  TRUE  TRUE  TRUE TRUE  TRUE  TRUE
+## step2 TRUE TRUE  TRUE FALSE  TRUE  TRUE  TRUE FALSE  TRUE TRUE  TRUE FALSE
+## step3 TRUE TRUE  TRUE FALSE  TRUE  TRUE  TRUE FALSE  TRUE TRUE  TRUE FALSE
+## step4 TRUE TRUE FALSE FALSE  TRUE  TRUE  TRUE FALSE  TRUE TRUE  TRUE FALSE
+## step5 TRUE TRUE FALSE FALSE FALSE  TRUE  TRUE FALSE FALSE TRUE FALSE FALSE
+## step6 TRUE TRUE FALSE FALSE FALSE FALSE FALSE FALSE FALSE TRUE FALSE FALSE
+##         400  401   402   403   404   405  406   407  408   409   410  411
+## step0  TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE  TRUE TRUE  TRUE  TRUE TRUE
+## step1  TRUE TRUE  TRUE  TRUE FALSE  TRUE TRUE FALSE TRUE  TRUE  TRUE TRUE
+## step2  TRUE TRUE  TRUE  TRUE FALSE FALSE TRUE FALSE TRUE  TRUE  TRUE TRUE
+## step3 FALSE TRUE  TRUE  TRUE FALSE FALSE TRUE FALSE TRUE  TRUE  TRUE TRUE
+## step4 FALSE TRUE FALSE  TRUE FALSE FALSE TRUE FALSE TRUE  TRUE  TRUE TRUE
+## step5 FALSE TRUE FALSE  TRUE FALSE FALSE TRUE FALSE TRUE  TRUE  TRUE TRUE
+## step6 FALSE TRUE FALSE FALSE FALSE FALSE TRUE FALSE TRUE FALSE FALSE TRUE
+##        412  413   414   415   416  417   418   419  420  421  422   423
+## step0 TRUE TRUE  TRUE  TRUE  TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE  TRUE
+## step1 TRUE TRUE  TRUE FALSE  TRUE TRUE  TRUE  TRUE TRUE TRUE TRUE  TRUE
+## step2 TRUE TRUE  TRUE FALSE  TRUE TRUE FALSE  TRUE TRUE TRUE TRUE  TRUE
+## step3 TRUE TRUE FALSE FALSE  TRUE TRUE FALSE  TRUE TRUE TRUE TRUE  TRUE
+## step4 TRUE TRUE FALSE FALSE FALSE TRUE FALSE  TRUE TRUE TRUE TRUE  TRUE
+## step5 TRUE TRUE FALSE FALSE FALSE TRUE FALSE  TRUE TRUE TRUE TRUE FALSE
+## step6 TRUE TRUE FALSE FALSE FALSE TRUE FALSE FALSE TRUE TRUE TRUE FALSE
+##         424   425   426   427   428   429   430   431   432   433   434
+## step0  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE  TRUE
+## step1  TRUE  TRUE  TRUE FALSE  TRUE  TRUE FALSE  TRUE FALSE  TRUE  TRUE
+## step2  TRUE  TRUE  TRUE FALSE FALSE  TRUE FALSE  TRUE FALSE  TRUE  TRUE
+## step3  TRUE  TRUE FALSE FALSE FALSE FALSE FALSE  TRUE FALSE  TRUE  TRUE
+## step4 FALSE  TRUE FALSE FALSE FALSE FALSE FALSE  TRUE FALSE FALSE FALSE
+## step5 FALSE FALSE FALSE FALSE FALSE FALSE FALSE  TRUE FALSE FALSE FALSE
+## step6 FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE FALSE
+##        435  436  437   438   439  440   441   442   443   444   445  446
+## step0 TRUE TRUE TRUE  TRUE  TRUE TRUE  TRUE  TRUE  TRUE  TRUE  TRUE TRUE
+## step1 TRUE TRUE TRUE  TRUE  TRUE TRUE FALSE  TRUE FALSE FALSE  TRUE TRUE
+## step2 TRUE TRUE TRUE  TRUE FALSE TRUE FALSE  TRUE FALSE FALSE  TRUE TRUE
+## step3 TRUE TRUE TRUE  TRUE FALSE TRUE FALSE FALSE FALSE FALSE  TRUE TRUE
+## step4 TRUE TRUE TRUE  TRUE FALSE TRUE FALSE FALSE FALSE FALSE  TRUE TRUE
+## step5 TRUE TRUE TRUE FALSE FALSE TRUE FALSE FALSE FALSE FALSE FALSE TRUE
+## step6 TRUE TRUE TRUE FALSE FALSE TRUE FALSE FALSE FALSE FALSE FALSE TRUE
+##         447   448  449  450   451   452   453   454  455  456   457   458
+## step0  TRUE  TRUE TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE TRUE  TRUE  TRUE
+## step1  TRUE  TRUE TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE TRUE  TRUE  TRUE
+## step2  TRUE  TRUE TRUE TRUE  TRUE  TRUE  TRUE  TRUE TRUE TRUE  TRUE  TRUE
+## step3  TRUE  TRUE TRUE TRUE  TRUE  TRUE  TRUE FALSE TRUE TRUE FALSE FALSE
+## step4  TRUE FALSE TRUE TRUE  TRUE FALSE FALSE FALSE TRUE TRUE FALSE FALSE
+## step5 FALSE FALSE TRUE TRUE FALSE FALSE FALSE FALSE TRUE TRUE FALSE FALSE
+## step6 FALSE FALSE TRUE TRUE FALSE FALSE FALSE FALSE TRUE TRUE FALSE FALSE
+##         459  460   461   462  463   464  465   466  467  468   469   470
+## step0  TRUE TRUE  TRUE  TRUE TRUE  TRUE TRUE  TRUE TRUE TRUE  TRUE  TRUE
+## step1  TRUE TRUE  TRUE  TRUE TRUE FALSE TRUE  TRUE TRUE TRUE FALSE  TRUE
+## step2  TRUE TRUE  TRUE  TRUE TRUE FALSE TRUE  TRUE TRUE TRUE FALSE  TRUE
+## step3  TRUE TRUE  TRUE  TRUE TRUE FALSE TRUE FALSE TRUE TRUE FALSE  TRUE
+## step4  TRUE TRUE  TRUE FALSE TRUE FALSE TRUE FALSE TRUE TRUE FALSE  TRUE
+## step5  TRUE TRUE FALSE FALSE TRUE FALSE TRUE FALSE TRUE TRUE FALSE FALSE
+## step6 FALSE TRUE FALSE FALSE TRUE FALSE TRUE FALSE TRUE TRUE FALSE FALSE
+##         471   472   473  474  475   476   477   478   479   480  481   482
+## step0  TRUE  TRUE  TRUE TRUE TRUE  TRUE  TRUE  TRUE  TRUE  TRUE TRUE  TRUE
+## step1 FALSE  TRUE FALSE TRUE TRUE  TRUE FALSE FALSE  TRUE  TRUE TRUE  TRUE
+## step2 FALSE  TRUE FALSE TRUE TRUE  TRUE FALSE FALSE FALSE  TRUE TRUE  TRUE
+## step3 FALSE  TRUE FALSE TRUE TRUE FALSE FALSE FALSE FALSE  TRUE TRUE  TRUE
+## step4 FALSE  TRUE FALSE TRUE TRUE FALSE FALSE FALSE FALSE  TRUE TRUE FALSE
+## step5 FALSE FALSE FALSE TRUE TRUE FALSE FALSE FALSE FALSE FALSE TRUE FALSE
+## step6 FALSE FALSE FALSE TRUE TRUE FALSE FALSE FALSE FALSE FALSE TRUE FALSE
+##         483   484   485
+## step0  TRUE  TRUE  TRUE
+## step1  TRUE FALSE FALSE
+## step2  TRUE FALSE FALSE
+## step3  TRUE FALSE FALSE
+## step4  TRUE FALSE FALSE
+## step5  TRUE FALSE FALSE
+## step6 FALSE FALSE FALSE
+```
+
+The `PRSP` object `CVCOMB.real1` contains a number of values including the cross-validated fitted SBH model: a `list` with with 10 fields of cross-validated estimates:
 - `cv.maxsteps`: numeric scalar of maximal number of peeling steps over the replicates.
 - `cv.nsteps`: numeric scalar of optimal number of peeling steps according to the optimization criterion.
 - `cv.trace`: numeric vector of the modal trace values of covariate usage for all peeling steps.
@@ -770,17 +1256,17 @@ See examples below:
 
 ```{r, echo=TRUE}
 # Cross-validated covariate traces
-CVCOMBREP.17$cvfit$cv.trace
+CVCOMB.real1$cvfit$cv.trace
 ```
 
 ```{r, echo=TRUE}
 # Cross-validated decision rules
-CVCOMBREP.17$cvfit$cv.rules$frame
+CVCOMB.real1$cvfit$cv.rules$frame
 ```
 
 ```{r, echo=TRUE}
 # Cross-validated highest-risk box/group statistics
-CVCOMBREP.17$cvfit$cv.stats
+CVCOMB.real1$cvfit$cv.stats
 ```
 
 ## Plots:
@@ -788,7 +1274,7 @@ CVCOMBREP.17$cvfit$cv.stats
 #=====================================================
 # Plot of CV tuning profiles of the WIHS clinical dataset.
 #=====================================================
-plot_profile(object=CVCOMBREP.17,
+plot_profile(object=CVCOMB.real1,
              xlab="Peeling Steps", ylab="Mean Profiles",
              device="PS", file="Replicated combined CV tuning profiles for dataset #17",
              path=paste(HOME.path, RESULT.path, sep=""),
@@ -801,7 +1287,7 @@ This code will generate the following tuning profiles plot:
 #=====================================================
 # Plot of replicated CV peeling trajectories
 #=====================================================
-plot_boxtraj(object=CVCOMBREP.17,
+plot_boxtraj(object=CVCOMB.real1,
              toplot=c(1,4),
              device="PS", file="Replicated combined CV peeling trajectories for dataset #17",
              path=paste(HOME.path, RESULT.path, sep=""),
@@ -814,7 +1300,7 @@ This code will generate the following peeling trajectories plot:
 #=====================================================
 # Plot of replicated combined CV trace plots of covariate importance
 #=====================================================
-plot_boxtrace(object=CVCOMBREP.17,
+plot_boxtrace(object=CVCOMB.real1,
               center=TRUE, scale=FALSE,
               toplot=c(1,4),
               ylab="(centered) Covariate Range",
@@ -829,7 +1315,7 @@ This code will generate the following trace plots of covariate importance:
 #=====================================================
 # Plot of replicated combined CV survival probability curves with p-values
 #=====================================================
-plot_boxkm(object=CVCOMBREP.17,
+plot_boxkm(object=CVCOMB.real1,
            xlab="Survival Time", ylab="Survival Probability",
            device="PS", file="Replicated combined CV survival probability curves for dataset #17",
            path=paste(HOME.path, RESULT.path, sep=""),
