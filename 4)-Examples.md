@@ -581,7 +581,7 @@ Or, they can be accessed _one-at-a-time_. See examples below:
 #### Plots:
 These codes will generate the following plots on the screen or in an output file depending on the specified graphical device (`device=NULL` <=> standard output):  
  
-```{r, echo=TRUE}
+```{r, echo=TRUE,fig.width=5,fig.height=3}
    #=====================================================
    # Plot of CV tuning profiles
    # WIHS clinical dataset
@@ -592,12 +592,12 @@ These codes will generate the following plots on the screen or in an output file
                 device="PS", 
                 path=getwd(),
                 file="Replicated combined CV tuning profiles for clinical dataset",
-                horizontal=FALSE, width=7, height=4)
+                horizontal=FALSE, width=5, height=3)
 ```
-![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV tuning profiles for clinical dataset.ps)
+![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV tuning profiles for clinical dataset.png)
 
 
-```{r, echo=TRUE}
+```{r, echo=TRUE,fig.width=7,fig.height=7}
    #=====================================================
    # Plot of replicated CV peeling trajectories (used covariates only)
    # WIHS clinical dataset
@@ -610,10 +610,10 @@ These codes will generate the following plots on the screen or in an output file
                 file="Replicated combined CV peeling trajectories for clinical dataset",
                 horizontal=FALSE, width=7, height=7)
 ```
-![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV peeling trajectories for clinical dataset.ps)
+![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV peeling trajectories for clinical dataset.png)
 
 
-```{r, echo=TRUE}
+```{r, echo=TRUE,fig.width=5,fig.height=5}
    #=====================================================
    # Plot of replicated combined CV trace plots of covariate importance (used covariates only)
    # WIHS clinical dataset
@@ -628,10 +628,10 @@ These codes will generate the following plots on the screen or in an output file
                  file="Replicated combined CV trace plots of covariate importance for clinical dataset",
                  horizontal=FALSE, width=5, height=5)
 ```
-![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV trace plots of covariate importance for clinical dataset.ps)
+![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV trace plots of covariate importance for clinical dataset.png)
 
 
-```{r, echo=TRUE}
+```{r, echo=TRUE,fig.width=7,fig.height=7}
    #=====================================================
    # Plot of replicated combined CV survival probability curves (without p-values)
    # WIHS clinical dataset
@@ -644,4 +644,4 @@ These codes will generate the following plots on the screen or in an output file
               file="Replicated combined CV survival probability curves for clinical dataset",
               horizontal=TRUE, width=7, height=7)
 ```
-![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV survival probability curves for clinical dataset.ps)  
+![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV survival probability curves for clinical dataset.png)  
