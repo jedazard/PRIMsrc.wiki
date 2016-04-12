@@ -594,7 +594,7 @@ These codes will generate the following plots on the screen or in an output file
                 file="Replicated combined CV tuning profiles for clinical dataset",
                 horizontal=FALSE, width=5, height=3)
 ```
-![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV tuning profiles for clinical dataset.png)
+![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated_combined_CV_tuning_profiles_for_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=7,fig.height=7}
@@ -610,7 +610,7 @@ These codes will generate the following plots on the screen or in an output file
                 file="Replicated combined CV peeling trajectories for clinical dataset",
                 horizontal=FALSE, width=7, height=7)
 ```
-![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV peeling trajectories for clinical dataset.png)
+![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated_combined_CV_peeling_trajectories_for_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=5,fig.height=5}
@@ -628,7 +628,7 @@ These codes will generate the following plots on the screen or in an output file
                  file="Replicated combined CV trace plots of covariate importance for clinical dataset",
                  horizontal=FALSE, width=5, height=5)
 ```
-![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV trace plots of covariate importance for clinical dataset.png)
+![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated_combined_CV_trace_plots_of_covariate_importance_for_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=7,fig.height=7}
@@ -644,4 +644,4 @@ These codes will generate the following plots on the screen or in an output file
               file="Replicated combined CV survival probability curves for clinical dataset",
               horizontal=TRUE, width=7, height=7)
 ```
-![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated combined CV survival probability curves for clinical dataset.png)  
+![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated_combined_CV_survival_probability_curves_for_clinical_dataset.png)  
