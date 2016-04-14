@@ -32,4 +32,4 @@
 
 8. Wu L. and Chipman H. Bayesian Model-Assisted PRIM Algorithm. [Departments of Statistics and Actuarial Science, University of Waterloo, Technical Report, 2003](http://www.acadiau.ca/~hchipman/papers/wu_chipman.pdf).
 
-9. Friedman J. and Fisher N. Bump hunting in high-dimensional data. [Stat. Comput. 1999;9(2):123–143.](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
+9. Friedman J. and Fisher N. Bump hunting in high-dimensional data. [Stat. Comput. 1999;9(2):123–143](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
