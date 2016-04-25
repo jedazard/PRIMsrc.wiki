@@ -18,7 +18,7 @@
 
 1. Diaz-Pachon DA, Rao JS, Dazard J-E. On the Explanatory Power of Principal Components. [The American Statistician. 2016;(submitted)](http://www.tandfonline.com/toc/utas20/current). Also available at: The Cornell University Library Archives [arXiv v1 (2014-04-19)](http://arxiv.org/abs/1404.4917). 
 
-2. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. In: Ahmed SE, editor. Big and Complex Data Analysis: Methodologies and Applications. Contributions to Statistics, vol Edited Refereed Volume. Cham Heidelberg New York: Springer; 2016. p. (In press.) [Springer; 2015 (in press)](http://www.springer.com/series/692?detailsPage=titles). Also available at: The Cornell University Library Archives [arXiv v1 (2014-09-30)](http://arxiv.org/abs/1409.8630). 
+2. Diaz-Pachon DA, Dazard J-E, Rao JS. Unsupervised Bump Hunting Using Principal Components. In: Ahmed SE, editor. Big and Complex Data Analysis: Methodologies and Applications. Contributions to Statistics, vol Edited Refereed Volume. Cham Heidelberg New York: [Springer; 2016. p. (In press.)](http://www.springer.com/series/692?detailsPage=titles). Also available at: The Cornell University Library Archives [arXiv v1 (2014-09-30)](http://arxiv.org/abs/1409.8630). 
 
 3. Diaz-Pachon DA, Rao JS, Dazard J-E, editors. Optimization of the Patient Rule Induction Method (PRIM) under normality. Complex Data Modeling and Computationally Intensive Statistical Methods for Estimation and Prediction; 2013; Milan, Italy: [S.Co. Proceedings. 2013](http://www2.mate.polimi.it/ocs/viewabstract.php?id=371&cf=33).
 
