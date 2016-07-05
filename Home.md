@@ -31,8 +31,8 @@ Denote by R<sup>_p_</sup> a _p_-dimensional Euclidean space and _f_(**x**) the t
 
 Consider a set of observations of (**x**,_f_(**x**)). Bump Hunting focuses on the “bump support(s)” of the target function _f_(**x**). Its goal is to:
 
-* Characterize a region _R_ \subseteq _S_ in the input space over which the target function _f_(**x**) is expected to have a local and/or global maximum (minimum). This is broader than finding the modal (anti-modal) regions, because _f_(**x**) can be e.g. a regression function, that is, not necessarily a probability distribution function. The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed
-* Determine which of the input variables (**x**<sub>1</sub>, **x**<sub>2</sub>, … , **x**<sub>_p_</sub>) are important/relevant in the above task
+* Characterize a region _R_ \subseteq _S_ in the input space over which the target function _f_(**x**) is expected to have a local and/or global maximum (minimum). This is broader than finding the modal (anti-modal) regions, because _f_(**x**) can be e.g. a regression function, that is, not necessarily a probability distribution function. The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed (not necessarily contiguous).
+* Determine which of the input variables (**x**<sub>1</sub>, **x**<sub>2</sub>, … , **x**<sub>_p_</sub>) are important/relevant in the above task.
 * Identify corresponding sub-groups of samples falling into this region _R_
 
 Examples below in the one-dimensional case of a regression function and two-dimensional case of a probability distribution function:    
