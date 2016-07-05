@@ -31,7 +31,7 @@ Denote by R<sup>_p_</sup> a _p_-dimensional Euclidean space and _f_(**x**) the t
 
 Considering a set of observations of (**x**,_f_(**x**)), the goal in Bump Hunting can be considered as one of function optimization.  It is three fold :
 
-* Characterize a sub-region _R_ \subseteq _S_ in the input space over which the target function _f_(**x**) is expected to have a local and/or global maximum (minimum). This is broader than finding the modal (anti-modal) regions, because _f_(**x**) can be e.g. a regression function, that is, not necessarily a probability distribution function. The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed
+* Characterize a region _R_ \subseteq _S_ in the input space over which the target function _f_(**x**) is expected to have a local and/or global maximum (minimum). This is broader than finding the modal (anti-modal) regions, because _f_(**x**) can be e.g. a regression function, that is, not necessarily a probability distribution function. The region _R_ could be any smooth shape (e.g. a convex hull), possibly disjointed
 * Determine which of the input variables (**x**<sub>1</sub>, **x**<sub>2</sub>, … , **x**<sub>_p_</sub>) are important/relevant in the above task
 * Identify corresponding sub-groups of samples falling into this region _R_
 
