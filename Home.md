@@ -45,7 +45,7 @@ Examples below in the one-dimensional case of a regression function and two-dime
 
 We [[(see authors) | 1) Authors]] chose to achieve the above goals _simultaneously_ by a non-parametric supervised approach. Our [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) implements a unified treatment of the "Bump Hunting" task in Survival, Regression and Classification (SRC) settings in high-dimensional space. It uses a generic rule-induction algorithm by recursive peelings derived from the Patient Rule Induction Method (PRIM), initially introduced by Fisher & Friedman in 1999 [[(see publications) | 5) Publications]].
 
-PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a local region (possibly disjointed) in the multi-dimensional input space where the target function is larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as low-dimensional hyper-rectangle(s), parallel to the coordinate axes. Each of these is called a "box" and is defined by conjunctions ('AND'-rules) involving a usually restricted set of inputs, such as:
+PRIMsrc estimates the target region _R_ of interest by generating decision rules delineating a region (possibly disjointed) in the multi-dimensional input space where the target function is locally larger (or smaller) than its average over the entire space. In PRIMsrc, the approximation of the region _R_ is shaped as low-dimensional hyper-rectangle(s), parallel to the coordinate axes. Each of these is called a "box" and is defined by conjunctions ('AND'-rules) involving a usually restricted set of inputs, such as:
 
 Rule of box (sub-region) 1:   
 _t_<sub>11</sub><sup>-</sup> < **x**<sub>1</sub> < _t_<sub>11</sub><sup>+</sup>   
@@ -75,7 +75,7 @@ It is intended to handle low and high-dimensional multivariate datasets, includi
 
 * 	<u>Minimal assumptions</u>: PRIMsrc can handle continuous and categorical variables, along with missing values and high-dimensional situations.
 * 	<u>Supervised</u>: PRIMsrc can target _desired_ responses including discrete (Classification), continuous (Regression) or a censored time-to event (Survival).
-* 	<u>Patient</u>: PRIMsrc is less greedy than other rule-induction methods such as partitioning methods (e.g., CART).
+* 	<u>Patient</u>: PRIMsrc is less greedy than other rule-induction methods such as partitioning methods (e.g. CART).
 * 	<u>Interpretable</u>: PRIMsrc generates simple conjunctive rules.   
 
 However   
