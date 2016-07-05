@@ -106,7 +106,7 @@ Multiple applications exist in an increasing range of problems spanning from med
 * duration analysis/modeling in economics
 * event history analysis in sociology
 * financial securities return
-* insurance risk assessment
+* risk management in insurance and finance
 * …
 
 
