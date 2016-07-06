@@ -22,6 +22,7 @@ The problem of "Bump Hunting" covers mathematical / statistical tasks such as:
 * …
 
 \lambda
+&lambda;
 ***
 ### _Formal Goal_
 
