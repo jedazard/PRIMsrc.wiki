@@ -20,11 +20,7 @@ In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=
 
 _T_<sub>_i_</sub> &#126; Exp(_&lambda;_<sub>_i_</sub>)
 
-where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on  
-
-**x**<sub>_i_</sub>=(**x**<sub>_ip_</sub>, **x**<sub>_ip_</sub>, … , **x**<sub>_ip_</sub>)<sup>_T_</sup>, 
-
-from an exponential regression function                      with           for _i_=1,...,_n_ (i.e. hazards will be proportional to covariates main effects)
+where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on  **x**<sub>_i_</sub>, from an exponential regression function _&lambda;_<sub>_i_</sub> = _&lambda;(t_<sub>_i_</sub>) =    exp(_&eta;**x**<sub>_i_</sub>)                 with  **x**<sub>_i_</sub> = (**x**<sub>_i1_</sub>, **x**<sub>_i2_</sub>, … , **x**<sub>_ip_</sub>)<sup>_T_</sup> for _i_=1,...,_n_ (i.e. hazards will be proportional to covariates main effects)
 
 ```{r, echo=TRUE}
    #===================================================
