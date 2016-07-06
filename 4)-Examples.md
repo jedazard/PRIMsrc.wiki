@@ -16,7 +16,11 @@ Below are two examples of codes and results used and produced by `PRIMsrc` while
 Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset, described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**.
 
 #### Data
-In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=3 dimensional space. 
+In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=3 dimensional space. Here, realizations of true survival times _T_<sub>_i_</sub> for _i_=1,...,_n_, are generated from the simplest parametric (exponential) survival model, where  _T_<sub>_i_</sub>  are drawn independently from an exponential distribution with individual rate parameter _&lambda;_<sub>_i_</sub> (and mean 1/_&lambda;_<sub>_i_</sub>):
+
+_T_<sub>_i_</sub> &#126; Exp(_&lambda;_<sub>_i_</sub>)
+
+where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on  xi, from an exponential regression function                      with           for _i_=1,...,_n_ (i.e. hazards will be proportional to covariates main effects)
 
 ```{r, echo=TRUE}
    #===================================================
