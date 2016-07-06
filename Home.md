@@ -21,8 +21,7 @@ The problem of "Bump Hunting" covers mathematical / statistical tasks such as:
 * Outlier(s) Detection
 * …
 
-\lambda
-&lambda;
+
 ***
 ### _Formal Goal_
 
