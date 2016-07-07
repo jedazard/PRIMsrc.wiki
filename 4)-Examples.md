@@ -18,7 +18,9 @@ Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset, d
 #### Data
 In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=3 dimensional space. Here, realizations of true survival times _t_<sub>_i_</sub>, for _i_=1,...,_n_, are generated from the exponential survival model: _T_ &#126; Exp(_&lambda;_), where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on **x<sub>_i_</sub>**=(**x**<sub>1</sub>, **x**<sub>2</sub>, … , **x**<sub>_p_</sub>), for _i_=1,...,_n_, from an exponential regression function, so that hazards will be proportional to covariates main effects:
 
-_t_<sub>_i_</sub> &#126; Exp(_&lambda;_<sub>_i_</sub>)  where _&lambda;_<sub>_i_</sub> =  _&lambda;_<sub>0</sub>(_t_)exp(_**&eta;**_**x<sub>_i_</sub>**)  
+_t_<sub>_i_</sub> &#126; Exp(_&lambda;_<sub>_i_</sub>)
+
+where _&lambda;_<sub>_i_</sub> =  _&lambda;_<sub>0</sub>(_t_)exp(_**&eta;**_**x<sub>_i_</sub>**)  
 
 
 ```{r, echo=TRUE}
