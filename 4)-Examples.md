@@ -21,8 +21,8 @@ In this demo example, we Simulate a dataset with _n_=250 observations, in a _p_=
 _t_<sub>_i_</sub> &#126; Exp(_&lambda;_<sub>_i_</sub>),   for _i_=1,...,_n_
 
 where
-_&lambda;_<sub>_i_</sub> = _&lambda;_<sub>0</sub>(_t_)exp(_**&eta;**_**x<sub>_i_</sub>**)
-and
+_&lambda;_<sub>_i_</sub> = _&lambda;_<sub>0</sub>(_t_)exp(_**&eta;**_**x<sub>_i_</sub>**) 
+and 
 _**&eta;**_=(_&eta;_<sub>_1_</sub>, _&eta;_<sub>_2_</sub>, … , _&eta;_<sub>_p_</sub>)<sup>_T_</sup>
 
 
