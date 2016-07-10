@@ -12,6 +12,6 @@ First, load the package `PRIMsrc` with two additional packages `lineprof` and `m
 ```
 
 #### Data
-In this cas study, we simulate the data with _n_ observations in a _p_ dimensional space as in  [[Examples | 4) Example]], from an exponential survival model where hazards are proportional to covariates main effects.
+In this cas study, we simulate the data with _n_ observations in a _p_ dimensional space as in  [[Examples | 4) Examples]], from an exponential survival model where hazards are proportional to covariates main effects.
 
 
