@@ -1,5 +1,6 @@
-Below are two examples of codes and results used and produced by `PRIMsrc` while carrying out a Survival Bump Hunting (SBH) search in a synthetic and real-world datasets.
+Below are two examples of codes and results used and produced by `PRIMsrc` while carrying out a Survival Bump Hunting (SBH) search in a synthetic and real-world datasets.  
 
+First, load the package [`PRIMsrc`](https://github.com/jedazard/PRIMsrc):  
 
 ```{r, echo=TRUE}
    #===================================================
@@ -7,7 +8,6 @@ Below are two examples of codes and results used and produced by `PRIMsrc` while
    #===================================================
    library("PRIMsrc")
 ```
-
 
 ***
 ## A simplistic example
