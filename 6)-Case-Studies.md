@@ -282,6 +282,7 @@ Alternatively, [Hadley Wickham](http://had.co.nz/) wrote the package `lineprof` 
 ```
 
 One can also generate an interactive (shiny) GUI explorer for line profiling output using the package `shiny`. The command `lineprof::shine()` will open a new web page (or if you're using RStudio, a new pane) that shows your source code annotated with information about how long each line took to run:
+
 ```r
    shine(prof.obj)
 ```
