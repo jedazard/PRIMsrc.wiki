@@ -5,7 +5,7 @@ In this case study, we simulate the data with _n_ observations in a _p_ dimensio
 
 ***
 ## Computational Complexity Considerations
-***
+
 The "Patient Recursive Survival Peeling" (PRSP) algorithm, being based on PRIM, is by design a less "greedy" recursive (peeling) algorithm as compared to a similar recursive (partitioning) algorithm as CART. The reason is that, in CART, the data reduces at an exponential rate as the space undergo partitioning (typically by binary splits) as opposed to a more patient rate in decision boxes (typically by a controlled quantile). In this sense, bump hunting by recursive peeling may be a more efficient way to learn from the data.
 
 For computational complexity details, see the Wiki [[reference #2 | 5) Publications]]. 
@@ -13,7 +13,6 @@ For computational complexity details, see the Wiki [[reference #2 | 5) Publicati
 
 ***
 ## Code Profiling
-***
 
 First, load the package `PRIMsrc` with two additional packages `lineprof` and `shiny` for code profiling:  
 
@@ -80,6 +79,7 @@ The command `utils::Rprof()` is used to control R code profiling (including comp
    sbh(dataset=dataset, cvtype="combined", cvcriterion="cer", decimals=2,
        B=1, K=5, vs=TRUE, cpv=FALSE, arg=arg, probval=0.5,
        parallel=FALSE, conf=NULL, seed=777)
+   Rprof(NULL)
 ```
 ```
 ## 
@@ -144,15 +144,11 @@ The command `utils::Rprof()` is used to control R code profiling (including comp
 ## Finished!
 ```
 
-```r
-   Rprof(NULL)
-   Rprof <- summaryRprof(filename=paste(getwd(), "/Rprof.out", sep=""))$by.total
-   file.remove(paste(getwd(), "/Rprof.out", sep=""))     # cleaning up
-```
-
 Results are broken down by total CPU times of internal subroutines, including R and Fortran codes, ordered by decreasing CPU times (reduced to the top 50 for conciseness). 
 
 ```r
+   Rprof <- summaryRprof(filename=paste(getwd(), "/Rprof.out", sep=""))$by.total
+   file.remove(paste(getwd(), "/Rprof.out", sep=""))     # cleaning up
    Rprof[order(Rprof[,"self.time"], decreasing = TRUE),]
 ```
 ```
@@ -304,7 +300,7 @@ Parallel computing is ideal for embarrassingly parallel tasks such as resampling
 
 ***
 ## Computational Scalability
-***
+
 The easiest way to quantify the performance of an R function on Windows, OSX and most Unix-alike platforms is to use the command `base::system.time()`. Here, we compared computation times of parallel and serial calculations of the main function `sbh()` on various sizes (_n_ = 200, 300, 400, 500, _p_ = 10, 10<sup>2</sup>, 10<sup>3</sup>, 10<sup>4</sup>) of synthetic datasets (similarly to the above simulation design for varying numbers of replications (_B_ =  8, 16, 32, 64, 128) and numbers of spawned cores (_C_ = 1, 8, 16, 32, 64, 128), without computation of permutation _p_-values.
 
 From the computation times output, we get the amount of scalability while keeping balanced loads. Generally, using configuration with larger number of CPU cores does not necessarily result in better parallel computing performance due to threshold effects and computation/memory overhead issues.
