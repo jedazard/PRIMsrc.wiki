@@ -756,7 +756,7 @@ legend("topleft", inset=0.01,
        cex=0.8, lty=c(1,2,1,2,1,2,1,2,1,2,1,2), col=c(1,1,2,2,4,4,5,5,6,6,3,3))
 ```
 
-![Computational_Scalability](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Computational_Scalability.png)<!-- -->
+![Computational_Scalability](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Computational_Scalability.png)
 
 
 A threshold effect is encountered as an effect of distributing processes (parallelization of a number of tasks) relatively to the number of cores. See the observed scaling threshold due to the requested number _B_ of replications relative to the number _C_ of spawned cores in the above figure (left). Here, with the parallelization done on the number of replications _B_ and for a given number of sample _n_ and covariates _p_, the total elapsed time is divided proportionally to the number of spawned CPU cores (_C_). However, once the number of spawned cores _C_ exceeds the number of replications (one per core), adding more cores will not reduce the computation time any further. For instance, given a large number of spawned cores _C_ = 128 and a number of replications _B_ = 64, that is, less than the number of spawned cores _C_, one sees that the computation time decreases from _C_ = 1 to _C_ = 64, but not any further from _C_ = 64 to _C_ = 128.
