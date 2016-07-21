@@ -287,7 +287,7 @@ One can also generate an interactive (shiny) GUI explorer for line profiling out
    shine(prof.obj)
 ```
 [Computational_Profiling](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Computational_Profiling.html)
-
+[Computational_Profiling](https://github.com/jedazard/PRIMsrc/master/Wiki/Computational_Profiling.html)
 
 ***
 ## Computational Parallelization
