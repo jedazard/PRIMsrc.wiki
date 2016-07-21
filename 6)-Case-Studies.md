@@ -296,9 +296,9 @@ Results are broken down by total CPU times of internal subroutines, including R 
 
 ```
 
-Clearly, code profiling reveals that the most expensive computation is from our R function `cv.presel()` for covariates pre-selection (> 70\%), which  is done, at this point, by calling the internal subroutine `cv.glmnet()` dependent of the `glmnet` R package (see documentation of `PRIMsrc` for details and the Wiki [[reference #2 | 5) Publications]])).
+Clearly, code profiling reveals that the most expensive computation is from our R function `cv.presel()` for covariates pre-selection (> 70%), which  is done, at this point, by calling the internal subroutine `cv.glmnet()` dependent of the `glmnet` R package (see documentation of `PRIMsrc` for details and the Wiki [[reference #2 | 5) Publications]])).
 
-Alternatively, [Hadley Wickham](http://had.co.nz/) wrote the package `lineprof` as a simpler way to visualize profiling data on Windows and most Unix-alike platforms. The command `lineprof::lineprof()` is used to control R code profiling (not including compiled code). One can also generate an interactive (shiny) GUI explorer for line profiling output using the package `shiny`. The command `lineprof::shine()` will open a new web page (or if you're using RStudio, a new pane) that shows your source code annotated with information about how long each line took to run:
+Alternatively, [Hadley Wickham](http://had.co.nz/) wrote the package `lineprof` as a simpler way to visualize profiling data on Windows and most Unix-alike platforms. The command `lineprof::lineprof()` is used to control R code profiling (not including compiled code).
 
 ```r
    gc()                                       # cleaning up memory usage for memory profiling
@@ -369,6 +369,7 @@ Alternatively, [Hadley Wickham](http://had.co.nz/) wrote the package `lineprof` 
 ## Finished!
 ```
 
+One can also generate an interactive (shiny) GUI explorer for line profiling output using the package `shiny`. The command `lineprof::shine()` will open a new web page (or if you're using RStudio, a new pane) that shows your source code annotated with information about how long each line took to run:
 ```r
    shine(prof.obj)
 ```
