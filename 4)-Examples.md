@@ -584,7 +584,7 @@ Or, they can be accessed _one-at-a-time_. See examples below:
 ```
 
 #### Plots:
-These codes will generate the following plots on the screen or in an output file depending on the specified graphical device (`device=NULL` <=> standard output):  
+The following codes will generate plots on the standard output or screen (`device=NULL`) or in an output file depending on the specified graphical device:   
  
 ```{r, echo=TRUE,fig.width=5,fig.height=3}
    #=====================================================
