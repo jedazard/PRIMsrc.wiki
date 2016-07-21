@@ -11,7 +11,7 @@ First, load the package `PRIMsrc`:
 
 ***
 ## A simplistic example
-***
+
 
 Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset, described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**.
 
@@ -283,7 +283,7 @@ A S3-generic print function to display the cross-validated estimated values of t
 
 ***
 ## A real-world example
-***
+
 
 Illustration of the Survival Bump Hunting (SBH) search in a publicly available clinical dataset. This data is from the Women's Interagency HIV cohort Study (WIHS) described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**.
 
