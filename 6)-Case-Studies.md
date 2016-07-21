@@ -286,7 +286,7 @@ One can also generate an interactive (shiny) GUI explorer for line profiling out
 ```r
    shine(prof.obj)
 ```
-![Computational_Profiling](https://github.com/jedazard/PRIMsrc/blob/gh-pages/Computational_Profiling.html)
+[Computational_Profiling](https://github.com/jedazard/PRIMsrc/blob/gh-pages/Computational_Profiling.html)
 [PRIMsrc](http://www.primsrc.com/)
 [Hadley Wickham](http://had.co.nz/)
 
