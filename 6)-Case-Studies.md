@@ -288,7 +288,6 @@ One can also generate an interactive (shiny) GUI explorer for line profiling out
 ```
 [Computational_Profiling](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Computational_Profiling.html)
 
-[Computational_Profiling](https://github.com/jedazard/PRIMsrc/tree/master/Wiki)
 
 ***
 ## Computational Parallelization
