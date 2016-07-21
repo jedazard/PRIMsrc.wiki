@@ -75,7 +75,7 @@ Below are serial computation times of the main function `sbh()` (`parallel = FAL
 The command `utils::Rprof()` is used to control R code profiling (including compiled code) on Windows, OSX and most Unix-alike platforms. Below are code profiling results using `utils::Rprof()`.
 
 ```r
-   gc()                                                  # cleaning up memory usage for memory profiling
+   gc()                        # cleaning up memory usage for memory profiling
    Rprof(filename=paste(getwd(),"/Rprof.out",sep=""), append=F, interval=0.01)
    sbh(dataset=dataset, cvtype="combined", cvcriterion="cer", decimals=2,
        B=1, K=5, vs=TRUE, cpv=FALSE, arg=arg, probval=0.5,
@@ -296,12 +296,12 @@ Results are broken down by total CPU times of internal subroutines, including R 
 
 ```
 
-Clearly, code profiling reveals that the most expensive computation is from our R function `cv.presel()` for covariates pre-selection (> 72\%), which  is done, at this point, by calling the internal subroutine `cv.glmnet()` dependent of the `glmnet` R package (see documentation of `PRIMsrc` for details and the Wiki [[reference #2 | 5) Publications]])).
+Clearly, code profiling reveals that the most expensive computation is from our R function `cv.presel()` for covariates pre-selection (> 70\%), which  is done, at this point, by calling the internal subroutine `cv.glmnet()` dependent of the `glmnet` R package (see documentation of `PRIMsrc` for details and the Wiki [[reference #2 | 5) Publications]])).
 
 Alternatively, [Hadley Wickham](http://had.co.nz/) wrote the package `lineprof` as a simpler way to visualize profiling data on Windows and most Unix-alike platforms. The command `lineprof::lineprof()` is used to control R code profiling (not including compiled code). One can also generate an interactive (shiny) GUI explorer for line profiling output using the package `shiny`. The command `lineprof::shine()` will open a new web page (or if you're using RStudio, a new pane) that shows your source code annotated with information about how long each line took to run:
 
 ```r
-   gc()                                                  # cleaning up memory usage for memory profiling
+   gc()                                       # cleaning up memory usage for memory profiling
    prof.obj <- lineprof(sbh(dataset=dataset, cvtype="combined", cvcriterion="cer", decimals=2,
                             B=1, K=5, vs=TRUE, cpv=FALSE, arg=arg, probval=0.5,
                             parallel=FALSE, conf=NULL, seed=777), interval=0.01)
