@@ -22,6 +22,8 @@ First, load the package `PRIMsrc` with two additional packages `lineprof` and `s
    # Loading the `PRIMsrc` library and two more for code profiling
    #==============================================================
    library("PRIMsrc")
+   library("lineprof")
+   library("shiny")
 ```
 
 Code profiling can be used to identify bottlenecks in R code that could benefit e.g. from being replaced by compiled code. 
