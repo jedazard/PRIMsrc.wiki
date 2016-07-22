@@ -618,59 +618,61 @@ First, we generate the data and performance/scalability results :
 
 The following code will generate a series of three plots on the standard output (screen) of the total computation time plotted as function of: (i) the number of replications _B_, for fixed sample size _n_ = 200 and dimensionality _p_ = 10 (left), or (ii) the sample size _n_ for fixed replications _B_ = 32 and dimensionality _p_ = 10 (center), or the dimensionality _p_ for fixed sample size _n_ = 200 and replications _B_ = 32 (right), for various configuration of cluster size (number _C_ of spawned cores). Here, "vs" stands for variable selection. All axes are on a log scale.
 
-```r
-par(mfrow=c(1,3), oma=c(0, 0, 0, 0), mar=c(5.0, 2.5, 5.0, 1.5), mgp=c(1.5, 0.5, 0))
+```{r,fig.width=10,fig.height=5}
+   par(mfrow=c(1,3), oma=c(0, 0, 0, 0), mar=c(5.0, 2.5, 5.0, 1.5), mgp=c(1.5, 0.5, 0))
 
-plot(B.vec, comp.B1, type="b", col=1, lty=1, log="xy",
-     main=paste("n = ", n.vec[2], "\n p = ", p.vec[1], "\n B = ", B.vec[1], ",...,", B.vec[8], sep=""), cex.main=1,
-     xlab="CV Replications (B)", ylab="Total Elapsed Time",
-     xlim=range(B.vec), ylim=range(comp.B1, comp.B8, comp.B16, comp.B32, comp.B64, comp.B128))
-points(B.vec, comp.B8, type="b", col=2, lty=1)
-points(B.vec, comp.B16, type="b", col=4, lty=1)
-points(B.vec, comp.B32, type="b", col=5, lty=1)
-points(B.vec, comp.B64, type="b", col=6, lty=1)
-points(B.vec, comp.B128, type="b", col=3, lty=1)
-legend("topleft", inset=0.01,
-       legend=c("serial (C=1)", "multicore (C=8)", "cluster (C=16)", "cluster (C=32)", "cluster (C=64)", "cluster (C=128)"),
-       cex=0.8, lty=c(1,1,1,1,1,1), col=c(1,2,4,5,6,3))
+   plot(B.vec, comp.B1, type="b", col=1, lty=1, log="xy",
+        main=paste("n = ", n.vec[2], "\n p = ", p.vec[1], "\n B = ", B.vec[1], ",...,", B.vec[8], sep=""), cex.main=1,
+        xlab="CV Replications (B)", ylab="Total Elapsed Time",
+        xlim=range(B.vec), ylim=range(comp.B1, comp.B8, comp.B16, comp.B32, comp.B64, comp.B128))
+   points(B.vec, comp.B8, type="b", col=2, lty=1)
+   points(B.vec, comp.B16, type="b", col=4, lty=1)
+   points(B.vec, comp.B32, type="b", col=5, lty=1)
+   points(B.vec, comp.B64, type="b", col=6, lty=1)
+   points(B.vec, comp.B128, type="b", col=3, lty=1)
+   legend("topleft", inset=0.01,
+          legend=c("serial (C=1)", "multicore (C=8)", 
+                   "cluster (C=16)", "cluster (C=32)", 
+                   "cluster (C=64)", "cluster (C=128)"),
+          cex=0.8, lty=c(1,1,1,1,1,1), col=c(1,2,4,5,6,3))
 
-plot(n.vec, comp.N1, type="b", col=1, lty=1, log="xy",
-     main=paste("n = ", n.vec[1], ",...,", n.vec[5], "\n p = ", p.vec[1], "\n B = ", B.vec[3], sep=""), cex.main=1,
-     xlab="Sample Size (n)", ylab="Total Elapsed Time",
-     xlim=range(n.vec), ylim=range(comp.N1, comp.N8, comp.N16, comp.N32, comp.N64, comp.N128))
-points(n.vec, comp.N8, type="b", col=2, lty=1)
-points(n.vec, comp.N16, type="b", col=4, lty=1)
-points(n.vec, comp.N32, type="b", col=5, lty=1)
-points(n.vec, comp.N64, type="b", col=6, lty=1)
-points(n.vec, comp.N128, type="b", col=3, lty=1)
-legend("left", inset=0.01,
-       legend=c("serial (C=1)", "multicore (C=8)", "cluster (C=16)", "cluster (C=32)", "cluster (C=64)", "cluster (C=128)"),
-       cex=0.8, lty=c(1,1,1,1,1,1), col=c(1,2,4,5,6,3))
+   plot(n.vec, comp.N1, type="b", col=1, lty=1, log="xy",
+        main=paste("n = ", n.vec[1], ",...,", n.vec[5], "\n p = ", p.vec[1], "\n B = ", B.vec[3], sep=""), cex.main=1,
+        xlab="Sample Size (n)", ylab="Total Elapsed Time",
+        xlim=range(n.vec), ylim=range(comp.N1, comp.N8, comp.N16, comp.N32, comp.N64, comp.N128))
+   points(n.vec, comp.N8, type="b", col=2, lty=1)
+   points(n.vec, comp.N16, type="b", col=4, lty=1)
+   points(n.vec, comp.N32, type="b", col=5, lty=1)
+   points(n.vec, comp.N64, type="b", col=6, lty=1)
+   points(n.vec, comp.N128, type="b", col=3, lty=1)
+   legend("left", inset=0.01,
+          legend=c("serial (C=1)", "multicore (C=8)", "cluster (C=16)", "cluster (C=32)", "cluster (C=64)", "cluster (C=128)"),
+          cex=0.8, lty=c(1,1,1,1,1,1), col=c(1,2,4,5,6,3))
 
-plot(p.vec, comp.P1T, type="b", col=1, lty=1, log="xy",
-     main=paste("n = ", n.vec[2], "\n p = ", p.vec[1], ",...,", p.vec[4], "\n B = ", B.vec[3], sep=""), cex.main=1,
-     xlab="Dimensionality (p)", ylab="Total Elapsed Time",
-     xlim=range(p.vec), ylim=range(comp.P1T,  comp.P1F,  comp.P8T,  comp.P8F,  comp.P16T,  comp.P16F,
+   plot(p.vec, comp.P1T, type="b", col=1, lty=1, log="xy",
+        main=paste("n = ", n.vec[2], "\n p = ", p.vec[1], ",...,", p.vec[4], "\n B = ", B.vec[3], sep=""), cex.main=1,
+        xlab="Dimensionality (p)", ylab="Total Elapsed Time",
+        xlim=range(p.vec), ylim=range(comp.P1T,  comp.P1F,  comp.P8T,  comp.P8F,  comp.P16T,  comp.P16F,
                                    comp.P32T, comp.P32F, comp.P64T, comp.P64F, comp.P128T, comp.P128F))
-points(p.vec, comp.P1F, type="b", col=1, lty=2)
-points(p.vec, comp.P8T, type="b", col=2, lty=1)
-points(p.vec, comp.P8F, type="b", col=2, lty=2)
-points(p.vec, comp.P16T, type="b", col=4, lty=1)
-points(p.vec, comp.P16F, type="b", col=4, lty=2)
-points(p.vec, comp.P32T, type="b", col=5, lty=1)
-points(p.vec, comp.P32F, type="b", col=5, lty=2)
-points(p.vec, comp.P64T, type="b", col=6, lty=1)
-points(p.vec, comp.P64F, type="b", col=6, lty=2)
-points(p.vec, comp.P128T, type="b", col=3, lty=1)
-points(p.vec, comp.P128F, type="b", col=3, lty=2)
-legend("topleft", inset=0.01,
-       legend=c("serial (C=1) vs", "serial (C=1) no vs",
-                "multicore (C=8) vs", "multicore (C=8) no vs",
-                "cluster (C=16) vs", "cluster (C=16) no vs",
-                "cluster (C=32) vs", "cluster (C=32) no vs",
-                "cluster (C=64) vs", "cluster (C=64) no vs",
-                "cluster (C=128) vs", "cluster (C=128) no vs"),
-       cex=0.8, lty=c(1,2,1,2,1,2,1,2,1,2,1,2), col=c(1,1,2,2,4,4,5,5,6,6,3,3))
+   points(p.vec, comp.P1F, type="b", col=1, lty=2)
+   points(p.vec, comp.P8T, type="b", col=2, lty=1)
+   points(p.vec, comp.P8F, type="b", col=2, lty=2)
+   points(p.vec, comp.P16T, type="b", col=4, lty=1)
+   points(p.vec, comp.P16F, type="b", col=4, lty=2)
+   points(p.vec, comp.P32T, type="b", col=5, lty=1)
+   points(p.vec, comp.P32F, type="b", col=5, lty=2)
+   points(p.vec, comp.P64T, type="b", col=6, lty=1)
+   points(p.vec, comp.P64F, type="b", col=6, lty=2)
+   points(p.vec, comp.P128T, type="b", col=3, lty=1)
+   points(p.vec, comp.P128F, type="b", col=3, lty=2)
+   legend("topleft", inset=0.01,
+          legend=c("serial (C=1) vs", "serial (C=1) no vs",
+                   "multicore (C=8) vs", "multicore (C=8) no vs",
+                   "cluster (C=16) vs", "cluster (C=16) no vs",
+                   "cluster (C=32) vs", "cluster (C=32) no vs",
+                   "cluster (C=64) vs", "cluster (C=64) no vs",
+                   "cluster (C=128) vs", "cluster (C=128) no vs"),
+          cex=0.8, lty=c(1,2,1,2,1,2,1,2,1,2,1,2), col=c(1,1,2,2,4,4,5,5,6,6,3,3))
 ```
 
 ![Computational_Scalability](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Computational_Scalability.png)
