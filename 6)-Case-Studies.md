@@ -28,7 +28,7 @@ First, load the package `PRIMsrc` with two additional packages `lineprof` and `s
 
 Code profiling can be used to identify bottlenecks in R code that could benefit e.g. from being replaced by compiled code. 
 
-Below are serial computation times of the main function `sbh()` (`parallel = FALSE`), for a mid-size synthetic dataset (_n_ = 200, _p_ = 100), similarly to the simulation design used in the Wiki [[Examples | 4) Examples]], without replications (_B_ = 1) or computation of permutation _p_values (`cpv = FALSE`).
+Below are serial computation times of the main function `sbh()` (`parallel = FALSE`), for a mid-size synthetic dataset (_n_ = 200, _p_ = 100), similarly to the simulation design used in the Wiki [[Examples | 4) Examples]], with variable pre-selection (`vs = TRUE`), without replications (_B_ = 1) or computation of permutation _p_values (`cpv = FALSE`).
 
 ```r
    #==========================================================================================
