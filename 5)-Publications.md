@@ -7,11 +7,15 @@
 
 3. Dazard J-E, Choe M, LeBlanc M, Rao JS. Cross-Validated Survival Bump Hunting using Recursive Peeling Methods. Joint Statistical Meetings, Section for survival methods for risk estimation/prediction, Boston, MA. USA. 2014. [JSM Proceedings, American Statistical Association. 2014;3366-3380](https://www.amstat.org/membersonly/proceedings/2014/data/assets/pdf/312982_90342.pdf). 
 
+4. Dazard J-E, Rao JS. Variable Selection Strategies for High-Dimensional Survival Bump Hunting using Recursive Peeling Methods. [2017 (in prep)].
 
 ### Papers using PRIMsrc
 
-1. Dazard J-E, Choe M, LeBlanc M, Rao JS. PRIMsrc for Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting. [BioData Mining. 2016 (submitted)](http://biodatamining.biomedcentral.com/). 
+1. Dazard J-E, Choe M, Rao JS. PRIMsrc for Identification and Characterization of Informative Prognostic Subgroups by
+Survival Bump Hunting. [2017 (in prep)].
 
+2. Dazard J-E., Pawitan Y., Rao J.S. Identification and Genomic Characterization of Informative Prognostic Subgroups 
+in Lung Cancer Patients by Survival Bump Hunting. [2017 (in prep)].
 
 ### Other References and Publication History of Seminal Papers
 (by chronological order)
