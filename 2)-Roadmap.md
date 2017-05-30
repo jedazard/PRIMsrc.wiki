@@ -131,7 +131,7 @@ Survival, Regression and Classification (SRC).
 * Built and tested under R-devel (2015-11-04 r69597) and release update to GitHub.
 
 ============
-#### Date : 2017-05-28 : RELEASE 0.7.0
+#### Date : 2017-05-30 : RELEASE 0.7.0
 #### SIGNIFICANT USER-VISIBLE CHANGES
 - Renamed class object `PRSP` by `sbh`.
 - Renamed input value `arg` by `cvarg`.
