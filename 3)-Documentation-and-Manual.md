@@ -21,7 +21,7 @@ The R features are categorized as follows:
 =========
 * END-USER FUNCTION FOR PACKAGE NEWS
 
-      **[`PRIMsrc.news()`]()** Function to display the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/inst/NEWS) of
+      [`PRIMsrc.news()`]() Function to display the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/inst/NEWS) of
       updates of the `PRIMsrc` package.
 
 
