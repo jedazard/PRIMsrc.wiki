@@ -1,7 +1,7 @@
 ### Documentation
 
-All the codes are in the [R](https://github.com/jedazard/PRIMsrc/tree/master/R) folder and the complete documentation of the
-end-user functions can be found in the [man](https://github.com/jedazard/PRIMsrc/tree/master/man) folder or in the 
+All the codes are in the [R](https://github.com/jedazard/PRIMsrc/tree/master/R) and [src](https://github.com/jedazard/PRIMsrc/tree/master/src) 
+folders, and the complete documentation of the end-user functions can be found in the [man](https://github.com/jedazard/PRIMsrc/tree/master/man) folder or in the 
 [PDF](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/PRIMsrc_0.7.0.pdf) manual for more details and examples. 
 At this stage, and for simplicity, there is a unique end-user main function in the master branch that is
 used for fitting a cross-validated Survival Bump Hunting model. There are 4 end-user specific plotting functions along with 4
@@ -28,7 +28,7 @@ The R features are categorized as follows:
 =========
 * END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
 
-      **[`summary()`]()** S3-method summary function to summarize the main parameters used to generate the `sbh` object.
+      [`summary()`]() S3-method summary function to summarize the main parameters used to generate the `sbh` object.
 
       **[`print()`]()** S3-method print function to display the cross-validated estimated values of the `sbh` object.
 
