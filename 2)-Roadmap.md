@@ -49,7 +49,7 @@ Survival, Regression and Classification (SRC).
 (Also available in the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/inst/NEWS))
 
 ============
-Date : 2015-07-28 : RELEASE 0.5.7
+#### Date : 2015-07-28 : RELEASE 0.5.7
 * Compliance with new R CMD check, which now checks code usage via 'codetools'.
   Functions and packages from default packages other than base which are used in the package
   code are now imported via the package namespace file (NAMESPACE).
@@ -61,7 +61,7 @@ Date : 2015-07-28 : RELEASE 0.5.7
 * Initial release to CRAN and update to GitHub.
 
 ============
-Date : 2015-08-28 : RELEASE 0.5.8
+#### Date : 2015-08-28 : RELEASE 0.5.8
 * Removed pre-selection of variables (covariates) by regular Cox-regression
   and made the remaining Elastic-Net pre-selection of variables optional by
   passing an additional argument in the main function sbh().
@@ -74,7 +74,7 @@ Date : 2015-08-28 : RELEASE 0.5.8
 * Built and tested under R-devel (2015-08-02 r68804) and release update to GitHub.
 
 ============
-Date : 2015-09-07 : RELEASE 0.5.9
+#### Date : 2015-09-07 : RELEASE 0.5.9
 * Replaced plotting function plot_scatter(...) by S3-generic `plot` function.
 * Corrected all plotting functions for the case of a NULL graphical device.
 * Cross-validated estimates of box endpoint quantities of interest now contains
@@ -84,7 +84,7 @@ Date : 2015-09-07 : RELEASE 0.5.9
 * Built and tested under R-devel (2015-08-02 r68804) and release update to GitHub.
 
 ============
-Date : 2015-09-15 : RELEASE 0.6.0
+#### Date : 2015-09-15 : RELEASE 0.6.0
 * The matrix of original dataset is now returned by the main function sbh()
   and not the submatrix of pre-selected covariates only.
 * Corrected bugs in the output of main function sbh():
@@ -100,7 +100,7 @@ Date : 2015-09-15 : RELEASE 0.6.0
 * Built and tested under R-devel (2015-09-14 r69384) and release update to GitHub.
 
 ============
-Date : 2015-10-11 : RELEASE 0.6.2
+#### Date : 2015-10-11 : RELEASE 0.6.2
 * Rename example datasets #4 and #5 into #1b and #4, respectively,
   for consistency with companion article.
 * Added argument `decimals` to main function sbh() to output results in
@@ -114,7 +114,7 @@ Date : 2015-10-11 : RELEASE 0.6.2
 * Built and tested under R-devel (2015-09-14 r69384) and release update to GitHub.
 
 ============
-Date : 2015-11-16 : RELEASE 0.6.3
+#### Date : 2015-11-16 : RELEASE 0.6.3
 * Changed random splitting in the cross-validation step to random stratified splitting
   with/by conservation of events.
 * Changed default values of metaparameters `alpha` to 0.05 (instead of 0.10)
@@ -131,7 +131,7 @@ Date : 2015-11-16 : RELEASE 0.6.3
 * Built and tested under R-devel (2015-11-04 r69597) and release update to GitHub.
 
 ============
-Date : 2017-05-28 : RELEASE 0.7.0
+#### Date : 2017-05-28 : RELEASE 0.7.0
 #### SIGNIFICANT USER-VISIBLE CHANGES
 - Renamed class object `PRSP` by `sbh`.
 - Renamed input value `arg` by `cvarg`.
