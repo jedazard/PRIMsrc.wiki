@@ -1,5 +1,5 @@
-The current version of PRIMsrc is a development release that only implements the case of a survival response, or "Survival Bump
-Hunting" (SBH). See the corresponding [[publication | 5) Publications]] by Dazard _et al_. At this point, SBH is also restricted to
+The current version of `PRIMsrc` is a development release that only implements the case of a survival response, or "Survival Bump
+Hunting" (SBH). See the corresponding [[publications | 5) Publications]] by Dazard _et al_. At this point, SBH is also restricted to
 a directed peeling search of the first box covered by the recursive coverage (outer) loop of our Patient Recursive Survival Peeling
 (PRSP) algorithm. New features will be added soon as they are available.
 
@@ -132,7 +132,7 @@ Date : 2015-11-16 : RELEASE 0.6.3
 
 ============
 Date : 2017-05-28 : RELEASE 0.7.0
-SIGNIFICANT USER-VISIBLE CHANGES
+#### SIGNIFICANT USER-VISIBLE CHANGES
 - Renamed class object `PRSP` by `sbh`.
 - Renamed input value `arg` by `cvarg`.
 - Renamed input value `cpv` by `pv`.
@@ -156,7 +156,7 @@ SIGNIFICANT USER-VISIBLE CHANGES
 - Changed default value of metaparameter `alpha` to 0.01 (instead of 0.05).
 - Changed format and values of argument `conf` for setting up the parallel backend in case a parallel 
   cluster of computers is desired. 
-NEW FEATURES
+#### NEW FEATURES
 - Implemented four variable screening (pre-selection) procedures before variable usage (selection) procedure is done. 
   User can now choose between: 
   1. Univariate Patient Recursive Survival Peeling algorithm (default of our package "PRIMsrc")
@@ -166,7 +166,7 @@ NEW FEATURES
 - New `sbh()` output values in `object$cvprofiles` of the `sbh` object (in matrix format) to plot 
   cross-validation criterion as a funtion of both variables screening size profiles 
   and peeling length profiles, as it applies.
-BUG FIXES
+#### BUG FIXES
 - Improved treatment of no variable pre-selection.
 - Removed extraneous codes in main function `sbh()`.
 - Corrected rare error in the determination of cross-validated parameter tuning in `cv.ppl()` and `cv.pcqr()` 
@@ -179,14 +179,14 @@ BUG FIXES
 - Corrected number of replications to match the exact same number as user request and not a multiple 
   of the number of available cpus.
 - The seed now applies to the computation of permutation p-values.
-UTILITIES
+#### UTILITIES
 - Updated real dataset #2 of lung cancer genomic data (miRNA) to inlude 5 additional clinical variables.
-DEPRECATED AND DEFUNCT
+#### DEPRECATED AND DEFUNCT
 - Management of parallelization is now done by specific user input, independently of `cvtype` 
   and `cvcriterion` options.
 - Parallel cluster or communication mechanism now only allows type 'Socket' or 
   'Message-Passing Interface' ('MPI'). "PRIMsrc" no longer supports 'Parallel Virtual Machine' ('PVM').
-PACKAGE INSTALLATION
+#### PACKAGE INSTALLATION
 - Updated Rd, DESCRIPTION, NEWS and CITATION files.  
 - Built and tested under R version 3.4.0 (2017-04-21) and release update to GitHub.
 ---------------------------------------------------------------------------------
