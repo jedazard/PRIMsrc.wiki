@@ -152,7 +152,7 @@ prognostication of patients for AIDS and HAART. See dataset documentation for mo
 ```{r}
 Real.2
 ```
-Publicly available lung cancer genomic data from the [Chemores)](http://www.chemores.ki.se/index.html) Cohort Study. 
+Publicly available lung cancer genomic data from the [Chemores](http://www.chemores.ki.se/index.html) Cohort Study. 
 This data is part of an integrated study of mRNA, miRNA and clinical variables to characterize the molecular 
 distinctions between squamous cell carcinoma (SCC) and adenocarcinoma (AC) in Non Small Cell Lung Cancer (NSCLC) 
 aside large cell lung carcinoma (LCC). Tissue samples were analysed from a cohort of 123 patients,
