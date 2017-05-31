@@ -132,7 +132,7 @@ of relationship between survival times and covariates including saturated and no
 In three datasets where non-informative noisy covariates were used, these covariates were not part of the design matrix 
 (models #2-3 and #4). In one dataset, the signal is limited to a box-shaped region _R_ 
 of the predictor space (model #1b). In the last dataset, the signal is limited to 10\% of the predictors 
-in a \eqn{p > n} situation (model #4). See each dataset for more details.
+in a _p_ > _n_ situation (model #4). See each dataset for more details.
             
 ```{r}
 Real.1
