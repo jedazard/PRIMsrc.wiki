@@ -91,31 +91,33 @@ two types of communication mechanisms between master and worker processes: 'Sock
 ```{r}
 plot_profile()
 ```
-Function for plotting the cross-validated tuning profiles of a `sbh` object. It uses the user's
-choice of statistics among the Log Hazard Ratio (LHR), Log-Rank Test (LRT) or Concordance Error Rate (CER) as a function of
-the model tuning parameter, that is, the optimal number of peeling steps of the peeling sequence (inner loop of our PRSP
-algorithm).
+Function for plotting the cross-validated model selection/tuning profiles of a `sbh` object. 
+It uses the user's choice of cross-validation criterion statistics among the Log Hazard Ratio (LHR), 
+Log-Rank Test (LRT) or Concordance Error Rate (CER). The function plots (as it applies) both profiles 
+of cross-validation criterion as a function of variables screening size (cardinal subset of top-screened 
+variables in the PRSP variable screening procedure), and peeling length (number of peeling steps
+of the peeling sequence in the inner loop of the PRSP algorithm)
 
 ```{r}
 plot_boxtraj()
 ```
-Function for plotting the cross-validated peeling trajectories/profiles of a `sbh` object. Applies
-to the user-specified covariates among the pre-selected ones and all other statistical quantities of interest at each
-iteration of the peeling sequence (inner loop of our PRSP algorithm).
+Function for plotting the cross-validated peeling trajectories/profiles of a `sbh` object.
+Applies to the user-specified covariates among the pre-selected ones and all other statistical quantities of interest
+at each iteration of the peeling sequence (inner loop of our PRSP algorithm).
 
 ```{r}
 plot_boxtrace()
 ```
-Function for plotting the cross-validated covariates traces of a `sbh` object. Plot the
-cross-validated modal trace curves of covariate importance and covariate usage of the user-specified covariates among the
-pre-selected ones at each iteration of the peeling sequence (inner loop of our PRSP algorithm).
+Function for plotting the cross-validated covariates traces of a `sbh` object.
+Plot the cross-validated modal trace curves of covariate importance and covariate usage of the user-specified 
+covariates among the pre-selected ones at each iteration of the peeling sequence (inner loop of our PRSP algorithm).
 
 ```{r}
 plot_boxkm()
 ```
-Function for plotting the cross-validated survival distributions of a `sbh` object. Plot the
-cross-validated Kaplan-Meir estimates of survival distributions for the highest risk (inbox) versus lower-risk (outbox) groups
-of samples at each iteration of the peeling sequence (inner loop of our PRSP algorithm).
+Function for plotting the cross-validated survival distributions of a `sbh` object. 
+Plot the cross-validated Kaplan-Meir estimates of survival distributions for the highest risk (inbox) versus
+lower-risk (outbox) groups of samples at each iteration of the peeling sequence (inner loop of our PRSP algorithm).
 
 
 =========
@@ -124,36 +126,40 @@ of samples at each iteration of the peeling sequence (inner loop of our PRSP alg
 ```{r}
 Synthetic.1, Synthetic.1b, Synthetic.2, Synthetic.3, Synthetic.4
 ```
-Five datasets from simulated regression survival models #1-4 as described in [[Dazard et al. (2015) | 5) Publications]],
-representing low- and high-dimensional situations, and where regression parameters represent various types of relationship between survival times and covariates including saturated
-and noisy situations. In three datasets where non-informative noisy covariates were used, these covariates were not part of
-the design matrix (models #2-3 and #4). In one dataset, the signal is limited to a box-shaped region _R_ of the predictor
-space (model #1b). In the last dataset, the signal is limited to 10% of the predictors in a _p_ > _n_ situation (model #4).
-Survival time was generated from an exponential model with with rate parameter _lambda_ (and mean 1 / _lambda_ according to a
-Cox-PH model with hazard exp(eta()), where eta() is the regression function. Censoring indicator were generated from a uniform
-distribution on \[0,3\] (models #1-3) or \[0,2\] (model #4). In these synthetic datasets, all covariates are continuous,
-i.i.d. from a multivariate uniform distribution on \[0,1\] (models #1-3) or from a multivariate standard normal distribution
-(model #4).
-
+Five datasets from simulated regression survival models #1-4 as described in [[Dazard et al. (2015) | 5) Publications]], 
+representing low- and high-dimensional situations, and where regression parameters represent various types 
+of relationship between survival times and covariates including saturated and noisy situations. 
+In three datasets where non-informative noisy covariates were used, these covariates were not part of the design matrix 
+(models #2-3 and #4). In one dataset, the signal is limited to a box-shaped region _R_ 
+of the predictor space (model #1b). In the last dataset, the signal is limited to 10\% of the predictors 
+in a \eqn{p > n} situation (model #4). See each dataset for more details.
+            
 ```{r}
 Real.1
 ```
-Publicly available HIV clinical data from the Women's Interagency HIV cohort Study (WIHS). Inclusion criteria
-of the study were that women at enrolment were (i) alive, (ii) HIV-1 infected, and (iii) free of clinical AIDS symptoms. Women
-were followed until the first of the following occurred: (i) treatment initiation (HAART), (ii) AIDS diagnosis, (iii) death,
-or administrative censoring. The studied outcomes were the competing risks "AIDS/Death (before HAART)" and "Treatment
-Initiation (HAART)". However, here, for simplification purposes, only the first of the two competing events (i.e. the time to
-AIDS/Death), was used in this dataset example. Likewise, the entire study enrolled 1164 women, but only the complete cases
-were used in this dataset example for simplification. Variables included history of Injection Drug Use ("IDU") at enrollment,
-African American ethnicity ("Race"), age ("Age"), and baseline CD4 count ("CD4"). The question in this dataset example was
-whether it is possible to achieve a prognostication of patients for AIDS and HAART.
-
+Publicly available HIV clinical data from the Women's Interagency HIV cohort Study (WIHS). 
+The entire study enrolled 1164 women. Inclusion criteria of the study are: women at enrolment must be
+(i) alive, (ii) HIV-1 infected, and (iii) free of clinical AIDS symptoms. Women were followed until the 
+first of the following occurred: (i) treatment initiation (HAART), (ii) AIDS diagnosis, (iii) death, 
+or administrative censoring. The studied outcomes were the competing risks "AIDS/Death (before HAART)" 
+and "Treatment Initiation (HAART)". However, for simplification purposes, only the first of the two competing events 
+(i.e. the time to AIDS/Death), was used. Likewise, for simplification in this clinical dataset example, 
+only _n_ = 485 complete cases were used. Variables included history of Injection Drug Use ("IDU") 
+at enrollment, African American ethnicity ('Race'), age ('Age'), and baseline CD4 count ('CD4') for a total of 
+_p_ = 4 clinical covariates. The question in this dataset example was whether it is possible to achieve a 
+prognostication of patients for AIDS and HAART. See dataset documentation for more details.
+            
 ```{r}
 Real.2
 ```
-Publicly available lung cancer genomic data from the Chemores Cohort Study. This was an integrated study of
-mRNA, miRNA and clinical variables to characterize the molecular distinctions between squamous cell carcinoma (SCC) and
-adenocarcinoma (AC) in Non Small Cell Lung Cancer (NSCLC). Tissue samples were analysed from a cohort of 123 patients who
-underwent complete surgical resection at the Institut Mutualiste Montsouris (Paris, France) between 30 January 2002 and 26
-June 2006. In this genomic dataset, only the expression levels of Agilent miRNA probes (_p_ = 939) were included from the _n_ = 123 samples of the Chemores cohort. It represents a situation where the number of covariates dominates the number of
-complete observations, or _p_ >> _n_ case.
+Publicly available lung cancer genomic data from the Chemores Cohort Study. This data is part of an integrated study 
+of mRNA, miRNA and clinical variables to characterize the molecular distinctions between squamous cell carcinoma (SCC) 
+and adenocarcinoma (AC) in Non Small Cell Lung Cancer (NSCLC) aside large cell lung carcinoma (LCC). Tissue samples 
+were analysed from a cohort of 123 patients, who underwent complete surgical resection at the Institut Mutualiste 
+Montsouris (Paris, France) between 30 January 2002 and 26 June 2006. The studied outcome was the "Disease-Free Survival Time". 
+Patients were followed until the first relapse occurred or administrative censoring. In this genomic dataset, 
+the expression levels of Agilent miRNA probes (_p_ = 939) were included from the _n_ = 123 cohort samples.
+In addition to the genomic data, five clinical variables, also evaluated on the cohort samples, are included as 
+continuous variable ('Age') and nominal variables ('Type','KRAS.status','EGFR.status','P53.status'). 
+This dataset represents a situation where the number of covariates dominates the number of complete observations, 
+or _p_ >> _n_ case. See dataset documentation for more details.
