@@ -137,7 +137,7 @@ in a _p_ > _n_ situation (model #4). See each dataset for more details.
 ```{r}
 Real.1
 ```
-Publicly available HIV clinical data from the Women's Interagency HIV cohort Study (WIHS). 
+Publicly available HIV clinical data from the Women's Interagency HIV cohort Study [(WIHS)](https://statepi.jhsph.edu/wihs/wordpress/). 
 The entire study enrolled 1164 women. Inclusion criteria of the study are: women at enrolment must be
 (i) alive, (ii) HIV-1 infected, and (iii) free of clinical AIDS symptoms. Women were followed until the 
 first of the following occurred: (i) treatment initiation (HAART), (ii) AIDS diagnosis, (iii) death, 
@@ -152,11 +152,12 @@ prognostication of patients for AIDS and HAART. See dataset documentation for mo
 ```{r}
 Real.2
 ```
-Publicly available lung cancer genomic data from the Chemores Cohort Study. This data is part of an integrated study 
-of mRNA, miRNA and clinical variables to characterize the molecular distinctions between squamous cell carcinoma (SCC) 
-and adenocarcinoma (AC) in Non Small Cell Lung Cancer (NSCLC) aside large cell lung carcinoma (LCC). Tissue samples 
-were analysed from a cohort of 123 patients, who underwent complete surgical resection at the Institut Mutualiste 
-Montsouris (Paris, France) between 30 January 2002 and 26 June 2006. The studied outcome was the "Disease-Free Survival Time". 
+Publicly available lung cancer genomic data from the [Chemores)](http://www.chemores.ki.se/index.html) Cohort Study. 
+This data is part of an integrated study of mRNA, miRNA and clinical variables to characterize the molecular 
+distinctions between squamous cell carcinoma (SCC) and adenocarcinoma (AC) in Non Small Cell Lung Cancer (NSCLC) 
+aside large cell lung carcinoma (LCC). Tissue samples were analysed from a cohort of 123 patients,
+who underwent complete surgical resection at the Institut Mutualiste Montsouris (Paris, France) 
+between January 30th, 2002 and June 26th, 2006. The studied outcome was the "Disease-Free Survival Time". 
 Patients were followed until the first relapse occurred or administrative censoring. In this genomic dataset, 
 the expression levels of Agilent miRNA probes (_p_ = 939) were included from the _n_ = 123 cohort samples.
 In addition to the genomic data, five clinical variables, also evaluated on the cohort samples, are included as 
