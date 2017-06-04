@@ -45,7 +45,6 @@ Also available at: The Cornell University Library Archives [arXiv v1 (2014-04-19
 In: Ahmed SE, editor. Big and Complex Data Analysis: Methodologies and Applications. 
 Contributions to Statistics, vol. Edited Refereed Volume. 
 [Springer International Publishing, Cham Switzerland (2017), 325-345](https://link.springer.com/chapter/10.1007/978-3-319-41573-4_16).
-Also available at: The Cornell University Library Archives [arXiv v1 (2014-09-30)](http://arxiv.org/abs/1409.8630). 
 
 3. Diaz-Pachon DA, Rao JS, Dazard J-E, editors. 
 *Optimization of the Patient Rule Induction Method (PRIM) under normality*. 
