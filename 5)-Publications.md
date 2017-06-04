@@ -40,7 +40,7 @@ Joint Statistical Meetings, Section for survival methods for risk estimation/pre
 [2017 (submitted)]. 
 Also available at: The Cornell University Library Archives [arXiv v1 (2014-04-19)](http://arxiv.org/abs/1404.4917).
 
-2. Diaz D.A., Dazard J-E. and Rao J.S. 
+2. Diaz-Pachon D.A., Dazard J-E. and Rao J.S. 
 *Unsupervised Bump Hunting Using Principal Components*. 
 In: Ahmed SE, editor. Big and Complex Data Analysis: Methodologies and Applications. 
 Contributions to Statistics, vol. Edited Refereed Volume. 
