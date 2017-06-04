@@ -1,22 +1,22 @@
 ### Methodology Papers of PRIMsrc
 (open access, by chronological order)
 
-1. Dazard J-E, Rao JS. 
+1. Dazard J-E., Rao J.S. 
 *Variable Selection Strategies for High-Dimensional Survival Bump Hunting using Recursive Peeling Methods*.
 [2017 (in prep)].
 
-2. Dazard J-E, Choe M, Leblanc M, Rao JS. 
+2. Dazard J-E., Choe M., Leblanc M., Rao J.S. 
 *Cross-validation and Peeling Strategies for Survival Bump Hunting Survival using Recursive Peeling Methods*. 
 [Statistical Analysis and Data Mining. 2016;9(1):12-42](http://onlinelibrary.wiley.com/doi/10.1002/sam.11301/full).
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301). 
 Also available at: The Cornell University Library Archives [arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856).
 
-3. Dazard J-E, Choe M, LeBlanc M, Rao JS. 
+3. Dazard J-E., Choe M., LeBlanc M., Rao J.S. 
 *R package PRIMsrc: Bump Hunting by Patient Rule Induction Method for Survival, Regression and Classification*. 
 Joint Statistical Meetings, Section for Statistical Programmers and Analysts, Seattle, WA. USA. 2015. 
 [JSM Proceedings, American Statistical Association. 2015;650-664](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4718587/).
 
-4. Dazard J-E, Choe M, LeBlanc M, Rao JS. 
+4. Dazard J-E., Choe M., LeBlanc M., Rao J.S. 
 *Cross-Validated Survival Bump Hunting using Recursive Peeling Methods*. 
 Joint Statistical Meetings, Section for survival methods for risk estimation/prediction, Boston, MA. USA. 2014. 
 [JSM Proceedings, American Statistical Association. 2014;3366-3380](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4795911/).
@@ -24,7 +24,7 @@ Joint Statistical Meetings, Section for survival methods for risk estimation/pre
 
 ### Papers using PRIMsrc
 
-1. Dazard J-E, Choe M, Rao JS. 
+1. Dazard J-E., Choe M, Rao J.S. 
 *PRIMsrc for Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting*. 
 [2017 (in prep)].
 
@@ -35,27 +35,27 @@ Joint Statistical Meetings, Section for survival methods for risk estimation/pre
 
 ### Other References and Publication History of Seminal Papers
 
-1. Diaz-Pachon DA, Rao JS, Dazard J-E. 
+1. Diaz-Pachon D.A., Rao J.S., Dazard J-E. 
 *On the Explanatory Power of Principal Components*. 
 [2017 (submitted)]. 
 Also available at: The Cornell University Library Archives [arXiv v1 (2014-04-19)](http://arxiv.org/abs/1404.4917).
 
-2. Diaz-Pachon DA, Dazard J-E. and Rao J.S. 
+2. Diaz-Pachon D.A., Dazard J-E. and Rao J.S. 
 *Unsupervised Bump Hunting Using Principal Components*. 
 In: Ahmed SE, editor. Big and Complex Data Analysis: Methodologies and Applications. 
 Contributions to Statistics, vol. Edited Refereed Volume. 
 [Springer International Publishing, Cham Switzerland (2017), 325-345](https://link.springer.com/chapter/10.1007/978-3-319-41573-4_16).
 
-3. Diaz-Pachon DA, Rao JS, Dazard J-E, editors. 
+3. Diaz-Pachon D.A., Rao J.S., Dazard J-E., editors. 
 *Optimization of the Patient Rule Induction Method (PRIM) under normality*. 
 Complex Data Modeling and Computationally Intensive Statistical Methods for Estimation and Prediction; 2013; Milan, Italy: 
 [S.Co. Proceedings. 2013](http://www2.mate.polimi.it/ocs/viewabstract.php?id=371&cf=33).
 
-4. Dazard J-E, Rao JS, Markowitz S. 
+4. Dazard J-E., Rao J.S., Markowitz S. 
 *Local sparse bump hunting reveals molecular heterogeneity of colon tumors*. 
 [Statistics in medicine. 2012;31(11-12):1203-1220](http://onlinelibrary.wiley.com/doi/10.1002/sim.4389/full).
 
-5. Dazard J-E, Rao JS. *Local Sparse Bump Hunting*. 
+5. Dazard J-E., Rao J.S. *Local Sparse Bump Hunting*. 
 [J. Comput. Graph. Stat. 2010;19(4):900-29](http://www.tandfonline.com/doi/abs/10.1198/jcgs.2010.09029).
 
 6. Yi C., Huang J.
