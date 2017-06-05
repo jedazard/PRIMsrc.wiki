@@ -586,9 +586,9 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_synthetic_dataset-1.png)  
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_synthetic_dataset-2.png)  
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_synthetic_dataset-3.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-1.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-2.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-3.png)  
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1195,8 +1195,8 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_clinical_dataset-1.png)
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_clinical_dataset-2.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset-1.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset-2.png)
 
 ```{r, echo=TRUE}
    #=====================================================
