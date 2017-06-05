@@ -16,12 +16,12 @@ First, load the package `PRIMsrc`:
 Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset, described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**.
 
 #### Data
-In this demo example, we simulate a dataset with _n_ = 250 observations, in a _p_ = 3 dimensional space. Here, realizations of true survival times, denoted by _T_ = _t_ = (_t_<sub>_1_</sub>,_t_<sub>_2_</sub>, … ,_t_<sub>_n_</sub>)<sup>_T_</sup>, are generated from the exponential survival model: _T_ &#126; Exp(_&lambda;_), where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on covariates **x<sub>_i_</sub>** = (**x**<sub>_i1_</sub>, **x**<sub>_i2_</sub>, … , **x**<sub>_ip_</sub>)<sup>_T_</sup>, from an exponential regression function, so that hazards will be proportional to covariates main effects:
+In this demo example, we simulate a dataset with _n_ = 250 observations, in a _p_ = 3 dimensional space. Here, realizations of true survival times, denoted by _T_ = _t_ = (_t_<sub>_1_</sub>,_t_<sub>_2_</sub>, . ,_t_<sub>_n_</sub>)<sup>_T_</sup>, are generated from the exponential survival model: _T_ &#126; Exp(_&lambda;_), where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on covariates **x<sub>_i_</sub>** = (**x**<sub>_i1_</sub>, **x**<sub>_i2_</sub>, . , **x**<sub>_ip_</sub>)<sup>_T_</sup>, from an exponential regression function, so that hazards will be proportional to covariates main effects:
 
 _t_<sub>_i_</sub> &#126; Exp(_&lambda;_<sub>_i_</sub>),   for _i_ = 1,...,_n_
 
 where _&lambda;_<sub>_i_</sub> = _&lambda;_<sub>0</sub>(_t_) exp(_**&eta;**_<sup>_T_</sup> **x<sub>_i_</sub>**)  
-and  _**&eta;**_ = (_&eta;_<sub>_1_</sub>, _&eta;_<sub>_2_</sub>, … , _&eta;_<sub>_p_</sub>)<sup>_T_</sup>
+and  _**&eta;**_ = (_&eta;_<sub>_1_</sub>, _&eta;_<sub>_2_</sub>, . , _&eta;_<sub>_p_</sub>)<sup>_T_</sup>
 
 ```{r, echo=TRUE}
    #===================================================
@@ -121,9 +121,9 @@ In this simple example, we use a Replicated Combined Cross-Validation (RCCV) tec
 ```
 
 #### Results
-The `sbh` function generates a `PRSP` object called `CVCOMB.synt1` that is used for other functions.  
+The `sbh` function generates a 'sbh' object called `CVCOMB.synt1` that is used for other functions.  
   
-A S3-generic summary function to summarize the main parameters used to generate the `PRSP` object:
+A S3-method summary function to summarize the main parameters used to generate the 'sbh' object:
 
 ```{r, echo=TRUE}
    summary(CVCOMB.synt1)
@@ -151,7 +151,7 @@ A S3-generic summary function to summarize the main parameters used to generate 
 ## 
 ## Parallelization:  FALSE
 ```
-A S3-generic print function to display the cross-validated estimated values of the `PRSP` object:
+A S3-method print function to display the cross-validated estimated values of the 'sbh' object:
 
 ```{r, echo=TRUE}
    print(CVCOMB.synt1)
@@ -390,9 +390,9 @@ In this real example, we use a Replicated Combined Cross-Validation (RCCV) techn
 ```
 
 #### Results
-The `sbh` function generates a `PRSP` object called `CVCOMB.real1` that is used for other functions.  
+The `sbh` function generates a 'sbh' object called `CVCOMB.real1` that is used for other functions.  
   
-A S3-generic summary function to summarize the main parameters used to generate the `PRSP` object:
+A S3-method summary function to summarize the main parameters used to generate the 'sbh' object:
 
 ```{r, echo=TRUE}
    summary(CVCOMB.real1)
@@ -420,7 +420,7 @@ A S3-generic summary function to summarize the main parameters used to generate 
 ## 
 ## Parallelization:  TRUE
 ```
-The `PRSP` object `CVCOMB.real1` contains a number of values including the cross-validated fitted SBH model: a `list` with with 10 fields of cross-validated estimates:
+The 'sbh' object `CVCOMB.real1` contains a number of values including the cross-validated fitted SBH model: a `list` with with 10 fields of cross-validated estimates:
 - `cv.maxsteps`: numeric scalar of maximal number of peeling steps over the replicates.
 - `cv.nsteps`: numeric scalar of optimal number of peeling steps according to the optimization criterion.
 - `cv.trace`: numeric vector of the modal trace values of covariate usage for all peeling steps.
@@ -432,7 +432,7 @@ The `PRSP` object `CVCOMB.real1` contains a number of values including the cross
 - `cv.stats`: numeric matrix of box endpoint quantities of interest (columns) for all peeling steps (rows).
 - `cv.pval`: numeric vector of log-rank permutation p-values of separation of survival distributions.  
 
-These cross-validated estimated values of the `PRSP` object can be displayed _at once_ via the S3-generic print function:
+These cross-validated estimated values of the 'sbh' object can be displayed _at once_ via the S3-method print function:
 
 ```{r, echo=TRUE}
    print(CVCOMB.real1)
@@ -599,7 +599,7 @@ The following codes will generate plots on the standard output or screen (`devic
                 file="Replicated combined CV tuning profiles for clinical dataset",
                 horizontal=FALSE, width=5, height=3)
 ```
-![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated_combined_CV_tuning_profiles_for_clinical_dataset.png)
+![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Replicated_combined_CV_tuning_profiles_for_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=7,fig.height=7}
@@ -615,7 +615,7 @@ The following codes will generate plots on the standard output or screen (`devic
                 file="Replicated combined CV peeling trajectories for clinical dataset",
                 horizontal=FALSE, width=7, height=7)
 ```
-![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated_combined_CV_peeling_trajectories_for_clinical_dataset.png)
+![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Replicated_combined_CV_peeling_trajectories_for_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=5,fig.height=5}
@@ -633,7 +633,7 @@ The following codes will generate plots on the standard output or screen (`devic
                  file="Replicated combined CV trace plots of covariate importance for clinical dataset",
                  horizontal=FALSE, width=5, height=5)
 ```
-![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated_combined_CV_trace_plots_of_covariate_importance_for_clinical_dataset.png)
+![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Replicated_combined_CV_trace_plots_of_covariate_importance_for_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=7,fig.height=7}
@@ -649,4 +649,4 @@ The following codes will generate plots on the standard output or screen (`devic
               file="Replicated combined CV survival probability curves for clinical dataset",
               horizontal=TRUE, width=7, height=7)
 ```
-![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/Wiki/Replicated_combined_CV_survival_probability_curves_for_clinical_dataset.png)  
+![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Replicated_combined_CV_survival_probability_curves_for_clinical_dataset.png)
