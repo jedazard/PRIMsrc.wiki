@@ -523,7 +523,7 @@ The following codes will generate plots on the standard output or screen (`devic
              device = NULL, 
              horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling trajectories_synthetic_dataset.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_synthetic_dataset.png)  
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -554,7 +554,7 @@ The following codes will generate plots on the standard output or screen (`devic
                  device = NULL, 
                  horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace plots_synthetic_dataset.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_synthetic_dataset.png)  
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -586,9 +586,9 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-1.png)  
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-2.png)  
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-3.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_synthetic_dataset-1.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_synthetic_dataset-2.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_synthetic_dataset-3.png)  
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1062,7 +1062,7 @@ The following codes will generate plots on the standard output or screen (`devic
         device = NULL,
         horizontal = FALSE)
 ```
-![Scatter plot projection of data for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_clinical_dataset.png)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1100,7 +1100,7 @@ The following codes will generate plots on the standard output or screen (`devic
                 device = NULL, 
                 horizontal = FALSE)
 ```
-![CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_clinical_dataset.png)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1130,7 +1130,7 @@ The following codes will generate plots on the standard output or screen (`devic
              device = NULL, 
              horizontal = FALSE)
 ```
-![CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling trajectories_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_clinical_dataset.png)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1162,7 +1162,7 @@ The following codes will generate plots on the standard output or screen (`devic
                  device = NULL, 
                  horizontal = FALSE)
 ```
-![CV peeling trace plots for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace plots_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_clinical_dataset.png)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1195,8 +1195,8 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![CV peeling survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_clinical_dataset-1.png)
-![CV peeling survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_clinical_dataset-2.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_clinical_dataset-1.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability curves_clinical_dataset-2.png)
 
 ```{r, echo=TRUE}
    #=====================================================
