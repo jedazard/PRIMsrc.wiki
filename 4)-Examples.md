@@ -456,7 +456,7 @@ The following codes will generate plots on the standard output or screen (`devic
         device = NULL,
         horizontal = FALSE)
 ```
-![Scatter plot projection of data for synthetic dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_synthetic_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_synthetic_dataset.png)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -494,7 +494,7 @@ The following codes will generate plots on the standard output or screen (`devic
                 device = NULL, 
                 horizontal = FALSE)
 ```
-![CV tuning profiles for synthetic dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_synthetic_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_synthetic_dataset.png)
 
 ```r
    #=====================================================
@@ -523,7 +523,7 @@ The following codes will generate plots on the standard output or screen (`devic
              device = NULL, 
              horizontal = FALSE)
 ```
-![CV peeling trajectories for synthetic dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling trajectories_synthetic_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling trajectories_synthetic_dataset.png)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -554,7 +554,7 @@ The following codes will generate plots on the standard output or screen (`devic
                  device = NULL, 
                  horizontal = FALSE)
 ```
-![CV peeling trace plots for synthetic dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace plots_synthetic_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace plots_synthetic_dataset.png)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -586,9 +586,9 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![CV peeling survival probability curves for synthetic dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-1.png)
-![CV peeling survival probability curves for synthetic dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-2.png)
-![CV peeling survival probability curves for synthetic dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-3.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-1.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-2.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival probability curves_synthetic_dataset-3.png)
 
 ```{r, echo=TRUE}
    #=====================================================
