@@ -599,7 +599,7 @@ The following codes will generate plots on the standard output or screen (`devic
                 file="Replicated combined CV tuning profiles for clinical dataset",
                 horizontal=FALSE, width=5, height=3)
 ```
-![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Replicated_combined_CV_tuning_profiles_for_clinical_dataset.png)
+![Replicated combined CV tuning profiles for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=7,fig.height=7}
@@ -615,7 +615,7 @@ The following codes will generate plots on the standard output or screen (`devic
                 file="Replicated combined CV peeling trajectories for clinical dataset",
                 horizontal=FALSE, width=7, height=7)
 ```
-![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Replicated_combined_CV_peeling_trajectories_for_clinical_dataset.png)
+![Replicated combined CV peeling trajectories for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=5,fig.height=5}
@@ -633,7 +633,7 @@ The following codes will generate plots on the standard output or screen (`devic
                  file="Replicated combined CV trace plots of covariate importance for clinical dataset",
                  horizontal=FALSE, width=5, height=5)
 ```
-![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Replicated_combined_CV_trace_plots_of_covariate_importance_for_clinical_dataset.png)
+![Replicated combined CV trace plots of covariate importance for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_clinical_dataset.png)
 
 
 ```{r, echo=TRUE,fig.width=7,fig.height=7}
@@ -649,4 +649,4 @@ The following codes will generate plots on the standard output or screen (`devic
               file="Replicated combined CV survival probability curves for clinical dataset",
               horizontal=TRUE, width=7, height=7)
 ```
-![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Replicated_combined_CV_survival_probability_curves_for_clinical_dataset.png)
+![Replicated combined CV survival probability curves for clinical dataset](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset.png)
