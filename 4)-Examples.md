@@ -65,13 +65,13 @@ In this simple example, parameters for running the PRSP algorithm are taken as:
 + Minimal Box sample size (Stopping Rule \#2): `minn=5`  
 + Automatically calculated peeling length (depth): `L=NULL`  
 + Peeling criterion is Log-Rank Test; `peelcriterion="lrt"`  
-+ Cross-validation criterion is Log-Rank Test: `cvcriterion = "lrt"`  
++ Cross-validation criterion is Log-Rank Test: `cvcriterion="lrt"`  
 
 Note that the parameters in `cvarg` come as a string of characters between double quotes, with comas separated values without white spaces. In the abover example, it will look like this:
 
 `cvarg="alpha=0.01,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
-To run the PRSP algorithm, we use (`cv = TRUE`) cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of p-values (`cpv = FALSE`). Other parameters are: 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
+To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of p-values (`pv = FALSE`). Other parameters are: 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
 
  The code and output are shown below.
 
@@ -586,9 +586,7 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-1.png)  
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-2.png)  
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-3.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset.png)  
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -699,7 +697,7 @@ Note that the parameters in `cvarg` come as a string of characters between doubl
 
 `cvarg="alpha=0.01,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
-Here, we use (`cv = TRUE`) cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Also, the SBH search is carried out here with variable pre-selection and default Penalized Partial Likelihood variable pre-selection method (`vs = TRUE`, `vstype = "ppl"`). Other parameters are: no computation of p-values (`cpv = FALSE`), 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
+Here, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Also, the SBH search is carried out here with variable pre-selection and default Penalized Partial Likelihood variable pre-selection method (`vs = TRUE`, `vstype = "ppl"`). Other parameters are: no computation of p-values (`pv = FALSE`), 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
  
 The code and output are shown below.
 
@@ -732,7 +730,6 @@ The code and output are shown below.
                 seed = 123)
 ```
 ```
-## 
 ## Requested parallel replicated 5-fold cross-validated procedure with 32 replications. 
 ## Variable screening:  TRUE 
 ## Variable screening technique:  PPL 
@@ -783,7 +780,6 @@ S3-method `summary` function to summarize the main parameters used to generate t
    summary(real1)
 ```
 ```
-## 
 ## S3-class object: ' sbh ' 
 ## 
 ## Replicated 5-fold cross-validated procedure with 32 replications. 
@@ -1195,7 +1191,8 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset-1.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset-2.png)
 
 ```{r, echo=TRUE}
    #=====================================================
