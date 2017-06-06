@@ -577,7 +577,7 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Plot of CV survival probability curves (without) p-values
+   # Plot of CV survival probability curves (without p-values)
    # Synthetic dataset
    #=====================================================
    plot_boxkm(object = synt1,
@@ -1210,7 +1210,7 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Plot of CV survival probability curves (without) p-values
+   # Plot of CV survival probability curves (without p-values)
    # WIHS clinical dataset
    #=====================================================
    plot_boxkm(object = real1,
