@@ -439,11 +439,11 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in (`x1`, `x2`) plane
+   # Scatter plot of the data in (`X1`,`X2`) plane
    # Synthetic dataset
    #=====================================================
    plot(x = synt1,
-        main = paste("Scatter plot projection of data in (`x1`, `x2`) plane \n (synthetic dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`X1`,`X2`) plane \n (synthetic dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
@@ -462,11 +462,11 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in (`x1`, `x2`) plane
+   # Scatter plot of the data in (`X1`,`X2`) plane
    # Synthetic dataset
    #=====================================================
    plot(x = synt1,
-        main = paste("Scatter plot projection of data in (`x1`, `x2`) plane \n (synthetic dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`X1`,`X2`) plane \n (synthetic dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
