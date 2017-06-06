@@ -73,7 +73,7 @@ Note that the parameters in `cvarg` come as a string of characters between doubl
 
 `cvarg="alpha=0.05,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
-To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of p-values (`pv = FALSE`). Other parameters are:  usage of 2 decimals precision of outputs (`decimals = 2`),extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.pv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
+To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of _p_-values (`pv = FALSE`). Other parameters are:  usage of 2 decimals precision of outputs (`decimals = 2`),extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.pv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
 
  The code and its output are shown below:
 
@@ -183,7 +183,7 @@ The `sbh` object `synt1` contains a number of values including the cross-validat
 + `cv.sign`: numeric vector in {-1,+1} of directions of peeling for all used (selected) covariates.
 + `cv.used`: numeric vector of covariates used (selected) for peeling, indexed in reference to original index.
 + `cv.stats`: numeric matrix of box endpoint quantities of interest (columns) for all peeling steps (rows).
-+ `cv.pval`: list with 2 fields of two vectors. The first `cv.pval$pval` is a numeric vector for log-rank p-values of separation of survival distributions, The second `cv.pval$seed` is is an integer scalar if parallelization is used, or an integer vector of A values, one for each permutation, if parallelization is not used.
++ `cv.pval`: list with 2 fields of two vectors. The first `cv.pval$pval` is a numeric vector for log-rank _p_-values of separation of survival distributions, The second `cv.pval$seed` is is an integer scalar if parallelization is used, or an integer vector of A values, one for each permutation, if parallelization is not used.
 
 There is also a S3-method `print` function to display all the cross-validated estimated values of the `sbh` object _at once_, including the sought-after cross-validated SBH estimates:
 
@@ -708,7 +708,7 @@ Likewise, parameter `vsarg` come as a string of characters between double quotes
 
 `vsarg="alpha=1,nalpha=1,nlambda=100,vscons=0.5"`
 
-Other parameters are: computation of log-rank permutation p-values (`A = 32`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of p-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
+Other parameters are: computation of log-rank permutation _p_-values (`A = 32`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of _p_-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
  
 The code and output are shown below.
 
