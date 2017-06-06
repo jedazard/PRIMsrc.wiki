@@ -69,7 +69,7 @@ In this simple example, parameters for running the PRSP algorithm are taken as:
 
 Note that the parameters in `cvarg` come as a string of characters between double quotes, with comas separated values without white spaces. In the abover example, it will look like this:
 
-`cvarg="alpha=0.01,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
+`cvarg="alpha=0.05,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
 To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of p-values (`pv = FALSE`). Other parameters are: 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
 
@@ -695,9 +695,15 @@ In this instance, parameters are taken as:
 
 Note that the parameters in `cvarg` come as a string of characters between double quotes, with comas separated values without white spaces. In the abover example, it will look like this:
 
-`cvarg="alpha=0.01,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
+`cvarg="alpha=0.05,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
-Here, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Also, the SBH search is carried out here with variable pre-selection and default Penalized Partial Likelihood variable pre-selection method (`vs = TRUE`, `vstype = "ppl"`). Other parameters are: no computation of p-values (`pv = FALSE`), 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
+Here, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Also, the SBH search is carried out here with variable pre-selection and default Penalized Partial Likelihood variable pre-selection method (`vs = TRUE`, `vstype = "ppl"`). 
+
+Likewise, parameter `vsarg` come as a string of characters between double quotes, with comas separated values without white spaces. In the abover example, it will look like this:
+
+`vsarg="alpha=1,nalpha=1,nlambda=100,vscons=0.5"`
+
+Other parameters are: no computation of p-values (`pv = FALSE`), 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
  
 The code and output are shown below.
 
