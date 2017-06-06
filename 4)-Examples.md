@@ -721,6 +721,7 @@ The code and output are shown below.
                 delta = Real.1[ ,2, drop=TRUE],
                 B = 32,
                 K = 5,
+                A = 1000,
                 vs = TRUE,
                 cv = TRUE,
                 vstype = "ppl",
