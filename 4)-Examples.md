@@ -708,7 +708,7 @@ Likewise, parameter `vsarg` come as a string of characters between double quotes
 
 `vsarg="alpha=1,nalpha=1,nlambda=100,vscons=0.5"`
 
-Other parameters are: computation of log-rank permutation p-values (`A = 32`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of p-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
+Other parameters are: computation of log-rank permutation p-values (`A = 1000`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of p-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
  
 The code and output are shown below.
 
