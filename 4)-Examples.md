@@ -1203,7 +1203,7 @@ The following codes will generate plots on the standard output or screen (`devic
    # WIHS clinical dataset
    #=====================================================
    plot_boxkm(object = real1,
-              main = "CV survival probability curves \n (clinical dataset - without p-values)",
+              main = "CV survival probability curves \n (clinical dataset - with p-values)",
               xlab = "Time", ylab = "Probability",
               nr=3, nc=5,
               col=2, lty=1, lwd=0.5, cex=0.5,
@@ -1218,7 +1218,7 @@ The following codes will generate plots on the standard output or screen (`devic
    # WIHS clinical dataset
    #=====================================================
    plot_boxkm(object = real1,
-              main = "CV survival probability curves \n (clinical dataset - without p-values)",
+              main = "CV survival probability curves \n (clinical dataset - with p-values)",
               xlab = "Time", ylab = "Probability",
               nr=3, nc=5,
               col=2, lty=1, lwd=0.5, cex=0.5,
