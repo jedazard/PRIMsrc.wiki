@@ -73,7 +73,7 @@ Note that the parameters in `cvarg` come as a string of characters between doubl
 
 `cvarg="alpha=0.05,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
-To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of p-values (`pv = FALSE`). Other parameters are: usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.pv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
+To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of p-values (`pv = FALSE`). Other parameters are:  usage of 2 decimals precision of outputs (`decimals = 2`),extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.pv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
 
  The code and its output are shown below:
 
@@ -439,11 +439,11 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in (`x_1`, `x_2`) plane
+   # Scatter plot of the data in (`x1`, `x2`) plane
    # Synthetic dataset
    #=====================================================
    plot(x = synt1,
-        main = paste("Scatter plot projection of data in (`x_1`, `x_2`) plane \n (synthetic dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`x1`, `x2`) plane \n (synthetic dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
@@ -462,11 +462,11 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in (`x_1`, `x_2`) plane
+   # Scatter plot of the data in (`x1`, `x2`) plane
    # Synthetic dataset
    #=====================================================
    plot(x = synt1,
-        main = paste("Scatter plot projection of data in (`x_1`, `x_2`) plane \n (synthetic dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`x1`, `x2`) plane \n (synthetic dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
@@ -708,7 +708,7 @@ Likewise, parameter `vsarg` come as a string of characters between double quotes
 
 `vsarg="alpha=1,nalpha=1,nlambda=100,vscons=0.5"`
 
-Other parameters are: computation of log-rank permutation p-values (`A = 1000`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of p-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
+Other parameters are: computation of log-rank permutation p-values (`A = 32`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of p-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
  
 The code and output are shown below.
 
@@ -1049,6 +1049,16 @@ Or, they can be accessed _one-at-a-time_. See examples below:
    # Cross-validated log-rank permutation p-values
    #=====================================================
    real1$cvfit$cv.pval
+```
+```
+## $pval
+##  step0  step1  step2  step3  step4  step5  step6  step7  step8  step9 
+##  1.000  0.027  0.000  0.001  0.001  0.000  0.000  0.000  0.000  0.000 
+## step10 
+##  0.000 
+## 
+## $seed
+## [1] 123
 ```
 
 
