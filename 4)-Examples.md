@@ -15,6 +15,7 @@ First, attach the package `PRIMsrc` with its dependencies:
 
 Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset, described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Synthetic.1`]()**.
 
+
 #### Data
 
 In this demo example, we simulate a dataset with _n_ = 250 observations in a _p_ = 3 dimensional space. Here, realizations of true survival times, denoted by _t_ = (_t_<sub>_1_</sub>,_t_<sub>_2_</sub>,...,_t_<sub>_n_</sub>)<sup>_T_</sup>, are generated from the exponential survival model: _T_ &#126; Exp(_&lambda;_), where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on covariates **x<sub>_i_</sub>** = (**x**<sub>_i1_</sub>, **x**<sub>_i2_</sub>,..., **x**<sub>_ip_</sub>)<sup>_T_</sup>, from an exponential regression function, so that hazards will be proportional to covariates main effects:
@@ -44,6 +45,7 @@ and  _**&eta;**_ = (_&eta;_<sub>_1_</sub>, _&eta;_<sub>_2_</sub>,..., _&eta;_<su
 ## 6 1.7131669     0 0.2640069 0.9361957 0.5129831
 ```
 
+
 #### Code
 
 Spefication of the PRSP parameters:
@@ -71,10 +73,9 @@ Note that the parameters in `cvarg` come as a string of characters between doubl
 
 `cvarg="alpha=0.05,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
-To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of p-values (`pv = FALSE`). Other parameters are: 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
+To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of p-values (`pv = FALSE`). Other parameters are: 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.pv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
 
- The code and output are shown below.
-
+ The code and its output are shown below:
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -131,6 +132,7 @@ To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cr
 ## No computation of p-values. 
 ## Finished!
 ```
+
 
 #### Results
 
@@ -437,11 +439,11 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in {x_1,x_2} plane
+   # Scatter plot of the data in (`x_1`, `x_2`) plane
    # Synthetic dataset
    #=====================================================
    plot(x = synt1,
-        main = paste("Scatter plot projection of data in {x_1,x_2} plane \n (synthetic dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`x_1`, `x_2`) plane \n (synthetic dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
@@ -460,11 +462,11 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in {x_1,x_2} plane
+   # Scatter plot of the data in (`x_1`, `x_2`) plane
    # Synthetic dataset
    #=====================================================
    plot(x = synt1,
-        main = paste("Scatter plot projection of data in {x_1,x_2} plane \n (synthetic dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`x_1`, `x_2`) plane \n (synthetic dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
@@ -611,6 +613,7 @@ The following codes will generate plots on the standard output or screen (`devic
 
 Illustration of the Survival Bump Hunting (SBH) search in a publicly available clinical dataset. This data is from the Women's Interagency HIV cohort Study (WIHS) described in the [`PRIMsrc`](https://github.com/jedazard/PRIMsrc) package as demo dataset **[`Real.1`]()**.
 
+
 #### Data
 
 The dataset consists of a numeric data.frame containing _n_ = 485 complete observations (samples) by
@@ -637,9 +640,10 @@ time-to-event variables.
 ## 6 0.02     1  45   1    1      2.05
 ```
 
+
 #### Code
 
-Spefication of the cluster parameters for setting-up a parallel backend on a local machine (Quad core PC platform running WINDOWS) with SOCKET communication:
+Spefication of the cluster parameters for setting-up a parallel backend on a local machine, e.g. a Quad core PC platform running WINDOWS with SOCKET communication:
 
 ```{r, echo=TRUE}
    if (require("parallel")) {
@@ -704,10 +708,9 @@ Likewise, parameter `vsarg` come as a string of characters between double quotes
 
 `vsarg="alpha=1,nalpha=1,nlambda=100,vscons=0.5"`
 
-Other parameters are: no computation of p-values (`pv = FALSE`), 2 decimals precision of outputs (`decimals = 2`), usage of extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.cv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
+Other parameters are: computation of log-rank permutation p-values (`A = 32`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of p-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
  
 The code and output are shown below.
-
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -724,14 +727,14 @@ The code and output are shown below.
                 vsarg = vsarg,
                 cvtype = "combined",
                 cvarg = cvarg,
-                pv = FALSE,
+                pv = TRUE,
                 decimals = 2,
                 onese = FALSE,
                 probval = 0.5,
                 timeval = NULL,
                 parallel.vs = FALSE,
                 parallel.rep = TRUE,
-                parallel.pv = FALSE,
+                parallel.pv = TRUE,
                 conf = conf,
                 verbose = FALSE,
                 seed = 123)
@@ -775,6 +778,7 @@ The code and output are shown below.
 ## No computation of p-values. 
 ## Finished!
 ```
+
 
 #### Results
 
@@ -1039,6 +1043,14 @@ Or, they can be accessed _one-at-a-time_. See examples below:
 ## step10    0.09 45.59 0.13 12.62 0.02 0.14   0    0 0.02
 ```
 
+```{r, echo=TRUE}
+   #=====================================================
+   # Cross-validated log-rank permutation p-values
+   #=====================================================
+   real1$cvfit$cv.pval
+```
+
+
 #### Plots
 
 The following codes will generate plots on the standard output or screen (`device=NULL`) or in an output file depending on the specified graphical device (`device="PS"`):  
@@ -1046,11 +1058,11 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in {x_1,x_2} plane
+   # Scatter plot of the data in (`Age`, `CD4.count`) plane
    # WIHS clinical dataset
    #=====================================================
    plot(x = real1,
-        main = paste("Scatter plot projection of data in {x_1,x_2} plane \n (clinical dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`Age`, `CD4.count`) plane \n (clinical dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
@@ -1069,11 +1081,11 @@ The following codes will generate plots on the standard output or screen (`devic
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in {x_1,x_2} plane
+   # Scatter plot of the data in (`Age`, `CD4.count`) plane
    # WIHS clinical dataset
    #=====================================================
    plot(x = real1,
-        main = paste("Scatter plot projection of data in {x_1,x_2} plane \n (clinical dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`Age`, `CD4.count`) plane \n (clinical dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
