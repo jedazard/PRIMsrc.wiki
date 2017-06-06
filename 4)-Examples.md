@@ -17,12 +17,12 @@ Illustration of the Survival Bump Hunting (SBH) search in a synthetic dataset, d
 
 #### Data
 
-In this demo example, we simulate a dataset with _n_ = 250 observations in a _p_ = 3 dimensional space. Here, realizations of true survival times, denoted by _t_ = (_t_<sub>_1_</sub>,_t_<sub>_2_</sub>,...,_t_<sub>_n_</sub>)<sup>_T_</sup>, are generated from the exponential survival model: _T_ &#126; Exp(_&lambda;_), where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on covariates **x<sub>_i_</sub>** = (**x**<sub>_i1_</sub>, **x**<sub>_i2_</sub>, . , **x**<sub>_ip_</sub>)<sup>_T_</sup>, from an exponential regression function, so that hazards will be proportional to covariates main effects:
+In this demo example, we simulate a dataset with _n_ = 250 observations in a _p_ = 3 dimensional space. Here, realizations of true survival times, denoted by _t_ = (_t_<sub>_1_</sub>,_t_<sub>_2_</sub>,...,_t_<sub>_n_</sub>)<sup>_T_</sup>, are generated from the exponential survival model: _T_ &#126; Exp(_&lambda;_), where each individual rate _&lambda;_<sub>_i_</sub> can be directly estimated, conditionally on covariates **x<sub>_i_</sub>** = (**x**<sub>_i1_</sub>, **x**<sub>_i2_</sub>,..., **x**<sub>_ip_</sub>)<sup>_T_</sup>, from an exponential regression function, so that hazards will be proportional to covariates main effects:
 
 _t_<sub>_i_</sub> &#126; Exp(_&lambda;_<sub>_i_</sub>),   for _i_ = 1,...,_n_
 
 where _&lambda;_<sub>_i_</sub> = _&lambda;_<sub>0</sub>(_t_) exp(_**&eta;**_<sup>_T_</sup> **x<sub>_i_</sub>**)  
-and  _**&eta;**_ = (_&eta;_<sub>_1_</sub>, _&eta;_<sub>_2_</sub>, . , _&eta;_<sub>_p_</sub>)<sup>_T_</sup>
+and  _**&eta;**_ = (_&eta;_<sub>_1_</sub>, _&eta;_<sub>_2_</sub>,..., _&eta;_<sub>_p_</sub>)<sup>_T_</sup>
 
 
 ```{r, echo=TRUE}
