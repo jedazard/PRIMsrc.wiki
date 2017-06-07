@@ -524,8 +524,20 @@ Parallel computing is ideal for embarrassingly parallel tasks such as resampling
 ***
 ## Computational Scalability
 
-The easiest way to quantify the performance of an R function on Windows, OSX and most Unix-alike platforms is to use the command `base::system.time()`. Here, we compared computation times of parallel and serial calculations of the main function `sbh()` on various sample size (_n_ = 200, 300, 400, 500) and dimensionality (_p_ = 10, 10<sup>2</sup>, 10<sup>3</sup>, 10<sup>4</sup>) of synthetic datasets (similarly to the one above with varying numbers of replications (`B = 8, 16, 32, 64, 128, 256, 512, 1024`) and numbers of spawned cores (`C = 1, 8, 16, 32, 64, 128`), without computation of permutation _p_-values, keeping the same 
-spefication of the PRSP parameters:
+The easiest way to quantify the performance of an R function on Windows, OSX and most Unix-alike platforms is to use the command `base::system.time()`. Here, we compared computation times of parallel and serial calculations of the main function `sbh()` on various sample size (_n_ = 200, 300, 400, 500) and dimensionality (_p_ = 10, 10<sup>2</sup>, 10<sup>3</sup>, 10<sup>4</sup>) of synthetic datasets (similarly to the one above with varying numbers of replications (`B = 8, 16, 32, 64, 128, 256, 512, 1024`) and numbers of spawned cores (`C = 1, 8, 16, 32, 64, 128`), without computation of permutation _p_-values, keeping the same spefications of the Penalized Partial Likelihood (PPL) parameters for variable pre-selection and of the PRSP parameters.
+
+Spefication of the Penalized Partial Likelihood (PPL) parameters for variable pre-selection:
+
+```{r, echo=TRUE}
+   alpha <- 1
+   nalpha <- 1
+   nlambda <- 100
+   vscons <- 0.5
+
+   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, ",vscons=", vscons, sep="")
+```
+
+Spefication of the PRSP parameters:
 
 ```{r, echo=TRUE}
    alpha <- 0.10
@@ -536,17 +548,6 @@ spefication of the PRSP parameters:
    cvcriterion <- "cer"
 
    cvarg <- paste("alpha=", alpha, ",beta=", beta, ",minn=", minn, ",L=", L, ",peelcriterion=\"", peelcriterion, "\",cvcriterion=\"", cvcriterion, "\"", sep="")
-```
-
-From the computation times output, we get the amount of scalability while keeping balanced loads. Generally, using configuration with larger number of CPU cores does not necessarily result in better parallel computing performance due to threshold effects and computation/memory overhead issues.
-
-First, we specify the ranges of sample sizes, dimensionalities, replications, and spanned cores:
-
-```{r, echo = TRUE}
-   n.vec <- seq(from=100, to=500, by=100)
-   p.vec <- 10^c(seq(from=1, to=4, by=1))
-   B.vec <- 2^c(seq(from=3, to=10, by=1))
-   C.vec <- 2^c(0, 3:7)
 ```
 
 Specification of the cluster parameters for setting-up a parallel backend on a remote machine, (e.g. a Multinode of multicore per node cluster running LINUX with SLURM scheduler and SOCKET communication). Below, parameter `spec` of the `conf` list is the total number of requested core CPUs, which is specified in each case below.
@@ -563,6 +564,17 @@ Specification of the cluster parameters for setting-up a parallel backend on a r
                 "verbose" = TRUE,
                 "outfile" = NULL)
 ```
+
+First, we specify the ranges of sample sizes, dimensionalities, replications, and spanned cores:
+
+```{r, echo = TRUE}
+   n.vec <- seq(from=100, to=500, by=100)
+   p.vec <- 10^c(seq(from=1, to=4, by=1))
+   B.vec <- 2^c(seq(from=3, to=10, by=1))
+   C.vec <- 2^c(0, 3:7)
+```
+
+From the computation times outputs, we get the amount of scalability while keeping balanced loads. Generally, using configuration with larger number of CPU cores does not necessarily result in better parallel computing performance due to threshold effects and computation/memory overhead issues.
 
 Performance/scalability tests:
 
