@@ -34,7 +34,7 @@ Code profiling can be used to identify bottlenecks in R code that could benefit 
 Below are serial computation times of the main function `sbh()` (`parallel = FALSE`), for a mid-size synthetic dataset, similarly to the one used in the simulation design used in the Wiki [[Examples | 4) Examples]], with variable pre-selection (`vs = TRUE`), without replications (`B = 1`) or computation of permutation _p_-values (`pv = FALSE`).
 
 Modeling survival response in a synthetic dataset:
-Constant _n_ = 300
+Constant _n_ = 200
 Constant _p_ = 100
 Constant `B = 1`
 
@@ -44,7 +44,7 @@ Constant `B = 1`
    seed <- 12345
    set.seed(seed)
 
-   n <- 300
+   n <- 200
    p <- 100
    X <- matrix(data=mvrnorm(n=n, mu=rep(0, p), Sigma=diag(1, p)),
                nrow=n, ncol=p, byrow=FALSE,
@@ -103,10 +103,10 @@ The command `utils::Rprof()` is used to control R code profiling (including comp
    Rprof(filename=paste(getwd(),"/Rprof.out",sep=""), append=F, interval=0.01)
    sbh(X = X, y = y, delta = delta,
        B = 1, K = 5, 
-       vs = TRUE, cv = TRUE, 
+       vs = TRUE, cv = TRUE, pv = FALSE,
        cvtype = "combined", vstype = "ppl", 
        vsarg = vsarg, cvarg = cvarg,
-       parallel = FALSE, conf = NULL, 
+       parallel.rep = FALSE, conf = NULL, 
        probval = 0.5, timeval = NULL,
        verbose = FALSE, seed = seed)
    Rprof(NULL)
@@ -118,329 +118,321 @@ Results are broken down by total CPU times of internal subroutines, including R 
 
 ```
 ##                           total.time total.pct self.time self.pct
-## ".Fortran"                     67.61     74.72     67.61    74.72
-## "as.character"                  3.94      4.35      3.94     4.35
-## "unique"                        1.70      1.88      0.61     0.67
-## "model.response"                0.89      0.98      0.59     0.65
-## "match.arg"                     1.72      1.90      0.57     0.63
-## "model.extract"                 1.60      1.77      0.57     0.63
-## "order"                         2.26      2.50      0.55     0.61
-## "eval"                         90.47     99.98      0.51     0.56
-## "unique.default"                0.86      0.95      0.51     0.56
-## "NextMethod"                    0.50      0.55      0.50     0.55
-## "factor"                        5.85      6.46      0.47     0.52
-## "model.frame.default"           4.13      4.56      0.37     0.41
-## "length"                        0.35      0.39      0.35     0.39
-## "strata"                        5.38      5.95      0.30     0.33
-## "survival::survdiff"           17.52     19.36      0.28     0.31
-## "lapply"                        1.26      1.39      0.28     0.31
-## "attr.all.equal"                1.10      1.22      0.27     0.30
-## "[.data.frame"                  0.86      0.95      0.26     0.29
-## "survival::Surv"                0.57      0.63      0.26     0.29
-## "[.Surv"                        0.71      0.78      0.25     0.28
-## "c"                             0.24      0.27      0.24     0.27
-## "%in%"                          0.49      0.54      0.23     0.25
-## "levels"                        0.26      0.29      0.23     0.25
-## ".External"                     0.23      0.25      0.23     0.25
-## "FUN"                           2.16      2.39      0.22     0.24
-## "apply"                         1.42      1.57      0.22     0.24
-## "table"                         0.61      0.67      0.21     0.23
-## "ifelse"                        0.21      0.23      0.21     0.23
-## "na.omit"                       1.30      1.44      0.20     0.22
-## "sort.int"                      1.15      1.27      0.20     0.22
-## "formals"                       0.42      0.46      0.20     0.22
-## "as.list"                       0.24      0.27      0.20     0.22
-## "paste"                         1.14      1.26      0.19     0.21
-## "deparse"                       0.58      0.64      0.19     0.21
-## "prsp"                         21.93     24.23      0.18     0.20
-## "unlist"                        0.45      0.50      0.18     0.20
-## "dim"                           0.30      0.33      0.18     0.20
-## "survdiff.fit"                  4.54      5.02      0.17     0.19
-## "sys.function"                  0.31      0.34      0.17     0.19
-## "is.factor"                     0.17      0.19      0.17     0.19
-## "all.equal"                     1.99      2.20      0.16     0.18
-## "vapply"                        0.57      0.63      0.16     0.18
-## "getExportedValue"              0.30      0.33      0.16     0.18
-## "mean"                          0.20      0.22      0.16     0.18
-## "stats::model.frame"            4.28      4.73      0.15     0.17
-## "sort"                          1.56      1.72      0.15     0.17
-## "is.na"                         0.23      0.25      0.15     0.17
-## "sys.parent"                    0.15      0.17      0.15     0.17
-## ".deparseOpts"                  0.28      0.31      0.13     0.14
-## "anyDuplicated"                 0.18      0.20      0.13     0.14
-## "paste0"                        0.51      0.56      0.12     0.13
-## "mode"                          0.48      0.53      0.12     0.13
-## "as.single"                     0.26      0.29      0.12     0.13
-## "pmax"                          0.25      0.28      0.12     0.13
-## "all.equal.numeric"             1.83      2.02      0.11     0.12
-## "sort.list"                     0.90      0.99      0.11     0.12
-## "sys.call"                      0.12      0.13      0.11     0.12
-## "any"                           0.11      0.12      0.11     0.12
-## "sapply"                        1.47      1.62      0.10     0.11
-## "quantile.default"              0.88      0.97      0.10     0.11
-## "[[.data.frame"                 0.30      0.33      0.10     0.11
-## "match.call"                    0.28      0.31      0.10     0.11
-## "prettyNum"                     0.12      0.13      0.10     0.11
-## "diff.default"                  0.10      0.11      0.10     0.11
-## "is.matrix"                     0.10      0.11      0.10     0.11
-## "format.default"                0.31      0.34      0.09     0.10
-## "coxnet.deviance"               0.21      0.23      0.09     0.10
-## "diff"                          0.19      0.21      0.09     0.10
-## "pmatch"                        0.12      0.13      0.09     0.10
-## "structure"                     0.12      0.13      0.09     0.10
-## "attr"                          0.09      0.10      0.09     0.10
-## "formatC"                       0.37      0.41      0.08     0.09
-## "solve"                         0.14      0.15      0.08     0.09
-## "match.fun"                     0.13      0.14      0.08     0.09
-## "names"                         0.08      0.09      0.08     0.09
-## "["                             1.49      1.65      0.07     0.08
-## ".External2"                    1.37      1.51      0.07     0.08
-## "format"                        0.38      0.42      0.07     0.08
-## "terms.formula"                 0.30      0.33      0.07     0.08
-## "$"                             0.07      0.08      0.07     0.08
-## "as.numeric"                    0.07      0.08      0.07     0.08
-## "dimnames"                      0.07      0.08      0.07     0.08
-## "matrix"                        0.07      0.08      0.07     0.08
-## "sum"                           0.07      0.08      0.07     0.08
-## "simplify2array"                0.37      0.41      0.06     0.07
-## "stopifnot"                     0.14      0.15      0.06     0.07
-## "<Anonymous>"                   0.10      0.11      0.06     0.07
-## "=="                            0.06      0.07      0.06     0.07
-## "isNamespace"                   0.06      0.07      0.06     0.07
-## "all.equal.list"                0.44      0.49      0.05     0.06
-## "terms"                         0.35      0.39      0.05     0.06
-## "nrow"                          0.24      0.27      0.05     0.06
-## "all.equal.character"           0.15      0.17      0.05     0.06
-## "makepredictcall.default"       0.15      0.17      0.05     0.06
-## "dim.data.frame"                0.12      0.13      0.05     0.06
-## "data.class"                    0.08      0.09      0.05     0.06
-## "t"                             0.08      0.09      0.05     0.06
-## "all"                           0.05      0.06      0.05     0.06
-## "anyDuplicated.default"         0.05      0.06      0.05     0.06
-## "as.integer"                    0.05      0.06      0.05     0.06
-## "getOption"                     0.05      0.06      0.05     0.06
-## "is.function"                   0.05      0.06      0.05     0.06
-## "is.numeric"                    0.05      0.06      0.05     0.06
-## "cv.comb.box"                  22.25     24.59      0.04     0.04
-## "updatecut"                     3.50      3.87      0.04     0.04
-## "na.omit.data.frame"            1.10      1.22      0.04     0.04
-## "[["                            0.34      0.38      0.04     0.04
-## "makepredictcall"               0.19      0.21      0.04     0.04
-## "as.matrix"                     0.12      0.13      0.04     0.04
-## "findCenvVar"                   0.09      0.10      0.04     0.04
-## "force"                         0.08      0.09      0.04     0.04
-## "is.data.frame"                 0.08      0.09      0.04     0.04
-## "dimnames<-"                    0.04      0.04      0.04     0.04
-## "double"                        0.04      0.04      0.04     0.04
-## "is.ordered"                    0.04      0.04      0.04     0.04
-## "parent.frame"                  0.04      0.04      0.04     0.04
-## "unclass"                       0.04      0.04      0.04     0.04
-## "::"                            0.34      0.38      0.03     0.03
-## "as.vector"                     0.14      0.15      0.03     0.03
-## "logical"                       0.11      0.12      0.03     0.03
-## "asNamespace"                   0.10      0.11      0.03     0.03
-## "ncol"                          0.10      0.11      0.03     0.03
-## "exists"                        0.04      0.04      0.03     0.03
-## ".C"                            0.03      0.03      0.03     0.03
-## ".getNamespaceInfo"             0.03      0.03      0.03     0.03
-## ".row_names_info"               0.03      0.03      0.03     0.03
-## "as.list.default"               0.03      0.03      0.03     0.03
-## "lengths"                       0.03      0.03      0.03     0.03
-## "t.default"                     0.03      0.03      0.03     0.03
-## "as.factor"                     2.34      2.59      0.02     0.02
-## "sort.default"                  1.17      1.29      0.02     0.02
-## "as.single.default"             0.14      0.15      0.02     0.02
-## "list.names"                    0.12      0.13      0.02     0.02
-## "rowSums"                       0.08      0.09      0.02     0.02
-## "is"                            0.06      0.07      0.02     0.02
-## "solve.default"                 0.06      0.07      0.02     0.02
-## "array"                         0.02      0.02      0.02     0.02
-## "attributes"                    0.02      0.02      0.02     0.02
-## "cb$putcode"                    0.02      0.02      0.02     0.02
-## "cbind"                         0.02      0.02      0.02     0.02
-## "grep"                          0.02      0.02      0.02     0.02
-## "is.list"                       0.02      0.02      0.02     0.02
-## "strsplit"                      0.02      0.02      0.02     0.02
-## "cv.ppl"                       68.08     75.23      0.01     0.01
-## "isTRUE"                        2.00      2.21      0.01     0.01
-## "all.equal.default"             0.11      0.12      0.01     0.01
-## "is.na.Surv"                    0.11      0.12      0.01     0.01
-## "all.equal.raw"                 0.10      0.11      0.01     0.01
-## "cb$putconst"                   0.10      0.11      0.01     0.01
-## "getInlineInfo"                 0.08      0.09      0.01     0.01
-## "nlevels"                       0.08      0.09      0.01     0.01
-## "cmpSym"                        0.07      0.08      0.01     0.01
-## "is.empty"                      0.07      0.08      0.01     0.01
-## ".nextMethod"                   0.06      0.07      0.01     0.01
-## "constantFold"                  0.04      0.04      0.01     0.01
-## "mean.default"                  0.04      0.04      0.01     0.01
-## "levels.default"                0.03      0.03      0.01     0.01
-## "addCenvFrame"                  0.02      0.02      0.01     0.01
-## "model.matrix"                  0.02      0.02      0.01     0.01
-## "NROW"                          0.02      0.02      0.01     0.01
-## "var"                           0.02      0.02      0.01     0.01
-## "!"                             0.01      0.01      0.01     0.01
-## "$<-"                           0.01      0.01      0.01     0.01
-## ".getClassesFromCache"          0.01      0.01      0.01     0.01
-## ".identC"                       0.01      0.01      0.01     0.01
-## ".requirePackage"               0.01      0.01      0.01     0.01
-## ".subset2"                      0.01      0.01      0.01     0.01
-## "<"                             0.01      0.01      0.01     0.01
-## "addCenvVars"                   0.01      0.01      0.01     0.01
-## "anyNA"                         0.01      0.01      0.01     0.01
-## "aperm.default"                 0.01      0.01      0.01     0.01
-## "as.environment"                0.01      0.01      0.01     0.01
-## "as.formula"                    0.01      0.01      0.01     0.01
-## "as.list.data.frame"            0.01      0.01      0.01     0.01
-## "as.logical"                    0.01      0.01      0.01     0.01
-## "as.matrix.default"             0.01      0.01      0.01     0.01
-## "body"                          0.01      0.01      0.01     0.01
-## "btree"                         0.01      0.01      0.01     0.01
-## "cb$makelabel"                  0.01      0.01      0.01     0.01
-## "cb$restorecurloc"              0.01      0.01      0.01     0.01
-## "cb$setcurexpr"                 0.01      0.01      0.01     0.01
-## "character"                     0.01      0.01      0.01     0.01
-## "environment"                   0.01      0.01      0.01     0.01
-## "findLocVar"                    0.01      0.01      0.01     0.01
-## "get0"                          0.01      0.01      0.01     0.01
-## "getNamespace"                  0.01      0.01      0.01     0.01
-## "is.atomic"                     0.01      0.01      0.01     0.01
-## "is.call"                       0.01      0.01      0.01     0.01
-## "is.expression"                 0.01      0.01      0.01     0.01
-## "is.pairlist"                   0.01      0.01      0.01     0.01
-## "lambda.interp"                 0.01      0.01      0.01     0.01
-## "lazyLoadDBfetch"               0.01      0.01      0.01     0.01
-## "list"                          0.01      0.01      0.01     0.01
-## "log10"                         0.01      0.01      0.01     0.01
-## "make.argContext"               0.01      0.01      0.01     0.01
-## "mayCallBrowserList"            0.01      0.01      0.01     0.01
-## "min"                           0.01      0.01      0.01     0.01
-## "nargs"                         0.01      0.01      0.01     0.01
-## "new.env"                       0.01      0.01      0.01     0.01
-## "oldClass"                      0.01      0.01      0.01     0.01
-## "prod"                          0.01      0.01      0.01     0.01
-## "stdin"                         0.01      0.01      0.01     0.01
-## "subCsp_cols"                   0.01      0.01      0.01     0.01
-## "which"                         0.01      0.01      0.01     0.01
-## "block_exec"                   90.49    100.00      0.00     0.00
-## "call_block"                   90.49    100.00      0.00     0.00
-## "evaluate"                     90.49    100.00      0.00     0.00
-## "evaluate_call"                90.49    100.00      0.00     0.00
-## "in_dir"                       90.49    100.00      0.00     0.00
-## "knitr::knit"                  90.49    100.00      0.00     0.00
-## "process_file"                 90.49    100.00      0.00     0.00
-## "process_group"                90.49    100.00      0.00     0.00
-## "process_group.block"          90.49    100.00      0.00     0.00
-## "rmarkdown::render"            90.49    100.00      0.00     0.00
-## "withCallingHandlers"          90.49    100.00      0.00     0.00
-## "handle"                       90.48     99.99      0.00     0.00
-## "withVisible"                  90.48     99.99      0.00     0.00
-## "sbh"                          90.47     99.98      0.00     0.00
-## "timing_fn"                    90.47     99.98      0.00     0.00
-## "cv.presel"                    68.08     75.23      0.00     0.00
-## "cv.type.presel"               68.08     75.23      0.00     0.00
-## "coxnet"                       67.60     74.70      0.00     0.00
-## "glmnet::cv.glmnet"            64.34     71.10      0.00     0.00
-## "glmnet"                       63.95     70.67      0.00     0.00
-## "cv.box"                       22.25     24.59      0.00     0.00
-## "cv.type.box"                  22.25     24.59      0.00     0.00
-## "cv.comb.peel"                 21.94     24.25      0.00     0.00
-## "glmnet::glmnet"                3.70      4.09      0.00     0.00
-## "format_perc"                   0.41      0.45      0.00     0.00
-## "cmpfun"                        0.37      0.41      0.00     0.00
-## "compiler:::tryCmpfun"          0.37      0.41      0.00     0.00
-## "doTryCatch"                    0.37      0.41      0.00     0.00
-## "tryCatch"                      0.37      0.41      0.00     0.00
-## "tryCatchList"                  0.37      0.41      0.00     0.00
-## "tryCatchOne"                   0.37      0.41      0.00     0.00
-## "cv.coxnet"                     0.32      0.35      0.00     0.00
-## "do.call"                       0.32      0.35      0.00     0.00
-## "genCode"                       0.28      0.31      0.00     0.00
-## "cmp"                           0.27      0.30      0.00     0.00
-## "cmpCall"                       0.27      0.30      0.00     0.00
-## "h"                             0.27      0.30      0.00     0.00
-## "tryInline"                     0.27      0.30      0.00     0.00
-## "cmpSymbolAssign"               0.17      0.19      0.00     0.00
-## "predict"                       0.13      0.14      0.00     0.00
-## "predict.coxnet"                0.13      0.14      0.00     0.00
-## "lapply.array"                  0.12      0.13      0.00     0.00
-## "cmpCallArgs"                   0.10      0.11      0.00     0.00
-## "cmpCallSymFun"                 0.10      0.11      0.00     0.00
-## "funEnv"                        0.10      0.11      0.00     0.00
-## "make.functionContext"          0.10      0.11      0.00     0.00
-## "callNextMethod"                0.08      0.09      0.00     0.00
-## "initialize"                    0.08      0.09      0.00     0.00
-## "new"                           0.08      0.09      0.00     0.00
-## "findLocalsList"                0.07      0.08      0.00     0.00
-## "findLocalsList1"               0.07      0.08      0.00     0.00
-## "list2array"                    0.07      0.08      0.00     0.00
-## "survfit.formula"               0.07      0.08      0.00     0.00
-## "survival::survfit"             0.07      0.08      0.00     0.00
-## "cmpBuiltinArgs"                0.06      0.07      0.00     0.00
-## "cmpSubsetDispatch"             0.06      0.07      0.00     0.00
-## "survfitKM"                     0.06      0.07      0.00     0.00
-## "survival::coxph"               0.06      0.07      0.00     0.00
-## "cmpForBody"                    0.05      0.06      0.00     0.00
-## "Diagonal"                      0.05      0.06      0.00     0.00
-## "getcoef"                       0.05      0.06      0.00     0.00
-## "anyStrings"                    0.04      0.04      0.00     0.00
-## "as"                            0.04      0.04      0.00     0.00
-## "cmpPrim2"                      0.04      0.04      0.00     0.00
-## "cmpWhileBody"                  0.04      0.04      0.00     0.00
-## "rownames"                      0.04      0.04      0.00     0.00
-## "tapply"                        0.04      0.04      0.00     0.00
-## "validityMethod"                0.04      0.04      0.00     0.00
-## "validObject"                   0.04      0.04      0.00     0.00
-## "constantFoldCall"              0.03      0.03      0.00     0.00
-## "cv.folds"                      0.03      0.03      0.00     0.00
-## "findVar"                       0.03      0.03      0.00     0.00
-## "getFoldFun"                    0.03      0.03      0.00     0.00
-## "isBaseVar"                     0.03      0.03      0.00     0.00
-## "nonzeroCoef"                   0.03      0.03      0.00     0.00
-## ".asCoerceMethod"               0.02      0.02      0.00     0.00
-## ">"                             0.02      0.02      0.00     0.00
-## "cmpComplexAssign"              0.02      0.02      0.00     0.00
-## "coef"                          0.02      0.02      0.00     0.00
-## "coef.glmnet"                   0.02      0.02      0.00     0.00
-## "drop0"                         0.02      0.02      0.00     0.00
-## "extends"                       0.02      0.02      0.00     0.00
-## "fitter"                        0.02      0.02      0.00     0.00
-## "is.ddsym"                      0.02      0.02      0.00     0.00
-## "loadMethod"                    0.02      0.02      0.00     0.00
-## "sd"                            0.02      0.02      0.00     0.00
-## ".Arith.Csparse"                0.01      0.01      0.00     0.00
-## ".classEnv"                     0.01      0.01      0.00     0.00
-## ".findInheritedMethods"         0.01      0.01      0.00     0.00
-## ".findMethodInTable"            0.01      0.01      0.00     0.00
-## ".getBestMethods"               0.01      0.01      0.00     0.00
-## ".getXlevels"                   0.01      0.01      0.00     0.00
-## ".quickCoerceSelect"            0.01      0.01      0.00     0.00
-## "+"                             0.01      0.01      0.00     0.00
-## "aperm"                         0.01      0.01      0.00     0.00
-## "cbindlist"                     0.01      0.01      0.00     0.00
-## "cmpConst"                      0.01      0.01      0.00     0.00
-## "cmpDispatch"                   0.01      0.01      0.00     0.00
-## "cmpPrim1"                      0.01      0.01      0.00     0.00
-## "dev.cur"                       0.01      0.01      0.00     0.00
-## "docount"                       0.01      0.01      0.00     0.00
-## "findHomeNS"                    0.01      0.01      0.00     0.00
-## "fun"                           0.01      0.01      0.00     0.00
-## "get"                           0.01      0.01      0.00     0.00
-## "getClassDef"                   0.01      0.01      0.00     0.00
-## "getInlineHandler"              0.01      0.01      0.00     0.00
-## "handle_output"                 0.01      0.01      0.00     0.00
-## "Hmisc::rcorr.cens"             0.01      0.01      0.00     0.00
-## "knit_print"                    0.01      0.01      0.00     0.00
-## "make.codeBuf"                  0.01      0.01      0.00     0.00
-## "mayCallBrowser"                0.01      0.01      0.00     0.00
-## "model.matrix.default"          0.01      0.01      0.00     0.00
-## "need_screenshot"               0.01      0.01      0.00     0.00
-## "non0ind"                       0.01      0.01      0.00     0.00
-## "nsName"                        0.01      0.01      0.00     0.00
-## "parse"                         0.01      0.01      0.00     0.00
-## "survConcordance.fit"           0.01      0.01      0.00     0.00
-## "utils::removeSource"           0.01      0.01      0.00     0.00
-## "value_fun"                     0.01      0.01      0.00     0.00
+## ".Fortran"                     29.86     70.42     29.86    70.42
+## "as.character"                  1.70      4.01      1.70     4.01
+## "unique"                        1.08      2.55      0.48     1.13
+## "order"                         1.40      3.30      0.33     0.78
+## "match.arg"                     0.97      2.29      0.33     0.78
+## "unique.default"                0.45      1.06      0.31     0.73
+## "eval"                         42.38     99.95      0.30     0.71
+## "model.response"                0.36      0.85      0.30     0.71
+## "model.extract"                 0.66      1.56      0.23     0.54
+## "%in%"                          0.44      1.04      0.23     0.54
+## "factor"                        2.81      6.63      0.21     0.50
+## "lapply"                        0.82      1.93      0.21     0.50
+## "NextMethod"                    0.21      0.50      0.21     0.50
+## "survival::survdiff"            9.18     21.65      0.20     0.47
+## "vapply"                        0.53      1.25      0.19     0.45
+## "ifelse"                        0.19      0.45      0.19     0.45
+## "model.frame.default"           2.62      6.18      0.18     0.42
+## "survival::Surv"                0.44      1.04      0.18     0.42
+## "as.list"                       0.25      0.59      0.18     0.42
+## "[.data.frame"                  0.50      1.18      0.17     0.40
+## "length"                        0.17      0.40      0.17     0.40
+## "dim"                           0.21      0.50      0.16     0.38
+## "all.equal"                     1.13      2.67      0.14     0.33
+## "FUN"                           1.43      3.37      0.13     0.31
+## "unlist"                        0.35      0.83      0.13     0.31
+## "formals"                       0.24      0.57      0.13     0.31
+## "deparse"                       0.36      0.85      0.12     0.28
+## "match.fun"                     0.14      0.33      0.12     0.28
+## "c"                             0.12      0.28      0.12     0.28
+## "is.factor"                     0.12      0.28      0.12     0.28
+## "survdiff.fit"                  2.21      5.21      0.11     0.26
+## "paste0"                        0.38      0.90      0.11     0.26
+## "sys.function"                  0.15      0.35      0.11     0.26
+## "structure"                     0.13      0.31      0.11     0.26
+## "prsp"                         11.70     27.59      0.10     0.24
+## "["                             0.83      1.96      0.10     0.24
+## "[.Surv"                        0.29      0.68      0.10     0.24
+## "pmax"                          0.18      0.42      0.10     0.24
+## "sort"                          0.95      2.24      0.09     0.21
+## "mode"                          0.36      0.85      0.09     0.21
+## "is.na"                         0.22      0.52      0.09     0.21
+## "match.call"                    0.15      0.35      0.09     0.21
+## "strata"                        2.68      6.32      0.08     0.19
+## "sort.int"                      0.62      1.46      0.08     0.19
+## "[["                            0.22      0.52      0.08     0.19
+## "makepredictcall"               0.15      0.35      0.08     0.19
+## "mean"                          0.14      0.33      0.08     0.19
+## "diff.default"                  0.08      0.19      0.08     0.19
+## "table"                         0.35      0.83      0.07     0.17
+## ".deparseOpts"                  0.15      0.35      0.07     0.17
+## "levels"                        0.10      0.24      0.07     0.17
+## "stats::model.frame"            2.68      6.32      0.06     0.14
+## "attr.all.equal"                0.59      1.39      0.06     0.14
+## "as.vector"                     0.14      0.33      0.06     0.14
+## "as.matrix"                     0.11      0.26      0.06     0.14
+## "pmatch"                        0.09      0.21      0.06     0.14
+## "findCenvVar"                   0.07      0.17      0.06     0.14
+## "rowSums"                       0.07      0.17      0.06     0.14
+## "$"                             0.06      0.14      0.06     0.14
+## ".External"                     0.06      0.14      0.06     0.14
+## "is.matrix"                     0.06      0.14      0.06     0.14
+## "quantile.default"              0.61      1.44      0.05     0.12
+## "format"                        0.18      0.42      0.05     0.12
+## "getExportedValue"              0.15      0.35      0.05     0.12
+## "[[.data.frame"                 0.14      0.33      0.05     0.12
+## "makepredictcall.default"       0.07      0.17      0.05     0.12
+## "mean.default"                  0.06      0.14      0.05     0.12
+## "as.list.default"               0.05      0.12      0.05     0.12
+## "is.ordered"                    0.05      0.12      0.05     0.12
+## "prettyNum"                     0.05      0.12      0.05     0.12
+## "all.equal.numeric"             0.95      2.24      0.04     0.09
+## "apply"                         0.82      1.93      0.04     0.09
+## "na.omit"                       0.77      1.82      0.04     0.09
+## "paste"                         0.58      1.37      0.04     0.09
+## "sort.list"                     0.53      1.25      0.04     0.09
+## "as.single"                     0.17      0.40      0.04     0.09
+## "cb$putcode"                    0.05      0.12      0.04     0.09
+## "<Anonymous>"                   0.04      0.09      0.04     0.09
+## "all"                           0.04      0.09      0.04     0.09
+## "getOption"                     0.04      0.09      0.04     0.09
+## "names"                         0.04      0.09      0.04     0.09
+## "sys.parent"                    0.04      0.09      0.04     0.09
+## "sapply"                        0.85      2.00      0.03     0.07
+## ".External2"                    0.80      1.89      0.03     0.07
+## "na.omit.data.frame"            0.73      1.72      0.03     0.07
+## "sort.default"                  0.65      1.53      0.03     0.07
+## "simplify2array"                0.23      0.54      0.03     0.07
+## "all.equal.list"                0.20      0.47      0.03     0.07
+## "format.default"                0.13      0.31      0.03     0.07
+## "diff"                          0.11      0.26      0.03     0.07
+## "all.equal.raw"                 0.06      0.14      0.03     0.07
+## "data.class"                    0.05      0.12      0.03     0.07
+## "tabulate"                      0.04      0.09      0.03     0.07
+## "=="                            0.03      0.07      0.03     0.07
+## "any"                           0.03      0.07      0.03     0.07
+## "as.numeric"                    0.03      0.07      0.03     0.07
+## "getNamespace"                  0.03      0.07      0.03     0.07
+## "is.data.frame"                 0.03      0.07      0.03     0.07
+## "lazyLoadDBfetch"               0.03      0.07      0.03     0.07
+## "parent.frame"                  0.03      0.07      0.03     0.07
+## "t.default"                     0.03      0.07      0.03     0.07
+## "isTRUE"                        1.15      2.71      0.02     0.05
+## "format_perc"                   0.33      0.78      0.02     0.05
+## "formatC"                       0.25      0.59      0.02     0.05
+## "::"                            0.17      0.40      0.02     0.05
+## "is.na.Surv"                    0.13      0.31      0.02     0.05
+## "list.names"                    0.12      0.28      0.02     0.05
+## "solve"                         0.12      0.28      0.02     0.05
+## "solve.default"                 0.10      0.24      0.02     0.05
+## "terms.formula"                 0.09      0.21      0.02     0.05
+## "array"                         0.06      0.14      0.02     0.05
+## "asNamespace"                   0.06      0.14      0.02     0.05
+## "force"                         0.06      0.14      0.02     0.05
+## "anyDuplicated"                 0.04      0.09      0.02     0.05
+## "Cspdiagprod"                   0.03      0.07      0.02     0.05
+## "dimnames<-"                    0.03      0.07      0.02     0.05
+## "levels.default"                0.03      0.07      0.02     0.05
+## ".C"                            0.02      0.05      0.02     0.05
+## ".getNamespaceInfo"             0.02      0.05      0.02     0.05
+## "anyDuplicated.default"         0.02      0.05      0.02     0.05
+## "baseenv"                       0.02      0.05      0.02     0.05
+## "cbind"                         0.02      0.05      0.02     0.05
+## "dimnames"                      0.02      0.05      0.02     0.05
+## "environment"                   0.02      0.05      0.02     0.05
+## "is.numeric"                    0.02      0.05      0.02     0.05
+## "list"                          0.02      0.05      0.02     0.05
+## "seq.default"                   0.02      0.05      0.02     0.05
+## "sys.call"                      0.02      0.05      0.02     0.05
+## "cmpCall"                       0.35      0.83      0.01     0.02
+## "h"                             0.35      0.83      0.01     0.02
+## "cb$putconst"                   0.19      0.45      0.01     0.02
+## "constantFold"                  0.14      0.33      0.01     0.02
+## "as.single.default"             0.13      0.31      0.01     0.02
+## "nrow"                          0.13      0.31      0.01     0.02
+## "predict"                       0.13      0.31      0.01     0.02
+## "constantFoldCall"              0.12      0.28      0.01     0.02
+## "getcoef"                       0.10      0.24      0.01     0.02
+## "terms"                         0.10      0.24      0.01     0.02
+## "getInlineInfo"                 0.09      0.21      0.01     0.02
+## "all.equal.default"             0.07      0.17      0.01     0.02
+## "callNextMethod"                0.05      0.12      0.01     0.02
+## "t"                             0.05      0.12      0.01     0.02
+## "all.equal.character"           0.04      0.09      0.01     0.02
+## "stopifnot"                     0.04      0.09      0.01     0.02
+## "rownames"                      0.03      0.07      0.01     0.02
+## ".quickCoerceSelect"            0.02      0.05      0.01     0.02
+## "aperm"                         0.02      0.05      0.01     0.02
+## "as.list.data.frame"            0.02      0.05      0.01     0.02
+## "as.matrix.default"             0.02      0.05      0.01     0.02
+## "getClassDef"                   0.02      0.05      0.01     0.02
+## "$<-"                           0.01      0.02      0.01     0.02
+## ".findMethodInTable"            0.01      0.02      0.01     0.02
+## ".getClassesFromCache"          0.01      0.02      0.01     0.02
+## ".row_names_info"               0.01      0.02      0.01     0.02
+## ">="                            0.01      0.02      0.01     0.02
+## "anyNA"                         0.01      0.02      0.01     0.02
+## "aperm.default"                 0.01      0.02      0.01     0.02
+## "as.integer"                    0.01      0.02      0.01     0.02
+## "attr"                          0.01      0.02      0.01     0.02
+## "cb$code"                       0.01      0.02      0.01     0.02
+## "cb$patchlabels"                0.01      0.02      0.01     0.02
+## "character"                     0.01      0.02      0.01     0.02
+## "constantFoldSym"               0.01      0.02      0.01     0.02
+## "double"                        0.01      0.02      0.01     0.02
+## "exists"                        0.01      0.02      0.01     0.02
+## "fitter"                        0.01      0.02      0.01     0.02
+## "frameTypes"                    0.01      0.02      0.01     0.02
+## "get"                           0.01      0.02      0.01     0.02
+## "get0"                          0.01      0.02      0.01     0.02
+## "handle_output"                 0.01      0.02      0.01     0.02
+## "is.expression"                 0.01      0.02      0.01     0.02
+## "is.finite"                     0.01      0.02      0.01     0.02
+## "is.function"                   0.01      0.02      0.01     0.02
+## "isBaseNamespace"               0.01      0.02      0.01     0.02
+## "isNamespace"                   0.01      0.02      0.01     0.02
+## "possibleExtends"               0.01      0.02      0.01     0.02
+## "prod"                          0.01      0.02      0.01     0.02
+## "putconst"                      0.01      0.02      0.01     0.02
+## "rev"                           0.01      0.02      0.01     0.02
+## "storage.mode"                  0.01      0.02      0.01     0.02
+## "sum"                           0.01      0.02      0.01     0.02
+## "unclass"                       0.01      0.02      0.01     0.02
+## "block_exec"                   42.40    100.00      0.00     0.00
+## "call_block"                   42.40    100.00      0.00     0.00
+## "evaluate"                     42.40    100.00      0.00     0.00
+## "evaluate_call"                42.40    100.00      0.00     0.00
+## "in_dir"                       42.40    100.00      0.00     0.00
+## "knitr::knit"                  42.40    100.00      0.00     0.00
+## "process_file"                 42.40    100.00      0.00     0.00
+## "process_group"                42.40    100.00      0.00     0.00
+## "process_group.block"          42.40    100.00      0.00     0.00
+## "rmarkdown::render"            42.40    100.00      0.00     0.00
+## "withCallingHandlers"          42.40    100.00      0.00     0.00
+## "handle"                       42.39     99.98      0.00     0.00
+## "withVisible"                  42.39     99.98      0.00     0.00
+## "sbh"                          42.38     99.95      0.00     0.00
+## "timing_fn"                    42.38     99.95      0.00     0.00
+## "cv.ppl"                       30.32     71.51      0.00     0.00
+## "cv.presel"                    30.32     71.51      0.00     0.00
+## "cv.type.presel"               30.32     71.51      0.00     0.00
+## "coxnet"                       29.88     70.47      0.00     0.00
+## "glmnet::cv.glmnet"            23.96     56.51      0.00     0.00
+## "glmnet"                       23.61     55.68      0.00     0.00
+## "cv.box"                       11.95     28.18      0.00     0.00
+## "cv.comb.box"                  11.95     28.18      0.00     0.00
+## "cv.type.box"                  11.95     28.18      0.00     0.00
+## "cv.comb.peel"                 11.72     27.64      0.00     0.00
+## "glmnet::glmnet"                6.34     14.95      0.00     0.00
+## "updatecut"                     2.11      4.98      0.00     0.00
+## "as.factor"                     1.09      2.57      0.00     0.00
+## "cmpfun"                        0.46      1.08      0.00     0.00
+## "compiler:::tryCmpfun"          0.46      1.08      0.00     0.00
+## "doTryCatch"                    0.46      1.08      0.00     0.00
+## "tryCatch"                      0.46      1.08      0.00     0.00
+## "tryCatchList"                  0.46      1.08      0.00     0.00
+## "tryCatchOne"                   0.46      1.08      0.00     0.00
+## "genCode"                       0.36      0.85      0.00     0.00
+## "cmp"                           0.35      0.83      0.00     0.00
+## "tryInline"                     0.35      0.83      0.00     0.00
+## "cmpSymbolAssign"               0.27      0.64      0.00     0.00
+## "cv.coxnet"                     0.22      0.52      0.00     0.00
+## "do.call"                       0.22      0.52      0.00     0.00
+## "cmpCallArgs"                   0.18      0.42      0.00     0.00
+## "cmpCallSymFun"                 0.18      0.42      0.00     0.00
+## "coxnet.deviance"               0.12      0.28      0.00     0.00
+## "findLocalsList"                0.11      0.26      0.00     0.00
+## "funEnv"                        0.11      0.26      0.00     0.00
+## "make.functionContext"          0.11      0.26      0.00     0.00
+## "predict.coxnet"                0.11      0.26      0.00     0.00
+## "findLocalsList1"               0.10      0.24      0.00     0.00
+## "getFoldFun"                    0.10      0.24      0.00     0.00
+## "lapply.array"                  0.09      0.21      0.00     0.00
+## "new"                           0.07      0.17      0.00     0.00
+## "initialize"                    0.06      0.14      0.00     0.00
+## "list2array"                    0.06      0.14      0.00     0.00
+## "dim.data.frame"                0.05      0.12      0.00     0.00
+## "logical"                       0.05      0.12      0.00     0.00
+## "cmpBuiltinArgs"                0.04      0.09      0.00     0.00
+## "cmpSym"                        0.04      0.09      0.00     0.00
+## "cmpWhileBody"                  0.04      0.09      0.00     0.00
+## "cv.folds"                      0.04      0.09      0.00     0.00
+## "is"                            0.04      0.09      0.00     0.00
+## "ncol"                          0.04      0.09      0.00     0.00
+## "survfit.formula"               0.04      0.09      0.00     0.00
+## "survival::survfit"             0.04      0.09      0.00     0.00
+## "%*%"                           0.03      0.07      0.00     0.00
+## ".nextMethod"                   0.03      0.07      0.00     0.00
+## "as"                            0.03      0.07      0.00     0.00
+## "cmpComplexAssign"              0.03      0.07      0.00     0.00
+## "cmpForBody"                    0.03      0.07      0.00     0.00
+## "Diagonal"                      0.03      0.07      0.00     0.00
+## "drop0"                         0.03      0.07      0.00     0.00
+## "is.empty"                      0.03      0.07      0.00     0.00
+## "isBaseVar"                     0.03      0.07      0.00     0.00
+## "survival::coxph"               0.03      0.07      0.00     0.00
+## "validObject"                   0.03      0.07      0.00     0.00
+## "anyStrings"                    0.02      0.05      0.00     0.00
+## "cmpBuiltin"                    0.02      0.05      0.00     0.00
+## "cmpDotInternalCall"            0.02      0.05      0.00     0.00
+## "cmpPrim2"                      0.02      0.05      0.00     0.00
+## "cmpSetterCall"                 0.02      0.05      0.00     0.00
+## "codeBufCode"                   0.02      0.05      0.00     0.00
+## "coef"                          0.02      0.05      0.00     0.00
+## "coef.glmnet"                   0.02      0.05      0.00     0.00
+## "Hmisc::rcorr.cens"             0.02      0.05      0.00     0.00
+## "nlevels"                       0.02      0.05      0.00     0.00
+## "sd"                            0.02      0.05      0.00     0.00
+## "seq"                           0.02      0.05      0.00     0.00
+## "survfitKM"                     0.02      0.05      0.00     0.00
+## "validityMethod"                0.02      0.05      0.00     0.00
+## "var"                           0.02      0.05      0.00     0.00
+## ".asCoerceMethod"               0.01      0.02      0.00     0.00
+## ".findNextFromTable"            0.01      0.02      0.00     0.00
+## ".getXlevels"                   0.01      0.02      0.00     0.00
+## "[<-"                           0.01      0.02      0.00     0.00
+## "[<-.data.frame"                0.01      0.02      0.00     0.00
+## ">"                             0.01      0.02      0.00     0.00
+## "addNextMethod"                 0.01      0.02      0.00     0.00
+## "as.name"                       0.01      0.02      0.00     0.00
+## "checkSkipLoopCntxt"            0.01      0.02      0.00     0.00
+## "checkSkipLoopCntxtList"        0.01      0.02      0.00     0.00
+## "cmpConstArg"                   0.01      0.02      0.00     0.00
+## "cmpPrim1"                      0.01      0.02      0.00     0.00
+## "cmpSetterDispatch"             0.01      0.02      0.00     0.00
+## "cmpSubsetDispatch"             0.01      0.02      0.00     0.00
+## "dimnamesGets"                  0.01      0.02      0.00     0.00
+## "eval.parent"                   0.01      0.02      0.00     0.00
+## "extends"                       0.01      0.02      0.00     0.00
+## "Filter"                        0.01      0.02      0.00     0.00
+## "findHomeNS"                    0.01      0.02      0.00     0.00
+## "findVar"                       0.01      0.02      0.00     0.00
+## "fun"                           0.01      0.02      0.00     0.00
+## "getAssignFun"                  0.01      0.02      0.00     0.00
+## "getClass"                      0.01      0.02      0.00     0.00
+## "getSlots"                      0.01      0.02      0.00     0.00
+## "isClassDef"                    0.01      0.02      0.00     0.00
+## "isLoopTopFun"                  0.01      0.02      0.00     0.00
+## "knit_print"                    0.01      0.02      0.00     0.00
+## "lapply.mat"                    0.01      0.02      0.00     0.00
+## "loadMethod"                    0.01      0.02      0.00     0.00
+## "make.nonTailCallContext"       0.01      0.02      0.00     0.00
+## "make.toplevelContext"          0.01      0.02      0.00     0.00
+## "makeCenv"                      0.01      0.02      0.00     0.00
+## "matrix"                        0.01      0.02      0.00     0.00
+## "need_screenshot"               0.01      0.02      0.00     0.00
+## "nonzeroCoef"                   0.01      0.02      0.00     0.00
+## "NROW"                          0.01      0.02      0.00     0.00
+## "nsName"                        0.01      0.02      0.00     0.00
+## "predict.coxph"                 0.01      0.02      0.00     0.00
+## "response.coxnet"               0.01      0.02      0.00     0.00
+## "rowMeans"                      0.01      0.02      0.00     0.00
+## "setDataPart"                   0.01      0.02      0.00     0.00
+## "tapply"                        0.01      0.02      0.00     0.00
+## "trySetterInline"               0.01      0.02      0.00     0.00
+## "value_fun"                     0.01      0.02      0.00     0.00
 ```
 
 Clearly, code profiling reveals that the most expensive computation is from the R subroutine function `cv.presel()` for covariates pre-selection (> 70\%), which is done, in this example, by calling the internal subroutine `cv.glmnet()` dependent of the `glmnet` R package (see documentation of `PRIMsrc` for details and the Wiki [[reference #3 | 5) Publications]])).
@@ -461,9 +453,9 @@ Alternatively, [Hadley Wickham](http://had.co.nz/) wrote the package `lineprof` 
    prof.obj <- lineprof(
       sbh(X = X, y = y, delta = delta,
           B = 1, K = 5, 
-          vs = TRUE, cv = TRUE,
+          vs = TRUE, cv = TRUE, pv = FALSE,
           vstype = "ppl", vsarg = vsarg, cvarg = cvarg,
-          parallel = FALSE, conf = NULL, 
+          parallel.rep = FALSE, conf = NULL, 
           probval = 0.5, timeval = NULL,
           verbose = FALSE, seed = seed), 
       interval=0.01)
@@ -491,25 +483,21 @@ Or, one can print the line profiling, collapsed to two levels deep:
 ## Reducing depth to 2 (from 91)
 ##
 ##    time    alloc  release    dups                              ref
-## 1  0.01    6.503    0.000       0                     character(0)
-## 2  0.14   67.444   65.134   34539 c("sbh", "compiler:::tryCmpfun")
-## 3 69.20  188.094  183.722   84807            c("sbh", "cv.presel")
-## 4  0.01    5.726    0.000    1684                            "sbh"
-## 5 22.88 6920.496 6900.267 4268503               c("sbh", "cv.box")
-## 6  0.10   37.973   35.173   16044         c("sbh", "lapply.array")
-## 7  0.01    4.398    0.000    4660                  c("sbh", "[<-")
-## 8  0.01    5.504    0.000    2455           c("sbh", "lapply.mat")
-## 9  0.02    5.051    0.000    5227              c("sbh", "cv.pval")
+## 1  0.02    6.713    0.000       0                     character(0)
+## 2  0.16   74.848   66.444   35491 c("sbh", "compiler:::tryCmpfun")
+## 3 30.72  184.607  183.295   84177            c("sbh", "cv.presel")
+## 4 11.88 4207.409 4174.259 2560906               c("sbh", "cv.box")
+## 5  0.06   23.187   65.447   12016         c("sbh", "lapply.array")
+## 6  0.01    5.824    0.000    3383           c("sbh", "lapply.mat")
+## 7  0.02    5.072    0.000    5462              c("sbh", "cv.pval")
 ##                        src
 ## 1                         
 ## 2 sbh/compiler:::tryCmpfun
 ## 3 sbh/cv.presel           
-## 4 sbh                     
-## 5 sbh/cv.box              
-## 6 sbh/lapply.array        
-## 7 sbh/[<-                 
-## 8 sbh/lapply.mat          
-## 9 sbh/cv.pval
+## 4 sbh/cv.box              
+## 5 sbh/lapply.array        
+## 6 sbh/lapply.mat          
+## 7 sbh/cv.pval
 ```
 
 
@@ -616,7 +604,7 @@ Performance/scalability tests:
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=FALSE, conf=NULL, verbose = FALSE, seed = seed)
+             parallel.rep = FALSE, conf = NULL, verbose = FALSE, seed = seed)
          )[3]
    }
    #=====================================================
@@ -632,7 +620,7 @@ Performance/scalability tests:
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 16
@@ -644,7 +632,7 @@ Performance/scalability tests:
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 32
@@ -656,7 +644,7 @@ Performance/scalability tests:
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 64
@@ -668,7 +656,7 @@ Performance/scalability tests:
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 128
@@ -680,7 +668,7 @@ Performance/scalability tests:
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
 
@@ -725,7 +713,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=FALSE, conf=NULL, verbose = FALSE, seed = seed)
+             parallel.rep = FALSE, conf = NULL, verbose = FALSE, seed = seed)
          )[3]
    }
    #=====================================================
@@ -741,7 +729,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 16
@@ -753,7 +741,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 32
@@ -765,7 +753,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 64
@@ -777,7 +765,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 128
@@ -788,7 +776,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
    }
 
    #==========================================================================================
@@ -832,7 +820,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=FALSE, conf=NULL, verbose = FALSE, seed = seed)
+             parallel.rep = FALSE, conf = NULL, verbose = FALSE, seed = seed)
          )[3]
    }
    #=====================================================
@@ -848,7 +836,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 16
@@ -860,7 +848,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 32
@@ -872,7 +860,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 64
@@ -884,7 +872,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 128
@@ -896,7 +884,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    #=====================================================
@@ -911,7 +899,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=FALSE, conf=NULL, verbose = FALSE, seed = seed)
+             parallel.rep = FALSE, conf = NULL, verbose = FALSE, seed = seed)
       )[3]
    }
    #=====================================================
@@ -927,7 +915,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 16
@@ -939,7 +927,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 32
@@ -951,7 +939,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 64
@@ -963,7 +951,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
    # C = 128
@@ -975,7 +963,7 @@ Performance/scalability tests:
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
              vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
-             parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
+             parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
 ```
