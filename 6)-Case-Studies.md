@@ -106,6 +106,7 @@ The command `utils::Rprof()` is used to control R code profiling (including comp
        vs = TRUE, cv = TRUE, 
        cvtype = "combined", vstype = "ppl", 
        vsarg = vsarg, cvarg = cvarg,
+       parallel = FALSE, conf = NULL, 
        probval = 0.5, timeval = NULL,
        verbose = FALSE, seed = seed)
    Rprof(NULL)
@@ -462,6 +463,7 @@ Alternatively, [Hadley Wickham](http://had.co.nz/) wrote the package `lineprof` 
           B = 1, K = 5, 
           vs = TRUE, cv = TRUE,
           vstype = "ppl", vsarg = vsarg, cvarg = cvarg,
+          parallel = FALSE, conf = NULL, 
           probval = 0.5, timeval = NULL,
           verbose = FALSE, seed = seed), 
       interval=0.01)
@@ -602,6 +604,10 @@ Performance/scalability tests:
    y <- pmin(tt, tc)                                             # observed failure/event times
    delta <- 1 * (tt <= tc)                                       # observed failure/event indicator
 
+   #=====================================================
+   # Without parallelization
+   # With variable screening
+   #=====================================================
    # C = 1
    comp.B1 <- numeric(length(B.vec))
    for (i in 1 : length(B.vec)) {
@@ -613,6 +619,10 @@ Performance/scalability tests:
              parallel=FALSE, conf=NULL, verbose = FALSE, seed = seed)
          )[3]
    }
+   #=====================================================
+   # With parallelization
+   # With variable screening
+   #=====================================================
    # C = 8
    conf$spec <- 8
    comp.B8 <- numeric(length(B.vec))
@@ -703,6 +713,10 @@ Performance/scalability tests:
      delta[[i]] <- 1 * (tt <= tc)                                  # observed failure/event indicator
    }
 
+   #=====================================================
+   # Without parallelization
+   # With variable screening
+   #=====================================================
    # C = 1
    comp.N1 <- numeric(length(n.vec))
    for (i in 1 : length(n.vec)) {
@@ -714,6 +728,10 @@ Performance/scalability tests:
              parallel=FALSE, conf=NULL, verbose = FALSE, seed = seed)
          )[3]
    }
+   #=====================================================
+   # With parallelization
+   # With variable screening
+   #=====================================================
    # C = 8
    conf$spec <- 8
    comp.N8 <- numeric(length(n.vec))
@@ -802,6 +820,10 @@ Performance/scalability tests:
      delta[[i]] <- 1 * (tt <= tc)                                  # observed failure/event indicator
    }
    
+   #=====================================================
+   # Without parallelization
+   # With variable screening
+   #=====================================================
    # C = 1
    comp.P1T <- numeric(length(p.vec))
    for (i in 1 : length(p.vec)) {
@@ -813,6 +835,10 @@ Performance/scalability tests:
              parallel=FALSE, conf=NULL, verbose = FALSE, seed = seed)
          )[3]
    }
+   #=====================================================
+   # With parallelization
+   # With variable screening
+   #=====================================================
    # C = 8
    conf$spec <- 8
    comp.P8T <- numeric(length(p.vec))
@@ -873,7 +899,10 @@ Performance/scalability tests:
              parallel=TRUE, conf=conf, verbose = FALSE, seed = seed)
          )[3]
    }
-   
+   #=====================================================
+   # Without parallelization
+   # Without variable screening
+   #=====================================================
    # C = 1
    comp.P1F <- numeric(length(p.vec))
    for (i in 1 : length(p.vec)) {
@@ -885,6 +914,10 @@ Performance/scalability tests:
              parallel=FALSE, conf=NULL, verbose = FALSE, seed = seed)
       )[3]
    }
+   #=====================================================
+   # With parallelization
+   # Without variable screening
+   #=====================================================
    # C = 8
    conf$spec <- 8
    comp.P8F <- numeric(length(p.vec))
