@@ -283,7 +283,7 @@ Or, they can be accessed _one-at-a-time_. See examples below:
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Cross-validated pre-selected and used covariates
+   # Cross-validated screened and used covariates
    #=====================================================
    synt1$cvfit$cv.screened
 ```
@@ -946,7 +946,7 @@ Or, they can be accessed _one-at-a-time_. See examples below:
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Cross-validated pre-selected and used covariates
+   # Cross-validated screened and used covariates
    #=====================================================
    real1$cvfit$cv.screened
 ```
