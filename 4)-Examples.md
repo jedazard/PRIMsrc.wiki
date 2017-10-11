@@ -2,9 +2,10 @@ Below are two examples of codes and results used and produced by `PRIMsrc` while
   
 First, attach the package `PRIMsrc` with its dependencies:  
 
+
 ```{r, echo=TRUE}
    #===================================================
-   # Attaching the library and its dependencies
+   # Attaching the `PRIMsrc` library with its dependencies
    #===================================================
    library("PRIMsrc")
 ```
@@ -50,32 +51,29 @@ and  _**&eta;**_ = (_&eta;_<sub>_1_</sub>, _&eta;_<sub>_2_</sub>,..., _&eta;_<su
 
 Spefication of the PRSP parameters:
 
+
 ```{r, echo=TRUE}
    alpha <- 0.05
    beta <- 0.05
-   minn <- 5
-   L <- "NULL"
    peelcriterion <- "lrt"
    cvcriterion <- "lrt"
 
-   cvarg <- paste("alpha=", alpha, ",beta=", beta, ",minn=", minn, ",L=", L, ",peelcriterion=\"", peelcriterion, "\",cvcriterion=\"", cvcriterion, "\"", sep="")
+   cvarg <- paste("alpha=", alpha, ",beta=", beta, ",peelcriterion=\"", peelcriterion, "\",cvcriterion=\"", cvcriterion, "\"", sep="")
 ```
 
 In this simple example, parameters for running the PRSP algorithm are taken as:  
 + Peeling quantile (Patience/Greediness trade-off): `alpha=0.05`  
-+ Minimal Box support (Stopping Rule \#1): `beta=0.05`  
-+ Minimal Box sample size (Stopping Rule \#2): `minn=5`  
-+ Automatically calculated peeling length (depth): `L=NULL`  
++ Minimal Box support (Stopping Rule): `beta=0.05`  
 + Peeling criterion is Log-Rank Test; `peelcriterion="lrt"`  
 + Cross-validation criterion is Log-Rank Test: `cvcriterion="lrt"`  
 
-Note that the parameters in `cvarg` come as a string of characters between double quotes, with comas separated values without white spaces. In the abover example, it will look like this:
+Note that the parameters in `cvarg` come as a string of characters between double quotes, with comas separated values, and without white spaces. In the above example, it will look like this:
 
-`cvarg="alpha=0.05,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
+`cvarg="alpha=0.05,beta=0.05,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
-To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of _p_-values (`pv = FALSE`). Other parameters are:  usage of 2 decimals precision of outputs (`decimals = 2`),extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.pv = FALSE`, `conf=NULL`), verbose option (`verbose = FALSE`) and a seed (`seed = 123`).
+To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Here, the SBH search is carried out without variable pre-selection (`vs = FALSE`) and without computation of _p_-values (`pv = FALSE`). Other parameters are: usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), without any parallelization (`parallel.vs = FALSE`, `parallel.rep = FALSE`, `parallel.pv = FALSE`, `conf=NULL`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
 
- The code and its output are shown below:
+The code and its output are shown below:
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -103,6 +101,7 @@ To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cr
                 seed = 123)
 ```
 ```
+## 
 ## Requested serial replicated 5-fold cross-validated procedure with 32 replications. 
 ## Variable screening:  FALSE 
 ## Cross-validation:  TRUE 
@@ -111,20 +110,19 @@ To run the PRSP algorithm, we use cross-validation with a Replicated Combined Cr
 ## PRSP Peeling criterion:  LRT 
 ## PRSP Peeling percentile:  5 %
 ## PRSP Minimal box support:  5 %
-## PRSP Minimal box sample size:  5 
-## PRSP Maximum peeling length:  AUTOMATIC 
 ## Computation of p-values:  FALSE 
 ## Decision rule:  EXTREMUM 
 ## Parallelization of computation of PRSP: FALSE 
+## 
 ## No screening of covariates. 
 ## Fitting the Survival Bump Hunting model using the PRSP algorithm ... 
 ## Generating cross-validated profiles of peeling steps and optimal peeling lengths from all replicates ...
 ## Generating box memberships ...
 ## Successfully completed PRSP algorithm. 
-## Covariates used:
+## Covariates used: 
 ## X1 X2 X3 
 ##  1  2  3 
-## Directions of directed peeling of used covariates :
+## Directions of directed peeling of used covariates: 
 ## X1 X2 X3 
 ##  1 -1 -1 
 ## Generating box rules of used covariates ...
@@ -144,26 +142,21 @@ There is a S3-method `summary` function to summarize the main parameters used to
    summary(synt1)
 ```
 ```
+## 
 ## S3-class object: ' sbh ' 
 ## 
 ## Replicated 5-fold cross-validated procedure with 32 replications. 
 ## 
 ## VARIABLE SCREENING:
 ## 	 Variable screening:  FALSE 
-## 	 Variable screening technique:  NA 
-## 
 ## CROSS-VALIDATION:
 ## 	 Cross-validation:  TRUE 
 ## 	 Cross-validation technique:  COMBINED 
-## 
 ## PRSP PARAMETERS:
 ## 	 Cross-validation criterion:  LRT 
 ## 	 Peeling criterion:  LRT 
 ## 	 Peeling percentile:  5 %
 ## 	 Minimal box support:  5 %
-## 	 Minimal box sample size:  5 
-## 	 Maximum peeling length:  AUTOMATIC 
-## 
 ## REPORTING:
 ## 	 Decision rule:  EXTREMUM 
 ## 	 Number of decimals:  2 
@@ -188,11 +181,12 @@ The `sbh` object `synt1` contains a number of values including the cross-validat
 There is also a S3-method `print` function to display all the cross-validated estimated values of the `sbh` object _at once_, including the sought-after cross-validated SBH estimates:
 
 
-```{r, echo=TRUE, eval=FALSE}
+```{r, echo=TRUE}
    print(synt1)
 ```
 
 Or, they can be accessed _one-at-a-time_. See examples below: 
+
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -437,6 +431,7 @@ Or, they can be accessed _one-at-a-time_. See examples below:
 
 The following codes will generate plots on the standard output or screen (`device=NULL`) or in an output file depending on the specified graphical device  (`device="PS"`):  
 
+
 ```{r, echo=TRUE}
    #=====================================================
    # Scatter plot of the data in (`X1`,`X2`) plane
@@ -458,7 +453,7 @@ The following codes will generate plots on the standard output or screen (`devic
         device = NULL,
         horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_synthetic_dataset.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_synthetic_dataset.jpg)  
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -496,9 +491,9 @@ The following codes will generate plots on the standard output or screen (`devic
                 device = NULL, 
                 horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_synthetic_dataset.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_synthetic_dataset.jpg)  
 
-```r
+```{r, echo=TRUE}
    #=====================================================
    # Plot of CV tuning profiles
    # Synthetic dataset
@@ -525,7 +520,7 @@ The following codes will generate plots on the standard output or screen (`devic
              device = NULL, 
              horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_synthetic_dataset.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_synthetic_dataset.jpg)  
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -556,7 +551,7 @@ The following codes will generate plots on the standard output or screen (`devic
                  device = NULL, 
                  horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_synthetic_dataset.png)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_synthetic_dataset.jpg)  
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -588,8 +583,8 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-1.png)
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-2.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-1.jpg)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-2.jpg)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -674,7 +669,7 @@ Spefication of the Penalized Partial Likelihood (PPL) parameters for variable pr
    nlambda <- 100
    vscons <- 0.5
 
-   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, ",vscons=", vscons, ", sep="")
+   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, ",vscons=", vscons, sep="")
 ```
 
 Spefication of the PRSP parameters:
@@ -682,35 +677,31 @@ Spefication of the PRSP parameters:
 ```{r, echo=TRUE}
    alpha <- 0.05
    beta <- 0.05
-   minn <- 5
-   L <- "NULL"
    peelcriterion <- "lrt"
    cvcriterion <- "lrt"
 
-   cvarg <- paste("alpha=", alpha, ",beta=", beta, ",minn=", minn, ",L=", L, ",peelcriterion=\"", peelcriterion, "\",cvcriterion=\"", cvcriterion, "\"", sep="")
+   cvarg <- paste("alpha=", alpha, ",beta=", beta, ",peelcriterion=\"", peelcriterion, "\",cvcriterion=\"", cvcriterion, "\"", sep="")
 ```
 
 In this instance, parameters are taken as:  
 + Peeling quantile (Patience/Greediness trade-off): `alpha=0.05`  
-+ Minimal Box support (Stopping Rule \#1): `beta=0.05`  
-+ Minimal Box sample size (Stopping Rule \#2): `minn=5`  
-+ Automatically calculated peeling length (depth): `L=NULL`  
++ Minimal Box support (Stopping Rule): `beta=0.05`  
 + Peeling criterion is Log-Rank Test; `peelcriterion="lrt"`  
 + Cross-validation criterion is Log-Rank Test: `cvcriterion = "lrt"`  
 
 Note that the parameters in `cvarg` come as a string of characters between double quotes, with comas separated values without white spaces. In the abover example, it will look like this:
 
-`cvarg="alpha=0.05,beta=0.05,minn=5,L=NULL,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
+`cvarg="alpha=0.05,beta=0.05,peelcriterion=\"lrt\",cvcriterion=\"lrt\""`
 
-Here, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Also, the SBH search is carried out here with variable pre-selection and default Penalized Partial Likelihood variable pre-selection method (`vs = TRUE`, `vstype = "ppl"`). 
+Here, we use cross-validation with a Replicated Combined Cross-Validation (RCCV) technique (`cv = TRUE`, `cvtype = "combined"`) that is replicated (`B = 32`) times with 5-fold cross-validation (`K = 5`). Also, the SBH search is carried out here with variable pre-selection and default Penalized Partial Likelihood variable pre-selection method (`vs = TRUE`, `vstype = "ppl"`).
 
-Likewise, parameter `vsarg` come as a string of characters between double quotes, with comas separated values without white spaces. In the abover example, it will look like this:
+Likewise, parameter `vsarg` come as a string of characters between double quotes, with comas separated values, and without white spaces. In the above example, it will look like this:
 
 `vsarg="alpha=1,nalpha=1,nlambda=100,vscons=0.5"`
 
-Other parameters are: computation of log-rank permutation _p_-values (`A = 32`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of _p_-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
- 
-The code and output are shown below.
+Other parameters are: computation of log-rank permutation _p_-values (`A = 1000`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of _p_-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
+
+The code and its output are shown below:
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -726,7 +717,6 @@ The code and output are shown below.
                 cv = TRUE,
                 vstype = "ppl",
                 vsarg = vsarg,
-                cvtype = "combined",
                 cvarg = cvarg,
                 pv = TRUE,
                 decimals = 2,
@@ -741,6 +731,7 @@ The code and output are shown below.
                 seed = 123)
 ```
 ```
+## 
 ## Requested parallel replicated 5-fold cross-validated procedure with 32 replications. 
 ## Variable screening:  TRUE 
 ## Variable screening technique:  PPL 
@@ -750,12 +741,12 @@ The code and output are shown below.
 ## PRSP Peeling criterion:  LRT 
 ## PRSP Peeling percentile:  5 %
 ## PRSP Minimal box support:  5 %
-## PRSP Minimal box sample size:  5 
-## PRSP Maximum peeling length:  AUTOMATIC 
-## Computation of p-values:  FALSE 
+## Computation of p-values:  TRUE 
 ## Decision rule:  EXTREMUM 
 ## Parallelization of computation of variable screening: FALSE 
 ## Parallelization of computation of PRSP: TRUE 
+## Parallelization of computation of p-values: TRUE 
+## 
 ## Screening of informative covariates ... 
 ## Successfully completed screening of covariates. 
 ## Covariates screened: 
@@ -768,15 +759,15 @@ The code and output are shown below.
 ## Generating cross-validated profiles of peeling steps and optimal peeling lengths from all replicates ...
 ## Generating box memberships ...
 ## Successfully completed PRSP algorithm. 
-## Covariates used:
+## Covariates used: 
 ##       Age CD4.count 
 ##         1         4 
-## Directions of directed peeling of used covariates :
+## Directions of directed peeling of used covariates: 
 ##       Age CD4.count 
 ##         1        -1 
 ## Generating box rules of used covariates ...
 ## Generating box statistics ...
-## No computation of p-values. 
+## Computation of p-values ... 
 ## Finished!
 ```
 
@@ -792,6 +783,7 @@ S3-method `summary` function to summarize the main parameters used to generate t
    summary(real1)
 ```
 ```
+## 
 ## S3-class object: ' sbh ' 
 ## 
 ## Replicated 5-fold cross-validated procedure with 32 replications. 
@@ -803,24 +795,21 @@ S3-method `summary` function to summarize the main parameters used to generate t
 ## CROSS-VALIDATION:
 ## 	 Cross-validation:  TRUE 
 ## 	 Cross-validation technique:  COMBINED 
-## 
 ## PRSP PARAMETERS:
 ## 	 Cross-validation criterion:  LRT 
 ## 	 Peeling criterion:  LRT 
 ## 	 Peeling percentile:  5 %
 ## 	 Minimal box support:  5 %
-## 	 Minimal box sample size:  5 
-## 	 Maximum peeling length:  AUTOMATIC 
-## 
 ## REPORTING:
 ## 	 Decision rule:  EXTREMUM 
 ## 	 Number of decimals:  2 
-## 	 Computation of p-values:  FALSE
+## 	 Computation of p-values:  TRUE
 ```
 
 S3-method `print` function to display all the cross-validated estimated values of the `sbh` object _at once_:
 
-```{r, echo=TRUE, eval=FALSE}
+
+```{r, echo=TRUE}
    print(real1)
 ```
 
@@ -1066,14 +1055,13 @@ Or, they can be accessed _one-at-a-time_. See examples below:
 
 The following codes will generate plots on the standard output or screen (`device=NULL`) or in an output file depending on the specified graphical device (`device="PS"`):  
 
-
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in (`Age`, `CD4.count`) plane
+   # Scatter plot of the data in (`Age`,`CD4.count`) plane
    # WIHS clinical dataset
    #=====================================================
    plot(x = real1,
-        main = paste("Scatter plot projection of data in (`Age`, `CD4.count`) plane \n (clinical dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`Age`,`CD4.count`) plane \n (clinical dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
@@ -1088,15 +1076,15 @@ The following codes will generate plots on the standard output or screen (`devic
         device = NULL,
         horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_clinical_dataset.jpg)
 
 ```{r, echo=TRUE}
    #=====================================================
-   # Scatter plot of the data in (`Age`, `CD4.count`) plane
+   # Scatter plot of the data in (`Age`,`CD4.count`) plane
    # WIHS clinical dataset
    #=====================================================
    plot(x = real1,
-        main = paste("Scatter plot projection of data in (`Age`, `CD4.count`) plane \n (clinical dataset)", sep=""),
+        main = paste("Scatter plot projection of data in (`Age`,`CD4.count`) plane \n (clinical dataset)", sep=""),
         proj = c(1,2), 
         splom = TRUE, 
         boxes = TRUE,
@@ -1126,7 +1114,7 @@ The following codes will generate plots on the standard output or screen (`devic
                 device = NULL, 
                 horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_clinical_dataset.jpg)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1143,7 +1131,6 @@ The following codes will generate plots on the standard output or screen (`devic
                 horizontal = FALSE, width = 5, height = 5)
 ```
 
-
 ```{r, echo=TRUE}
    #=====================================================
    # Plot of CV peeling trajectories (used covariates only)
@@ -1156,7 +1143,7 @@ The following codes will generate plots on the standard output or screen (`devic
              device = NULL, 
              horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_clinical_dataset.jpg)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1188,7 +1175,7 @@ The following codes will generate plots on the standard output or screen (`devic
                  device = NULL, 
                  horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_clinical_dataset.jpg)
 
 ```{r, echo=TRUE}
    #=====================================================
@@ -1207,7 +1194,6 @@ The following codes will generate plots on the standard output or screen (`devic
                  horizontal = FALSE, width = 5, height = 5)
 ```
 
-
 ```{r, echo=TRUE}
    #=====================================================
    # Plot of CV survival probability curves (with p-values)
@@ -1221,7 +1207,7 @@ The following codes will generate plots on the standard output or screen (`devic
               device = NULL, 
               horizontal = TRUE)
 ```
-![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset.png)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset.jpg)
 
 ```{r, echo=TRUE}
    #=====================================================
