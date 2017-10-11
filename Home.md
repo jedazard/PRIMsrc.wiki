@@ -54,7 +54,7 @@ the above task.
 
 Examples below in the one-dimensional case of a regression function and two-dimensional case of a probability distribution
 function:
-![Goal](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Goal.png)
+![Goal](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Goal.jpg)
 <u>Left</u>: Schematic representation of a target function _f_(**x**) that is a regression function (line) in _p_ = 1.  The solution
 region _R_ (shown in red) corresponds to an interval where _f_(**x**) assumes larger average values (\bar _f_<sub>_R_</sub>) than
 over the entire support (\bar _f_<sub>_S_</sub>). <u>Right</u>: Example where the target function is a joint density probability
