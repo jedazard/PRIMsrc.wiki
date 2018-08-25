@@ -28,6 +28,10 @@ Joint Statistical Meetings, Section for survival methods for risk estimation/pre
 *Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting*. 
 [2018 (in prep)].
 
+2. Rao J.S., Huilin Y., Dazard J-E.
+*Disparity Subtyping: Bringing Precision Medicine Closer to Disparity Science*
+[2018 (in prep)].
+
 
 ### Other Methodology Papers and Publication History of Seminal Papers
 
