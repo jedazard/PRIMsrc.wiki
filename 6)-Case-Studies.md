@@ -108,7 +108,7 @@ The command `utils::Rprof()` is used to control R code profiling (including comp
        vs = TRUE, cv = TRUE, pv = FALSE,
        cvtype = "combined", vstype = "ppl", 
        vsarg = vsarg, cvarg = cvarg,
-       probval = 0.5, timeval = NULL,
+       groups = NULL, probval = 0.5, timeval = NULL,
        parallel.rep = FALSE, conf = NULL, 
        verbose = FALSE, seed = seed)
    Rprof(NULL)
@@ -463,7 +463,7 @@ Alternatively, [Hadley Wickham](http://had.co.nz/) wrote the package `lineprof` 
           B = 1, K = 5, 
           vs = TRUE, cv = TRUE, pv = FALSE,
           vstype = "ppl", vsarg = vsarg, cvarg = cvarg,
-          parallel.rep = FALSE, conf = NULL, 
+          groups = NULL, parallel.rep = FALSE, conf = NULL, 
           probval = 0.5, timeval = NULL,
           verbose = FALSE, seed = seed), 
       interval=0.01)
@@ -611,7 +611,7 @@ Performance/scalability tests:
       comp.B1[i] <- system.time(
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = FALSE, conf = NULL, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -627,7 +627,7 @@ Performance/scalability tests:
       comp.B8[i] <- system.time(
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -639,7 +639,7 @@ Performance/scalability tests:
       comp.B16[i] <- system.time(
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -651,7 +651,7 @@ Performance/scalability tests:
       comp.B32[i] <- system.time(
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -663,7 +663,7 @@ Performance/scalability tests:
       comp.B64[i] <- system.time(
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -675,7 +675,7 @@ Performance/scalability tests:
       comp.B128[i] <- system.time(
          sbh(X = X, y = y, delta = delta, B = B.vec[i], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype="combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -720,7 +720,7 @@ Performance/scalability tests:
       comp.N1[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = FALSE, conf = NULL, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -736,7 +736,7 @@ Performance/scalability tests:
       comp.N8[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -748,7 +748,7 @@ Performance/scalability tests:
       comp.N16[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -760,7 +760,7 @@ Performance/scalability tests:
       comp.N32[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -772,7 +772,7 @@ Performance/scalability tests:
       comp.N64[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -783,7 +783,7 @@ Performance/scalability tests:
       cat("i:", i, "\n")
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
    }
 
@@ -827,7 +827,7 @@ Performance/scalability tests:
       comp.P1T[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = FALSE, conf = NULL, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -843,7 +843,7 @@ Performance/scalability tests:
       comp.P8T[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -855,7 +855,7 @@ Performance/scalability tests:
       comp.P16T[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -867,7 +867,7 @@ Performance/scalability tests:
       comp.P32T[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -879,7 +879,7 @@ Performance/scalability tests:
       comp.P64T[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -891,7 +891,7 @@ Performance/scalability tests:
       comp.P128T[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = TRUE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -906,7 +906,7 @@ Performance/scalability tests:
       comp.P1F[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = FALSE, conf = NULL, verbose = FALSE, seed = seed)
       )[3]
    }
@@ -922,7 +922,7 @@ Performance/scalability tests:
       comp.P8F[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -934,7 +934,7 @@ Performance/scalability tests:
       comp.P16F[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -946,7 +946,7 @@ Performance/scalability tests:
       comp.P32F[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -958,7 +958,7 @@ Performance/scalability tests:
       comp.P64F[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
@@ -970,7 +970,7 @@ Performance/scalability tests:
       comp.P128F[i] <- system.time(
          sbh(X = X[[i]], y = y[[i]], delta = delta[[i]], B = B.vec[3], K = 5, 
              vs = FALSE, cv = TRUE, pv = FALSE, cvtype = "combined", vstype = "ppl", 
-             vsarg = vsarg, cvarg = cvarg, probval = 0.5, timeval = NULL,
+             vsarg = vsarg, cvarg = cvarg, groups = NULL, probval = 0.5, timeval = NULL,
              parallel.rep = TRUE, conf = conf, verbose = FALSE, seed = seed)
          )[3]
    }
