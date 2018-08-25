@@ -88,6 +88,7 @@ The code and its output are shown below:
                 cv = TRUE,
                 cvtype = "combined",
                 cvarg = cvarg,
+                groups = NULL,
                 pv = FALSE,
                 decimals = 2,
                 onese = FALSE,
@@ -134,9 +135,9 @@ The code and its output are shown below:
 
 #### Results
 
-The `sbh` function generates a `sbh` object called `synt1` that is used for other functions.  
+The `sbh()` function generates a 'sbh' object called 'synt1' that is used for other functions.  
   
-There is a S3-method `summary` function to summarize the main parameters used to generate the `sbh` object:
+There is a S3-method `summary` function to summarize the main parameters used to generate the 'sbh' object:
 
 ```{r, echo=TRUE}
    summary(synt1)
@@ -163,7 +164,7 @@ There is a S3-method `summary` function to summarize the main parameters used to
 ## 	 Computation of p-values:  FALSE
 ```
 
-The `sbh` object `synt1` contains a number of values including the cross-validated fitted SBH model (`synt1$cvfit`), that is gathered in a `list` with 12 fields:
+The 'sbh' object 'synt1' contains a number of values including the cross-validated fitted SBH model (`synt1$cvfit`), that is gathered in a `list` with 12 fields:
 
 + `cv.maxsteps`: numeric scalar of maximal number of peeling steps over the replicates.
 + `cv.nsteps`: numeric scalar of optimal number of peeling steps according to the optimization criterion.
@@ -178,7 +179,7 @@ The `sbh` object `synt1` contains a number of values including the cross-validat
 + `cv.stats`: numeric matrix of box endpoint quantities of interest (columns) for all peeling steps (rows).
 + `cv.pval`: list with 2 fields of two vectors. The first `cv.pval$pval` is a numeric vector for log-rank _p_-values of separation of survival distributions, The second `cv.pval$seed` is is an integer scalar if parallelization is used, or an integer vector of A values, one for each permutation, if parallelization is not used.
 
-There is also a S3-method `print` function to display all the cross-validated estimated values of the `sbh` object _at once_, including the sought-after cross-validated SBH estimates:
+There is also a S3-method `print` function to display all the cross-validated estimated values of the 'sbh' object _at once_, including the sought-after cross-validated SBH estimates:
 
 
 ```{r, echo=TRUE}
@@ -440,16 +441,12 @@ The following codes will generate plots on the standard output or screen (`devic
    plot(x = synt1,
         main = paste("Scatter plot projection of data in (`X1`,`X2`) plane \n (synthetic dataset)", sep=""),
         proj = c(1,2), 
-        splom = TRUE, 
-        boxes = TRUE,
         steps = synt1$cvfit$cv.nsteps,
-        pch = 16, 
-        cex = 0.5, 
-        col = 2,
-        col.box = 2, 
-        lty.box = 2, 
-        lwd.box = 1,
-        add.legend = TRUE, 
+        pch = 16, cex = 0.5, col = c(1,2),
+        boxes = TRUE,
+        col.box = 2, lty.box = 2, lwd.box = 1,
+        add.caption.box = TRUE, 
+        text.caption.box = paste("Step: ", synt1$cvfit$cv.nsteps, sep=""),
         device = NULL,
         horizontal = FALSE)
 ```
@@ -463,19 +460,15 @@ The following codes will generate plots on the standard output or screen (`devic
    plot(x = synt1,
         main = paste("Scatter plot projection of data in (`X1`,`X2`) plane \n (synthetic dataset)", sep=""),
         proj = c(1,2), 
-        splom = TRUE, 
-        boxes = TRUE,
         steps = synt1$cvfit$cv.nsteps,
-        pch = 16, 
-        cex = 0.5, 
-        col = 2,
-        col.box = 2, 
-        lty.box = 2, 
-        lwd.box = 1,
-        add.legend = TRUE, 
+        pch = 16, cex = 0.5, col = c(1,2),
+        boxes = TRUE,
+        col.box = 2, lty.box = 2, lwd.box = 1,
+        add.caption.box = TRUE, 
+        text.caption.box = paste("Step: ", synt1$cvfit$cv.nsteps, sep=""),
         device = "PS",
         file = "Scatter_plot_projection_of_data_synthetic_dataset", 
-        path=getwd(), 
+        path = getwd(),
         horizontal = FALSE, width = 5, height = 5)
 ```
 
@@ -486,8 +479,11 @@ The following codes will generate plots on the standard output or screen (`devic
    #=====================================================
    plot_profile(object = synt1,
                 main = "CV tuning profiles \n (synthetic dataset)",
-                pch=20, col=1, lty=1, lwd=0.5, cex=0.5,
-                add.sd = TRUE, add.legend = TRUE, add.profiles = TRUE,
+                pch = 20, col = 1, lty = 1, lwd = 0.5, cex = 0.5,
+                add.sd = TRUE, 
+                add.profiles = TRUE,
+                add.caption = TRUE, 
+                text.caption = c("Mean","Std. Error"),
                 device = NULL, 
                 horizontal = FALSE)
 ```
@@ -500,11 +496,14 @@ The following codes will generate plots on the standard output or screen (`devic
    #=====================================================
    plot_profile(object = synt1,
                 main = "CV tuning profiles \n (synthetic dataset)",
-                pch=20, col=1, lty=1, lwd=0.5, cex=0.5,
-                add.sd = TRUE, add.legend = TRUE, add.profiles = TRUE,
+                pch = 20, col = 1, lty = 1, lwd = 0.5, cex = 0.5,
+                add.sd = TRUE, 
+                add.profiles = TRUE,
+                add.caption = TRUE, 
+                text.caption = c("Mean","Std. Error"),
                 device = "PS", 
                 file = "CV_tuning_profiles_synthetic_dataset", 
-                path=getwd(),
+                path = getwd(),
                 horizontal = FALSE, width = 5, height = 5)
 ```
 
@@ -513,11 +512,11 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV peeling trajectories (used covariates only)
    # Synthetic dataset
    #=====================================================
-   plot_boxtraj(object = synt1,
+   plot_traj(object = synt1,
              main = "CV peeling trajectories \n (synthetic dataset - used covariates only)",
-             col=1, lty=1, lwd=0.5, cex=0.5,
+             col = 1, lty = 1, lwd = 0.5, cex = 0.5,
              toplot = synt1$cvfit$cv.used,
-             device = NULL, 
+             device = NULL,
              horizontal = FALSE)
 ```
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_synthetic_dataset.jpg)  
@@ -527,9 +526,9 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV peeling trajectories (used covariates only)
    # Synthetic dataset
    #=====================================================
-   plot_boxtraj(object = synt1,
+   plot_traj(object = synt1,
              main = "CV peeling trajectories \n (synthetic dataset - used covariates only)",
-             col=1, lty=1, lwd=0.5, cex=0.5,
+             col = 1, lty = 1, lwd = 0.5, cex = 0.5,
              toplot = synt1$cvfit$cv.used,
              device = "PS", 
              file = "CV_peeling_trajectories_synthetic_dataset", 
@@ -542,14 +541,14 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV trace plots of covariate importance (used covariates only)
    # Synthetic dataset
    #=====================================================
-   plot_boxtrace(object = synt1,
-                 main = "CV trace plots \n (synthetic dataset - used covariates only)",
-                 xlab = "Box Mass", ylab = "Covariate Range (centered)",
-                 col=1, lty=1, lwd=0.5, cex=0.5,
-                 toplot = synt1$cvfit$cv.used,
-                 center = TRUE, scale = FALSE,
-                 device = NULL, 
-                 horizontal = FALSE)
+   plot_trace(object = synt1,
+              main = "CV trace plots \n (synthetic dataset - used covariates only)",
+              xlab = "Box Mass", ylab = "Covariate Range (centered)",
+              col = 1, lty = 1, lwd = 0.5, cex = 0.5,
+              toplot = synt1$cvfit$cv.used,
+              center = TRUE, scale = FALSE,
+              device = NULL,
+              horizontal = FALSE)           
 ```
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_synthetic_dataset.jpg)  
 
@@ -558,16 +557,16 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV trace plots of covariate importance (used covariates only)
    # Synthetic dataset
    #=====================================================
-   plot_boxtrace(object = synt1,
-                 main = "CV trace plots \n (synthetic dataset - used covariates only)",
-                 xlab = "Box Mass", ylab = "Covariate Range (centered)",
-                 col=1, lty=1, lwd=0.5, cex=0.5,
-                 toplot = synt1$cvfit$cv.used,
-                 center = TRUE, scale = FALSE,
-                 device = "PS", 
-                 file = "CV_trace_plots_synthetic_dataset", 
-                 path=getwd(),
-                 horizontal = FALSE, width = 5, height = 5)
+   plot_trace(object = synt1,
+              main = "CV trace plots \n (synthetic dataset - used covariates only)",
+              xlab = "Box Mass", ylab = "Covariate Range (centered)",
+              col = 1, lty = 1, lwd = 0.5, cex = 0.5,
+              toplot = synt1$cvfit$cv.used,
+              center = TRUE, scale = FALSE,
+              device = "PS", 
+              file = "CV_trace_plots_synthetic_dataset", 
+              path = getwd(),
+              horizontal = FALSE, width = 5, height = 5)
 ```
 
 ```{r, echo=TRUE}
@@ -575,13 +574,16 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV survival probability curves (without p-values)
    # Synthetic dataset
    #=====================================================
-   plot_boxkm(object = synt1,
-              main = "CV survival probability curves \n (synthetic dataset - without p-values)",
-              xlab = "Time", ylab = "Probability",
-              nr=3, nc=5,
-              col=2, lty=1, lwd=0.5, cex=0.5,
-              device = NULL, 
-              horizontal = TRUE)
+   plot_km(object = synt1,
+           main = "CV survival probability curves \n (synthetic dataset - without p-values)",
+           xlab = "Time", ylab = "Probability",
+           steps = 1:synt1$cvfit$cv.nsteps,
+           nr = 3, nc = 5,
+           col = c(1,2), lty = 1, lwd = 0.5, cex = 0.5,
+           add.caption = TRUE,
+           text.caption = c("outbox","inbox"), 
+           device = NULL,
+           horizontal = TRUE)
 ```
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-1.jpg)
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-2.jpg)
@@ -591,15 +593,18 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV survival probability curves (without p-values)
    # Synthetic dataset
    #=====================================================
-   plot_boxkm(object = synt1,
-              main = "CV survival probability curves \n (synthetic dataset - without p-values)",
-              xlab = "Time", ylab = "Probability",
-              nr=3, nc=5,
-              col=2, lty=1, lwd=0.5, cex=0.5,
-              device = "PS", 
-              file = "CV_survival_probability_curves_synthetic_dataset", 
-              path=getwd(),
-              horizontal = TRUE, width = 9, height = 7)
+   plot_km(object = synt1,
+           main = "CV survival probability curves \n (clinical dataset - without p-values)",
+           xlab = "Time", ylab = "Probability",
+           steps = 1:synt1$cvfit$cv.nsteps,
+           nr = 3, nc = 5,
+           col = c(1,2), lty = 1, lwd = 0.5, cex = 0.5,
+           add.caption = TRUE,
+           text.caption = c("outbox","inbox"), 
+           device = "PS", 
+           file = "CV_survival_probability_curves_synthetic_dataset", 
+           path = getwd(),
+           horizontal = TRUE, width = 9, height = 7)
 ```
 
 
@@ -718,6 +723,7 @@ The code and its output are shown below:
                 vstype = "ppl",
                 vsarg = vsarg,
                 cvarg = cvarg,
+                groups = NULL,
                 pv = TRUE,
                 decimals = 2,
                 onese = FALSE,
@@ -774,9 +780,9 @@ The code and its output are shown below:
 
 #### Results
 
-The generated `sbh` object is `real1`, that is used for other functions.  
+The generated 'sbh' object is `real1`, that is used for other functions.  
   
-S3-method `summary` function to summarize the main parameters used to generate the `sbh` object:
+S3-method `summary` function to summarize the main parameters used to generate the 'sbh' object:
 
 
 ```{r, echo=TRUE}
@@ -806,7 +812,7 @@ S3-method `summary` function to summarize the main parameters used to generate t
 ## 	 Computation of p-values:  TRUE
 ```
 
-S3-method `print` function to display all the cross-validated estimated values of the `sbh` object _at once_:
+S3-method `print` function to display all the cross-validated estimated values of the 'sbh' object _at once_:
 
 
 ```{r, echo=TRUE}
@@ -1063,16 +1069,12 @@ The following codes will generate plots on the standard output or screen (`devic
    plot(x = real1,
         main = paste("Scatter plot projection of data in (`Age`,`CD4.count`) plane \n (clinical dataset)", sep=""),
         proj = c(1,2), 
-        splom = TRUE, 
-        boxes = TRUE,
         steps = real1$cvfit$cv.nsteps,
-        pch = 16, 
-        cex = 0.5, 
-        col = 2,
-        col.box = 2, 
-        lty.box = 2, 
-        lwd.box = 1,
-        add.legend = TRUE, 
+        pch = 16, cex = 0.5, col = c(1,2),
+        boxes = TRUE,
+        col.box = 2, lty.box = 2, lwd.box = 1,
+        add.caption.box = TRUE, 
+        text.caption.box = paste("Step: ", real1$cvfit$cv.nsteps, sep=""),
         device = NULL,
         horizontal = FALSE)
 ```
@@ -1086,19 +1088,15 @@ The following codes will generate plots on the standard output or screen (`devic
    plot(x = real1,
         main = paste("Scatter plot projection of data in (`Age`,`CD4.count`) plane \n (clinical dataset)", sep=""),
         proj = c(1,2), 
-        splom = TRUE, 
-        boxes = TRUE,
         steps = real1$cvfit$cv.nsteps,
-        pch = 16, 
-        cex = 0.5, 
-        col = 2,
-        col.box = 2, 
-        lty.box = 2, 
-        lwd.box = 1,
-        add.legend = TRUE, 
+        pch = 16, cex = 0.5, col = c(1,2),
+        boxes = TRUE,
+        col.box = 2, lty.box = 2, lwd.box = 1,
+        add.caption.box = TRUE, 
+        text.caption.box = paste("Step: ", real1$cvfit$cv.nsteps, sep=""),
         device = "PS",
         file = "Scatter_plot_projection_of_data_clinical_dataset", 
-        path=getwd(), 
+        path = getwd(),
         horizontal = FALSE, width = 5, height = 5)
 ```
 
@@ -1109,9 +1107,12 @@ The following codes will generate plots on the standard output or screen (`devic
    #=====================================================
    plot_profile(object = real1,
                 main = "CV tuning profiles \n (clinical dataset)",
-                pch=20, col=1, lty=1, lwd=0.5, cex=0.5,
-                add.sd = TRUE, add.legend = TRUE, add.profiles = TRUE,
-                device = NULL, 
+                pch = 20, col = 1, lty = 1, lwd = 0.5, cex = 0.5,
+                add.sd = TRUE, 
+                add.profiles = TRUE,
+                add.caption = TRUE, 
+                text.caption = c("Mean","Std. Error"),
+                device = NULL,
                 horizontal = FALSE)
 ```
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_tuning_profiles_clinical_dataset.jpg)
@@ -1123,11 +1124,14 @@ The following codes will generate plots on the standard output or screen (`devic
    #=====================================================
    plot_profile(object = real1,
                 main = "CV tuning profiles \n (clinical dataset)",
-                pch=20, col=1, lty=1, lwd=0.5, cex=0.5,
-                add.sd = TRUE, add.legend = TRUE, add.profiles = TRUE,
+                pch = 20, col = 1, lty = 1, lwd = 0.5, cex = 0.5,
+                add.sd = TRUE, 
+                add.profiles = TRUE,
+                add.caption = TRUE, 
+                text.caption = c("Mean","Std. Error"),
                 device = "PS", 
                 file = "CV_tuning_profiles_clinical_dataset", 
-                path=getwd(),
+                path = getwd(),
                 horizontal = FALSE, width = 5, height = 5)
 ```
 
@@ -1136,11 +1140,11 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV peeling trajectories (used covariates only)
    # WIHS clinical dataset
    #=====================================================
-   plot_boxtraj(object = real1,
+   plot_traj(object = real1,
              main = "CV peeling trajectories \n (clinical dataset - used covariates only)",
-             col=1, lty=1, lwd=0.5, cex=0.5,
+             col = 1, lty = 1, lwd = 0.5, cex = 0.5,
              toplot = real1$cvfit$cv.used,
-             device = NULL, 
+             device = NULL,
              horizontal = FALSE)
 ```
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_peeling_trajectories_clinical_dataset.jpg)
@@ -1150,9 +1154,9 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV peeling trajectories (used covariates only)
    # WIHS clinical dataset
    #=====================================================
-   plot_boxtraj(object = real1,
+   plot_traj(object = real1,
              main = "CV peeling trajectories \n (clinical dataset - used covariates only)",
-             col=1, lty=1, lwd=0.5, cex=0.5,
+             col = 1, lty = 1, lwd = 0.5, cex = 0.5,
              toplot = real1$cvfit$cv.used,
              device = "PS", 
              file = "CV_peeling_trajectories_clinical_dataset", 
@@ -1160,20 +1164,19 @@ The following codes will generate plots on the standard output or screen (`devic
              horizontal = FALSE, width = 7, height = 7)
 ```
 
-
 ```{r, echo=TRUE}
    #=====================================================
    # Plot of CV trace plots of covariate importance (used covariates only)
    # WIHS clinical dataset
    #=====================================================
-   plot_boxtrace(object = real1,
-                 main = "CV trace plots \n (clinical dataset - used covariates only)",
-                 xlab = "Box Mass", ylab = "Covariate Range (centered)",
-                 col=1, lty=1, lwd=0.5, cex=0.5,
-                 toplot = real1$cvfit$cv.used,
-                 center = TRUE, scale = FALSE,
-                 device = NULL, 
-                 horizontal = FALSE)
+   plot_trace(object = real1,
+              main = "CV trace plots \n (clinical dataset - used covariates only)",
+              xlab = "Box Mass", ylab = "Covariate Range (centered)",
+              col = 1, lty = 1, lwd = 0.5, cex = 0.5,
+              toplot = real1$cvfit$cv.used,
+              center = TRUE, scale = FALSE,
+              device = NULL,
+              horizontal = FALSE)
 ```
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_trace_plots_clinical_dataset.jpg)
 
@@ -1182,16 +1185,16 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV trace plots of covariate importance (used covariates only)
    # WIHS clinical dataset
    #=====================================================
-   plot_boxtrace(object = real1,
-                 main = "CV trace plots \n (clinical dataset - used covariates only)",
-                 xlab = "Box Mass", ylab = "Covariate Range (centered)",
-                 col=1, lty=1, lwd=0.5, cex=0.5,
-                 toplot = real1$cvfit$cv.used,
-                 center = TRUE, scale = FALSE,
-                 device = "PS", 
-                 file = "CV_trace_plots_clinical_dataset", 
-                 path=getwd(),
-                 horizontal = FALSE, width = 5, height = 5)
+   plot_trace(object = real1,
+              main = "CV trace plots \n (clinical dataset - used covariates only)",
+              xlab = "Box Mass", ylab = "Covariate Range (centered)",
+              col = 1, lty = 1, lwd = 0.5, cex = 0.5,
+              toplot = real1$cvfit$cv.used,
+              center = TRUE, scale = FALSE,
+              device = "PS", 
+              file = "CV_trace_plots_clinical_dataset", 
+              path = getwd(),
+              horizontal = FALSE, width = 5, height = 5)
 ```
 
 ```{r, echo=TRUE}
@@ -1199,13 +1202,16 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV survival probability curves (with p-values)
    # WIHS clinical dataset
    #=====================================================
-   plot_boxkm(object = real1,
-              main = "CV survival probability curves \n (clinical dataset - with p-values)",
-              xlab = "Time", ylab = "Probability",
-              nr=3, nc=5,
-              col=2, lty=1, lwd=0.5, cex=0.5,
-              device = NULL, 
-              horizontal = TRUE)
+   plot_km(object = real1,
+           main = "CV survival probability curves \n (clinical dataset - with p-values)",
+           xlab = "Time", ylab = "Probability",
+           steps = 1:real1$cvfit$cv.nsteps,
+           nr = 3, nc = 5,
+           col = c(1,2), lty = 1, lwd = 0.5, cex = 0.5,
+           add.caption = TRUE,
+           text.caption = c("outbox","inbox"), 
+           device = NULL,
+           horizontal = TRUE)
 ```
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_clinical_dataset.jpg)
 
@@ -1214,13 +1220,16 @@ The following codes will generate plots on the standard output or screen (`devic
    # Plot of CV survival probability curves (with p-values)
    # WIHS clinical dataset
    #=====================================================
-   plot_boxkm(object = real1,
-              main = "CV survival probability curves \n (clinical dataset - with p-values)",
-              xlab = "Time", ylab = "Probability",
-              nr=3, nc=5,
-              col=2, lty=1, lwd=0.5, cex=0.5,
-              device = "PS", 
-              file = "CV_survival_probability_curves_clinical_dataset", 
-              path=getwd(),
-              horizontal = TRUE, width = 9, height = 7)
+   plot_km(object = real1,
+           main = "CV survival probability curves \n (clinical dataset - with p-values)",
+           xlab = "Time", ylab = "Probability",
+           steps = 1:real1$cvfit$cv.nsteps,
+           nr = 3, nc = 5,
+           col = c(1,2), lty = 1, lwd = 0.5, cex = 0.5,
+           add.caption = TRUE,
+           text.caption = c("outbox","inbox"), 
+           device = "PS", 
+           file = "CV_survival_probability_curves_clinical_dataset", 
+           path = getwd(),
+           horizontal = TRUE, width = 9, height = 7)
 ```
