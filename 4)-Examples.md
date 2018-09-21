@@ -440,7 +440,7 @@ The following codes will generate plots on the standard output or screen (`devic
    #=====================================================
    plot(x = synt1,
         main = paste("Scatter plot projection of data in (`X1`,`X2`) plane \n (synthetic dataset)", sep=""),
-        proj = c(1,2), 
+        proj = synt1$cvfit$cv.used[c(1,2)], 
         steps = synt1$cvfit$cv.nsteps,
         pch = 16, cex = 0.5, col = c(1,2),
         boxes = TRUE,
@@ -459,7 +459,7 @@ The following codes will generate plots on the standard output or screen (`devic
    #=====================================================
    plot(x = synt1,
         main = paste("Scatter plot projection of data in (`X1`,`X2`) plane \n (synthetic dataset)", sep=""),
-        proj = c(1,2), 
+        proj = synt1$cvfit$cv.used[c(1,2)], 
         steps = synt1$cvfit$cv.nsteps,
         pch = 16, cex = 0.5, col = c(1,2),
         boxes = TRUE,
@@ -1068,7 +1068,7 @@ The following codes will generate plots on the standard output or screen (`devic
    #=====================================================
    plot(x = real1,
         main = paste("Scatter plot projection of data in (`Age`,`CD4.count`) plane \n (clinical dataset)", sep=""),
-        proj = c(1,2), 
+        proj = real1$cvfit$cv.used[c(1,2)], 
         steps = real1$cvfit$cv.nsteps,
         pch = 16, cex = 0.5, col = c(1,2),
         boxes = TRUE,
@@ -1087,7 +1087,7 @@ The following codes will generate plots on the standard output or screen (`devic
    #=====================================================
    plot(x = real1,
         main = paste("Scatter plot projection of data in (`Age`,`CD4.count`) plane \n (clinical dataset)", sep=""),
-        proj = c(1,2), 
+        proj = real1$cvfit$cv.used[c(1,2)], 
         steps = real1$cvfit$cv.nsteps,
         pch = 16, cex = 0.5, col = c(1,2),
         boxes = TRUE,
