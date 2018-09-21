@@ -2,7 +2,7 @@
 
 All the codes are in the [R](https://github.com/jedazard/PRIMsrc/tree/master/R) and [src](https://github.com/jedazard/PRIMsrc/tree/master/src) 
 folders, and the complete documentation of the end-user functions can be found in the [man](https://github.com/jedazard/PRIMsrc/tree/master/man) 
-folder or in the [PDF](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/PRIMsrc_0.8.1.pdf) manual for more details and examples. 
+folder or in the [PDF](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/PRIMsrc_0.8.2.pdf) manual for more details and examples. 
 At this stage, and for simplicity, there is a unique end-user main function in the master branch that is used for fitting a cross-validated 
 Survival Bump Hunting model. There are 4 end-user specific plotting functions along with 4 S3-method functions. Available are also 5 
 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for _p_ < _n_, _p_ > _n_ and _p_ >> _n_ cases). 
