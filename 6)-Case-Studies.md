@@ -81,7 +81,7 @@ Spefication of the Penalized Partial Likelihood (PPL) parameters for variable pr
 Spefication of the PRSP parameters:
 
 ```{r, echo = TRUE}
-   alpha <- 0.10
+   alpha <- 0.05
    beta <- 0.05
    peelcriterion <- "lrt"
    cvcriterion <- "cer"
@@ -538,14 +538,13 @@ Spefication of the Penalized Partial Likelihood (PPL) parameters for variable pr
 Spefication of the PRSP parameters:
 
 ```{r, echo=TRUE}
-   alpha <- 0.10
+   alpha <- 0.05
    beta <- 0.05
-   minn <- 10
    L <- "NULL"
    peelcriterion <- "lrt"
    cvcriterion <- "cer"
 
-   cvarg <- paste("alpha=", alpha, ",beta=", beta, ",minn=", minn, ",L=", L, ",peelcriterion=\"", peelcriterion, "\",cvcriterion=\"", cvcriterion, "\"", sep="")
+   cvarg <- paste("alpha=", alpha, ",beta=", beta, ",peelcriterion=\"", peelcriterion, "\",cvcriterion=\"", cvcriterion, "\"", sep="")
 ```
 
 Specification of the cluster parameters for setting-up a parallel backend on a remote machine, (e.g. a Multinode of multicore per node cluster running LINUX with SLURM scheduler and SOCKET communication). Below, parameter `spec` of the `conf` list is the total number of requested core CPUs, which is specified in each case below.
