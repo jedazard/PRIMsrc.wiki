@@ -19,4 +19,4 @@ common outcome: Survival, Regression and Classification (SRC).
 ***
 ### Release Notes 
 
-Available since Initial release to CRAN on 2015-07-28 in the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/inst/NEWS)
+Available since Initial release to CRAN on 2015-07-28 in the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/inst/NEWS).
