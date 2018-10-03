@@ -73,9 +73,8 @@ Spefication of the Penalized Partial Likelihood (PPL) parameters for variable pr
    alpha <- 1
    nalpha <- 1
    nlambda <- 100
-   vscons <- 0.5
 
-   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, ",vscons=", vscons, sep="")
+   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, sep="")
 ```
 
 Spefication of the PRSP parameters:
@@ -530,9 +529,8 @@ Spefication of the Penalized Partial Likelihood (PPL) parameters for variable pr
    alpha <- 1
    nalpha <- 1
    nlambda <- 100
-   vscons <- 0.5
 
-   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, ",vscons=", vscons, sep="")
+   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, sep="")
 ```
 
 Spefication of the PRSP parameters:
