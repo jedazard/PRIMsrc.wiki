@@ -672,9 +672,8 @@ Spefication of the Penalized Partial Likelihood (PPL) parameters for variable pr
    alpha <- 1
    nalpha <- 1
    nlambda <- 100
-   vscons <- 0.5
 
-   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, ",vscons=", vscons, sep="")
+   vsarg <- paste("alpha=", alpha, ",nalpha=", nalpha, ",nlambda=", nlambda, sep="")
 ```
 
 Spefication of the PRSP parameters:
@@ -702,7 +701,7 @@ Here, we use cross-validation with a Replicated Combined Cross-Validation (RCCV)
 
 Likewise, parameter `vsarg` come as a string of characters between double quotes, with comas separated values, and without white spaces. In the above example, it will look like this:
 
-`vsarg="alpha=1,nalpha=1,nlambda=100,vscons=0.5"`
+`vsarg="alpha=1,nalpha=1,nlambda=100"`
 
 Other parameters are: computation of log-rank permutation _p_-values (`A = 1000`, `pv = TRUE`), usage of 2 decimals precision of outputs (`decimals = 2`), extremum cross-validation rule for tuning/optimizing model parameters (`onese = FALSE`), median survival probability at which we want to get the endpoint box survival time (`probval = 0.5`), maximal survival time at which we want to get the endpoint box survival probability(`timeval = NULL`), with parallelization of replications and computation of _p_-values (`parallel.vs = FALSE`, `parallel.rep = TRUE`, `parallel.pv = TRUE`, `conf=conf`), verbose option (``verbose = FALSE`) and a seed (`seed = 123`).
 
