@@ -2,8 +2,8 @@
 (open access, by chronological order)
 
 1. Dazard J-E., Rao J.S. 
-*Variable Selection Strategies for High-Dimensional Survival Bump Hunting using Recursive Peeling Methods*.
-[2018 (in prep)].
+*Variable Selection Strategies for Recursive Peeling-Based Survival Bump Hunting Models*.
+[2019 (in prep)].
 
 2. Dazard J-E., Choe M., Leblanc M., Rao J.S. 
 *Cross-validation and Peeling Strategies for Survival Bump Hunting Survival using Recursive Peeling Methods*. 
@@ -26,11 +26,11 @@ Joint Statistical Meetings, Section for survival methods for risk estimation/pre
 
 1. Dazard J-E., Choe M, Pawitan Y., Rao J.S. 
 *Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting*. 
-[2018 (in prep)].
+[2019 (in prep)].
 
 2. Rao J.S., Huilin Y., Dazard J-E.
 *Disparity Subtyping: Bringing Precision Medicine Closer to Disparity Science*
-[2018 (in prep)].
+[2018 (submitted)].
 
 
 ### Other Methodology Papers and Publication History of Seminal Papers
