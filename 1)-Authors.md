@@ -1,5 +1,5 @@
 <a href="http://proteomics.case.edu/faculty/jean-eudes_dazard.html">Jean-Eudes Dazard, PhD.</a><br>
-Center for Proteomics and Bioinformatics<br>
+Center for Proteomics and Bioinformatics (at the time of study/design)<br>
 Case Western Reserve University<br>
 Cleveland, Ohio, USA
 
@@ -20,6 +20,7 @@ Seattle, Washington, USA
 
 ***
 <a href="https://www.linkedin.com/in/michael-choe-9bb79423">Michael Choe, MD.</a><br>
+Medical School (at the time of study/design)<br>
 Case Western Reserve University<br>
 Cleveland, Ohio, USA
 
