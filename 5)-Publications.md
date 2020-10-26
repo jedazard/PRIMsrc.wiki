@@ -1,22 +1,26 @@
 ### Methodology Papers of PRIMsrc
-(open access, by chronological order)
+(open access, by type and chronological order)
 
 1. Dazard J-E., Rao J.S. 
-*Variable Selection Strategies for Recursive Peeling-Based Survival Bump Hunting Models*.
-[2019 (in prep)].
+*Variable Selection Strategies for High-Dimensional Recursive Peeling-Based Survival Bump Hunting Models*.
+[2021a (in prep)].
 
-2. Dazard J-E., Choe M., Leblanc M., Rao J.S. 
+2. Dazard J-E., Rao J.S. 
+*Group Bump Hunting by Recursive Peeling-Based Methods: Application to Survival/Risk Predictive Models*.
+[2021b (in prep)].
+
+3. Dazard J-E., Choe M., Leblanc M., Rao J.S. 
 *Cross-validation and Peeling Strategies for Survival Bump Hunting Survival using Recursive Peeling Methods*. 
-[Statistical Analysis and Data Mining. 2016;9(1):12-42](http://onlinelibrary.wiley.com/doi/10.1002/sam.11301/full).
+[Statistical Analysis and Data Mining. 2016;9(1):12-42](https://onlinelibrary.wiley.com/doi/10.1002/sam.11301/full).
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301). 
 Also available at: The Cornell University Library Archives [arXiv v1:v8 (2015-01-16 : 2015-11-20)](http://arxiv.org/abs/1501.03856).
 
-3. Dazard J-E., Choe M., LeBlanc M., Rao J.S. 
+4. Dazard J-E., Choe M., LeBlanc M., Rao J.S. 
 *R package PRIMsrc: Bump Hunting by Patient Rule Induction Method for Survival, Regression and Classification*. 
 Joint Statistical Meetings, Section for Statistical Programmers and Analysts, Seattle, WA. USA. 2015. 
 [JSM Proceedings, American Statistical Association. 2015;650-664](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4718587/).
 
-4. Dazard J-E., Choe M., LeBlanc M., Rao J.S. 
+5. Dazard J-E., Choe M., LeBlanc M., Rao J.S. 
 *Cross-Validated Survival Bump Hunting using Recursive Peeling Methods*. 
 Joint Statistical Meetings, Section for survival methods for risk estimation/prediction, Boston, MA. USA. 2014. 
 [JSM Proceedings, American Statistical Association. 2014;3366-3380](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4795911/).
@@ -26,41 +30,40 @@ Joint Statistical Meetings, Section for survival methods for risk estimation/pre
 
 1. Dazard J-E., Choe M, Pawitan Y., Rao J.S. 
 *Identification and Characterization of Informative Prognostic Subgroups by Survival Bump Hunting*. 
-[2019 (in prep)].
+[2021c (in prep)].
 
 2. Rao J.S., Huilin Y., Dazard J-E.
 *Disparity Subtyping: Bringing Precision Medicine Closer to Disparity Science*
-[2018 (submitted)].
+[2021d (submitted)].
 
 
 ### Other Methodology Papers and Publication History of Seminal Papers
 
 1. Diaz-Pachon D.A., Saenz J.P., Rao J.S., Dazard J-E.
-*Mode Hunting through Active Information*. 
-[Applied Stochastic Models in Business and Industry 2018 (in press)](http://onlinelibrary.wiley.com/journal/10.1002/%28ISSN%291526-4025).
+*Mode Hunting Through Active Information*. 
+[Applied Stochastic Models in Business and Industry (2019)](https://onlinelibrary.wiley.com/doi/abs/10.1002/asmb.2430), 35(2):376-393.
 
-2. Diaz-Pachon D.A., Rao J.S., Dazard J-E. 
-*On the Explanatory Power of Principal Components*. 
-[2017 (submitted)]. 
-Also available at: The Cornell University Library Archives [arXiv v1 (2014-04-19)](http://arxiv.org/abs/1404.4917).
-
-3. Diaz-Pachon D.A., Dazard J-E. and Rao J.S. 
+2. Diaz-Pachon D.A., Dazard J-E. and Rao J.S. 
 *Unsupervised Bump Hunting Using Principal Components*. 
 In: Ahmed SE, editor. Big and Complex Data Analysis: Methodologies and Applications. 
 Contributions to Statistics, vol. Edited Refereed Volume. 
-[Springer International Publishing, Cham Switzerland (2017), 325-345](https://link.springer.com/chapter/10.1007/978-3-319-41573-4_16).
+[Springer International Publishing, Cham Switzerland (2017)](https://link.springer.com/chapter/10.1007/978-3-319-41573-4_16), 325-345.
+
+3. Diaz-Pachon D.A., Rao J.S., Dazard J-E. 
+*On the Explanatory Power of Principal Components*. 
+The Cornell University Library Archives [arXiv v1 (2014-04-19)](https://arxiv.org/abs/1404.4917).
 
 4. Diaz-Pachon D.A., Rao J.S., Dazard J-E., editors. 
 *Optimization of the Patient Rule Induction Method (PRIM) under normality*. 
 Complex Data Modeling and Computationally Intensive Statistical Methods for Estimation and Prediction; 2013; Milan, Italy: 
-[S.Co. Proceedings. 2013](http://www2.mate.polimi.it/ocs/viewabstract.php?id=371&cf=33).
+[S.Co. Proceedings. 2013](https://www2.mate.polimi.it/ocs/viewabstract.php?id=371&cf=33).
 
 5. Dazard J-E., Rao J.S., Markowitz S. 
 *Local sparse bump hunting reveals molecular heterogeneity of colon tumors*. 
 [Statistics in medicine. 2012;31(11-12):1203-1220](http://onlinelibrary.wiley.com/doi/10.1002/sim.4389/full).
 
 6. Dazard J-E., Rao J.S. *Local Sparse Bump Hunting*. 
-[J. Comput. Graph. Stat. 2010;19(4):900-29](http://www.tandfonline.com/doi/abs/10.1198/jcgs.2010.09029).
+[J. Comp. Graph. Statistics (2010)](https://amstat.tandfonline.com/doi/abs/10.1198/jcgs.2010.09029), 19(4):900-92.
 
 7. Yi C., Huang J.
 *Semismooth Newton Coordinate Descent Algorithm for Elastic-Net Penalized Huber Loss Regression and Quantile Regression*. 
@@ -80,4 +83,4 @@ Complex Data Modeling and Computationally Intensive Statistical Methods for Esti
 
 11. Friedman J. and Fisher N. 
 *Bump hunting in high-dimensional data*. 
-[Stat. Comput. 1999;9(2):123–143.](http://link.springer.com/article/10.1023%2FA%3A1008894516817).
+[Stat. Comp. (1999)](https://link.springer.com/article/10.1023/A:1008894516817), 9:123-143.
