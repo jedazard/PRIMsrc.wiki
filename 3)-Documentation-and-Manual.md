@@ -72,8 +72,10 @@ run before the actual variable usage (selection) is done at the time of fitting 
 or Group Survival Bump Hunting (GSBH) model using our PRSP or PRGSP algorithm, respectively. 
 At this point, the user can choose between four possible variable screening (pre-selection) procedures:
 
-* Univariate Patient Recursive Survival Peeling algorithm (default of package [`PRIMsrc`](https://CRAN.R-project.org/package=PRIMsrc)
-* Penalized Censored Quantile Regression (by Semismooth Newton Coordinate Descent algorithm adapted from package [`hqreg`](https://CRAN.R-project.org/package=hqreg)
+* Univariate Patient Recursive Survival Peeling algorithm (default of package 
+  [`PRIMsrc`](https://CRAN.R-project.org/package=PRIMsrc)
+* Penalized Censored Quantile Regression (by Semismooth Newton Coordinate Descent algorithm adapted from package 
+  [`hqreg`](https://CRAN.R-project.org/package=hqreg)
 * Penalized Partial Likelihood (adapted from package [`glmnet`](https://CRAN.R-project.org/package=glmnet)
 * Supervised Principal Component Analysis (adapted from package [`superpc`](https://CRAN.R-project.org/package=superpc)
 
@@ -159,7 +161,7 @@ prognostication of patients for AIDS and HAART. See dataset documentation for mo
 ```{r}
 Real.2
 ```
-Publicly available lung cancer genomic data from the [Chemores](http://www.chemores.ki.se/index.html) Cohort Study. 
+Publicly available lung cancer genomic data from the [Chemores](https://www.chemores.ki.se/index.html) Cohort Study. 
 This data is part of an integrated study of mRNA, miRNA and clinical variables to characterize the molecular 
 distinctions between squamous cell carcinoma (SCC) and adenocarcinoma (AC) in Non Small Cell Lung Cancer (NSCLC) 
 aside large cell lung carcinoma (LCC). Tissue samples were analysed from a cohort of 123 patients,
