@@ -19,7 +19,7 @@ Use the [Wiki GitHub Guide](https://guides.github.com/features/wikis/) for help.
 "Bump Hunting" (BH) refers to the procedure of mapping out a local region (possibly disjointed) of the multi-dimensional input space where 
 a target function of interest, usually unknown, assumes smaller or larger values than its average over the entire space. The input space 
 to perform the "Bump Hunting" search may be any low or high-dimensional space where inputs may be any variables such as attributes, features,  
-predictors, etc ... The target function may be any function of interest (see assumptions below for details).
+predictors, etc. The target function may be any function of interest (see assumptions below for details).
 
 "Bump Hunting" applies to mathematical / statistical problems such as:
 * Mode(s) Hunting
@@ -97,13 +97,20 @@ _t_<sub>p2</sub><sup>-</sup> < **x**<sub>p</sub> < _t_<sub>p2</sub><sup>+</sup>
 
 etc...
 
-In a direct application, "Bump Hunting" can identify subgroups of observations for which their outcome is as extreme as possible. Similarly to this 
-traditional goal of subgroup finding, an alternative goal is to map out a region (possibly disjointed) of the input space where the outcome \emph{difference} 
-between existing (fixed) groups of observations is as extreme as possible. 
+Please note that the current version is a development release, that only implements the case of a survival outcome. At this point, 
+this version of `PRIMsrc` is also restricted to a directed peeling search of the first box covered by the recursive coverage (outer) 
+loop of our PRSP or PRGSP algorithm (see details below). New features will be added as soon as available. 
 
-In the case of a time-to event, possibly censored (Survival) outcome, 
-this is done depending on the goal by our Patient Recursive Survival Peeling (PRSP) algorithm (see Dazard et al. (2014, 2015, 2016, 2018) for details), 
-or by a derivation of it called Patient Recursive Group Survival Peeling (PRGSP) (see Rao et al. (2018) for details and an application in Disparity Subtyping). 
+In a direct application, "Bump Hunting" (BH) can identify subgroups of observations for which their outcome is as extreme as possible. 
+Similarly to this traditional goal of subgroup finding, `PRIMsrc` also implements the goal of mapping out a region (possibly disjointed) 
+of the input space where the outcome \emph{difference} between existing (fixed) groups of observations is as extreme as possible. We refer 
+to the later goal as "Group Bump Hunting" (GBH).
+
+In the case of a time-to event outcome, possibly censored (as in survival or risk analysis), "Survival Bump Hunting" (SBH) is done by our 
+Patient Recursive Survival Peeling (PRSP) algorithm. See Dazard and Rao (2014, 2015, 2016, 2021a) for details, as well as Dazard et al. (2021c)
+for an application in Patient Survival Subtyping. Alternatively, "Group Survival Bump Hunting" (GSBH) is done by using a derivation of PRSP with 
+specifc peeling and cross-validation criterion, called Patient Recursive Group Survival Peeling (PRGSP). See Dazard and Rao (2021b) for details, 
+as well as Rao et al. (2021d) for an application in Survival Disparity Subtyping. 
 
 
 ***
@@ -123,7 +130,7 @@ However
 
 
 ***
-### _Why Use PRIMsrc?_
+### _Why use PRIMsrc?_
 
 The fact that the method (i) makes minimal assumptions about the date, (ii) gives easily interpretable rules with estimated variance
 and (iii) can target for any desired responses (being supervised for Survival, Regression and Classification (SRC) settings), makes
@@ -173,6 +180,6 @@ materials research:
 Project funded in part by the National Institute of Health - National Cancer Institute, Grant:
 [R01-CA160593](https://projectreporter.nih.gov/project_info_description.cfm?aid=9023501&icde=34438841)
 awarded to J.Sunil Rao/J-E. Dazard (co-PIs). This work was also made possible thanks to the [High Performance Computing
-Resource](https://sites.google.com/a/case.edu/hpc-upgraded-cluster/home) in the Core Facility for Advanced Research Computing at
+Resource](https://sites.google.com/a/case.edu/hpcc/) in the Core Facility for Advanced Research Computing at
 Case Western Reserve University. Thanks also to Wiki contributors of the [`ggplo2`](https://github.com/hadley/ggplot2) package by
 [Hadley Wickham](http://had.co.nz/).
