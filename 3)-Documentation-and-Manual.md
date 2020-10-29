@@ -2,10 +2,10 @@
 
 All the codes are in the [R](https://github.com/jedazard/PRIMsrc/tree/master/R) and [src](https://github.com/jedazard/PRIMsrc/tree/master/src) 
 folders, and the complete documentation of the end-user functions can be found in the [man](https://github.com/jedazard/PRIMsrc/tree/master/man) 
-folder or in the [PDF](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/PRIMsrc_0.8.2.pdf) manual for more details and examples. 
-At this stage, and for simplicity, there is a unique end-user main function in the master branch that is used for fitting a cross-validated 
-Survival Bump Hunting model. There are 4 end-user specific plotting functions along with 4 S3-method functions. Available are also 5 
-synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for _p_ < _n_, _p_ > _n_ and _p_ >> _n_ cases). 
+folder or in the [PDF](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/PRIMsrc_0.9.0.pdf) manual for more details and examples. 
+At this stage in the master branch, and for simplicity, there is a unique end-user main function, along with a unique ancillary parameters control function, 
+that are both used for fitting a cross-validated Survival Bump Hunting model. There are 4 end-user specific plotting functions along with 4 S3-method functions. 
+Available are also 5 synthetic datasets and 2 real datasets including altogether low and high-dimensional situations (for _p_ < _n_, _p_ > _n_ and _p_ >> _n_ cases). 
 Below is the "PRIMsrc-package" introduction section of the manual.
 
 ***
@@ -16,44 +16,6 @@ The other internal subroutines are not documented in the manual, and are not to 
 For computational efficiency, some end-user functions offer a parallelization option that is done by passing a few parameters 
 needed to configure a cluster. This is indicated by an asterisk (\* = optionally involving cluster usage). 
 The R features are categorized as follows:
-
-=========
-* END-USER FUNCTION FOR PACKAGE NEWS
-
-```{r}
-PRIMsrc.news()
-```
-Function to display the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/inst/NEWS) of
-updates of the `PRIMsrc` package.
-
-
-=========
-* END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
-
-```{r}
-summary()
-```
-S3-method summary function to summarize the main parameters used to generate the 'sbh' object.
-
-```{r}
-print()
-```
-S3-method print function to display the cross-validated estimated values of the 'sbh' object.
-
-```{r}
-plot()
-```
-S3-method plot function for two-dimensional visualization of scatter of data points 
-and cross-validated encapsulating box of a 'sbh' object for the highest risk (inbox) versus
-lower-risk (outbox) groups (PRSP), and between the two specified fixed groups (PRGSP), 
-if this option is used. The scatter plot is done for a given peeling step (or number of steps) 
-of the peeling sequence (inner loop of our PRSP or PRGSP) and in a given plane of the used covariates 
-of the \code{sbh} object, both specified by the user.
-
-```{r}
-predict()
-```
-S3-method predict function to predict the box membership and box vertices on an independent set.
 
 
 =========
@@ -93,13 +55,62 @@ which allows users to create a parallel backend within an R session, enabling ac
 and/or nodes on a local and/or remote machine(s) with either. [`PRIMsrc`](https://CRAN.R-project.org/package=PRIMsrc) supports 
 two types of communication mechanisms between master and worker processes: 'Socket' or  'Message-Passing Interface' ('MPI').
 
+
+=========
+* END-USER FUNCTION FOR CONTROLLING ANCILLARY MODEL PARAMETERS
+
+```{r}
+sbh.control()
+```
+End-user function to set ancillary parameters of main end-user function `sbh()` for fitting a Survival Bump Hunting (SBH) model.
+
+
+=========
+* END-USER FUNCTION FOR PACKAGE NEWS
+
+```{r}
+PRIMsrc.news()
+```
+End-user function to display the log file [NEWS](https://github.com/jedazard/PRIMsrc/blob/master/inst/NEWS) of
+updates of the `PRIMsrc` package.
+
+
+=========
+* END-USER S3-GENERIC FUNCTIONS FOR SUMMARY, DISPLAY, PLOT AND PREDICTION
+
+```{r}
+summary()
+```
+End-user S3-method summary function to summarize the main parameters used to generate the 'sbh' object.
+
+```{r}
+print()
+```
+End-user S3-method print function to display the cross-validated estimated values of the 'sbh' object.
+
+```{r}
+plot()
+```
+End-user S3-method plot function for two-dimensional visualization of scatter of data points 
+and cross-validated encapsulating box of a 'sbh' object for the highest risk (inbox) versus
+lower-risk (outbox) groups (PRSP), and between the two specified fixed groups (PRGSP), 
+if this option is used. The scatter plot is done for a given peeling step (or number of steps) 
+of the peeling sequence (inner loop of our PRSP or PRGSP) and in a given plane of the used covariates 
+of the 'sbh' object, both specified by the user.
+
+```{r}
+predict()
+```
+End-user S3-method predict function to predict the box membership and box vertices on an independent set.
+
+
 =========
 * END-USER PLOTTING FUNCTIONS FOR MODEL VALIDATION AND VISUALIZATION OF RESULTS
 
 ```{r}
 plot_profile()
 ```
-Function for plotting the cross-validated model selection/tuning profiles of a 'sbh' object. 
+End-user function for plotting the cross-validated model selection/tuning profiles of a 'sbh' object. 
 It uses the user's choice of cross-validation criterion statistics among the Log Hazard Ratio (LHR), 
 Log-Rank Test (LRT) or Concordance Error Rate (CER). The function plots (as it applies) both profiles 
 of cross-validation criterion as a function of variables screening size (cardinal subset of top-screened 
@@ -109,25 +120,26 @@ of the peeling sequence in the inner loop of the PRSP or PRGSP algorithm)
 ```{r}
 plot_traj()
 ```
-Function for plotting the cross-validated peeling trajectories/profiles of a 'sbh' object.
+End-user function for plotting the cross-validated peeling trajectories/profiles of a 'sbh' object.
 Applies to the user-specified covariates among the pre-selected ones and all other statistical quantities of interest
 at each iteration of the peeling sequence (inner loop of our PRSP or PRGSP algorithm).
 
 ```{r}
 plot_trace()
 ```
-Function for plotting the cross-validated covariates traces of a 'sbh' object.
+End-user function for plotting the cross-validated covariates traces of a 'sbh' object.
 Plot the cross-validated modal trace curves of covariate importance and covariate usage of the user-specified 
 covariates among the pre-selected ones at each iteration of the peeling sequence (inner loop of our PRSP or PRGSP algorithm).
 
 ```{r}
 plot_km()
 ```
-Function for plotting the cross-validated survival distributions of a 'sbh' object. It plots the 
+End-user function for plotting the cross-validated survival distributions of a 'sbh' object. It plots the 
 cross-validated Kaplan-Meir estimates of survival distributions between the highest risk (inbox) versus
 lower-risk (outbox) groups of observations (PRSP), or between the two specified fixed groups (PRGSP), 
 if this option is used. The plot is done for a given peeling step (or number of steps) of the peeling sequence
-(inner loop of our PRSP or PRGSP) algorithm) of the \code{sbh} object, as specified by the user.
+(inner loop of our PRSP or PRGSP) algorithm) of the 'sbh' object, as specified by the user.
+
 
 =========
 * END-USER DATASETS
