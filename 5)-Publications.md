@@ -65,22 +65,18 @@ Complex Data Modeling and Computationally Intensive Statistical Methods for Esti
 6. Dazard J-E., Rao J.S. *Local Sparse Bump Hunting*. 
 [J. Comp. Graph. Statistics (2010)](https://amstat.tandfonline.com/doi/abs/10.1198/jcgs.2010.09029), 19(4):900-92.
 
-7. Yi C., Huang J.
-*Semismooth Newton Coordinate Descent Algorithm for Elastic-Net Penalized Huber Loss Regression and Quantile Regression*. 
-[J. Comp Graph. Statistics (2016), DOI: 10.1080/10618600.2016.1256816.](http://amstat.tandfonline.com/doi/abs/10.1080/10618600.2016.1256816?journalCode=ucgs20) 
-
-8. Polonik W. and Wang Z. 
+7. Polonik W. and Wang Z. 
 *Prim Analysis*. 
 [J. Multivariate Anal. 2010;101(3):525–540](http://www.sciencedirect.com/science/article/pii/S0047259X09001523).
 
-9. Burman P. and Polonik  W. 
+8. Burman P. and Polonik  W. 
 *Multivariate mode hunting: data analytic tools with measures of significance*. 
 [J. Multivariate Anal. 2009;100:1198–1218](http://www.sciencedirect.com/science/article/pii/S0047259X08002352).
 
-10. Wu L. and Chipman H. 
+9. Wu L. and Chipman H. 
 *Bayesian Model-Assisted PRIM Algorithm*. 
 [Departments of Statistics and Actuarial Science, University of Waterloo, Technical Report, 2003](http://www.acadiau.ca/~hchipman/papers/wu_chipman.pdf).
 
-11. Friedman J. and Fisher N. 
+10. Friedman J. and Fisher N. 
 *Bump hunting in high-dimensional data*. 
 [Stat. Comp. (1999)](https://link.springer.com/article/10.1023/A:1008894516817), 9:123-143.
