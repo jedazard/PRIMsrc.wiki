@@ -49,6 +49,22 @@ and  _**&eta;**_ = (_&eta;_<sub>_1_</sub>, _&eta;_<sub>_2_</sub>,..., _&eta;_<su
 
 #### Code
 
+Specification of the cluster parameters for setting-up a parallel backend on a local machine, e.g. a Quad core PC platform running WINDOWS with SOCKET communication:
+
+```{r, echo=TRUE}
+   if (require("parallel")) {
+      print("'parallel' is attached correctly \n")
+   } else {
+      stop("'parallel' must be attached first \n")
+   }
+   cpus <- detectCores(logical = TRUE)
+   conf <- list("spec" = rep("localhost", cpus),
+                "type" = "SOCKET",
+                "homo" = TRUE,
+                "verbose" = TRUE,
+                "outfile" = paste(getwd(), "/synthetic.log", sep=""))
+```
+
 Specification of the PRSP parameters:
 
 
