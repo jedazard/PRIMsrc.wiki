@@ -109,7 +109,7 @@ PRSP cross-validation criterion:  LRT
 PRSP Peeling criterion:  LRT 
 PRSP Peeling percentile:  1 %
 PRSP Minimal box support:  10 %
-Computation of p-values:  FALSE 
+Computation of p-values:  TRUE
 Decision rule:  EXTREMUM 
 Parallelization of computation of PRSP: FALSE 
 
