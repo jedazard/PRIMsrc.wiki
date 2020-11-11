@@ -854,6 +854,7 @@ The following codes will generate plots on the standard output or screen (`devic
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-1.jpg)
 ...
 ![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-2.jpg)
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/CV_survival_probability_curves_synthetic_dataset-3.jpg)
 
 ```{r, echo=TRUE}
    #=====================================================
