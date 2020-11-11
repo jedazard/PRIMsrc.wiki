@@ -716,7 +716,7 @@ The following codes will generate plots on the standard output or screen (`devic
         device = NULL,
         horizontal = FALSE)
 ```
-![](https://github.com/jedazard/PRIMsrc/tree/master/inst/doc/Wiki/Scatter_plot_projection_of_data_synthetic_dataset.jpg)  
+![](https://github.com/jedazard/PRIMsrc/blob/master/inst/doc/Wiki/Scatter_plot_projection_of_data_synthetic_dataset.jpg)  
 
 ```{r, echo=TRUE}
    #=====================================================
