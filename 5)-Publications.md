@@ -11,9 +11,9 @@
 
 3. Dazard J-E., Choe M., Leblanc M., Rao J.S. 
 *Cross-validation and Peeling Strategies for Survival Bump Hunting Survival using Recursive Peeling Methods*. 
-[Statistical Analysis and Data Mining (2016), 9(1):12-42](https://onlinelibrary.wiley.com/doi/10.1002/sam.11301/full).
+[Statistical Analysis and Data Mining (2016), 9(1):12-42](https://onlinelibrary.wiley.com/doi/full/10.1002/sam.11301).
 The American Statistical Association (ASA) Affiliated Data Science Journal (doi:10.1002/sam.11301). 
-Also available at: The Cornell University Library Archives [arXiv v1:v8 (2015-01-16: 2015-11-20)](http://arxiv.org/abs/1501.03856).
+Also available at: The Cornell University Library Archives [arXiv v1:v8 (2015-01-16: 2015-11-20)](https://arxiv.org/abs/1501.03856).
 
 4. Dazard J-E., Choe M., LeBlanc M., Rao J.S. 
 *R package PRIMsrc: Bump Hunting by Patient Rule Induction Method for Survival, Regression and Classification*. 
@@ -30,7 +30,7 @@ Joint Statistical Meetings, Section for survival methods for risk estimation/pre
 
 1. Dazard J-E., Rao J.S., Markowitz S. 
 *Local sparse bump hunting reveals molecular heterogeneity of colon tumors*. 
-[Statistics in medicine (2012), 31(11-12):1203-1220](http://onlinelibrary.wiley.com/doi/10.1002/sim.4389/full).
+[Statistics in medicine (2012), 31(11-12):1203-1220](https://onlinelibrary.wiley.com/doi/full/10.1002/sim.4389).
 
 2. Rao J.S., Huilin Y., Dazard J-E.
 *Disparity Subtyping: Bringing Precision Medicine Closer to Disparity Science*
@@ -72,15 +72,15 @@ Complex Data Modeling and Computationally Intensive Statistical Methods for Esti
 
 7. Polonik W. and Wang Z. 
 *Prim Analysis*. 
-[J. Multivariate Analysis (2010), 101(3):525–540](http://www.sciencedirect.com/science/article/pii/S0047259X09001523).
+[J. Multivariate Analysis (2010), 101(3):525–540](https://www.sciencedirect.com/science/article/pii/S0047259X09001523).
 
 8. Burman P. and Polonik  W. 
 *Multivariate mode hunting: data analytic tools with measures of significance*. 
-[J. Multivariate Analysis (2009), 100:1198–1218](http://www.sciencedirect.com/science/article/pii/S0047259X08002352).
+[J. Multivariate Analysis (2009), 100:1198–1218](https://www.sciencedirect.com/science/article/pii/S0047259X08002352).
 
 9. Wu L. and Chipman H. 
 *Bayesian Model-Assisted PRIM Algorithm*. 
-[Departments of Statistics and Actuarial Science, University of Waterloo, Technical Report, (2003)](http://www.acadiau.ca/~hchipman/papers/wu_chipman.pdf).
+[Departments of Statistics and Actuarial Science, University of Waterloo, Technical Report, (2003)](https://www.acadiau.ca/~hchipman/papers/wu_chipman.pdf).
 
 10. Friedman J. and Fisher N. 
 *Bump hunting in high-dimensional data*. 
