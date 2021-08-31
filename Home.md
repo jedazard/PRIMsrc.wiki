@@ -16,10 +16,12 @@ Use the [Wiki GitHub Guide](https://guides.github.com/features/wikis/) for help.
 ***
 ### _Description of Bump Hunting_
 
-"Bump Hunting" (BH) refers to the procedure of mapping out a local region (possibly disjointed) of the multi-dimensional input space where 
-a target function of interest, usually unknown, assumes smaller or larger values than its average over the entire space. The input space 
-to perform the "Bump Hunting" search may be any low or high-dimensional space where inputs may be any variables such as attributes, features,  
-predictors, etc. The target function may be any function of interest (see assumptions below for details).
+The general problem in "Bump Hunting" (BH) is to identify, characterize and predict hidden structures in the data that are informative and 
+significant. In practice, "Bump Hunting" refers to the task of mapping out a local region of the multi-dimensional input space where a target 
+function of interest, usually unknown, assumes smaller or larger values than its average over the entire space. In general, the region could 
+be any smooth shape (e.g. a convex hull) possibly disjoint. The input space to perform the "Bump Hunting" search may be any low or high-dimensional 
+space where inputs may be any variables such as attributes, features,  predictors, etc. The target function may be any function of interest 
+(see assumptions below for details).
 
 "Bump Hunting" applies to mathematical / statistical problems such as:
 * Mode(s) Hunting
